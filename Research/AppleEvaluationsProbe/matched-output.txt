@@ -1,0 +1,30 @@
+RUN clean rows=4 exactMatch.mean=0.6666666666666666 absoluteError.mean=0.3333333333333333
+ERRORS inference=0 evaluator=0 anyInference=true metricsNotFound=[]
+ROW id=a exact=Optional(Evaluations.Metric.Value.passing) absolute=Optional(Evaluations.Metric.Value.scoring(0.0))
+ROW id=b exact=Optional(Evaluations.Metric.Value.failing) absolute=Optional(Evaluations.Metric.Value.scoring(1.0))
+ROW id=c exact=Optional(Evaluations.Metric.Value.passing) absolute=Optional(Evaluations.Metric.Value.scoring(0.0))
+ROW id=skip exact=Optional(Evaluations.Metric.Value.ignore) absolute=Optional(Evaluations.Metric.Value.ignore)
+JSON reload rows=4; summary column type is String (aggregateValue after reload was observed to crash)
+RUN subject-error rows=5 exactMatch.mean=0.6666666666666666 absoluteError.mean=0.3333333333333333
+ERRORS inference=1 evaluator=0 anyInference=true metricsNotFound=[]
+ROW id=a exact=Optional(Evaluations.Metric.Value.passing) absolute=Optional(Evaluations.Metric.Value.scoring(0.0))
+ROW id=b exact=Optional(Evaluations.Metric.Value.failing) absolute=Optional(Evaluations.Metric.Value.scoring(1.0))
+ROW id=c exact=Optional(Evaluations.Metric.Value.passing) absolute=Optional(Evaluations.Metric.Value.scoring(0.0))
+ROW id=skip exact=Optional(Evaluations.Metric.Value.ignore) absolute=Optional(Evaluations.Metric.Value.ignore)
+ROW id=error exact=Optional(Evaluations.Metric.Value.ignore) absolute=Optional(Evaluations.Metric.Value.ignore)
+JSON reload rows=5; summary column type is String (aggregateValue after reload was observed to crash)
+RUN evaluator-error rows=5 exactMatch.mean=0.6666666666666666 absoluteError.mean=0.25
+ERRORS inference=0 evaluator=1 anyInference=true metricsNotFound=[]
+ROW id=a exact=Optional(Evaluations.Metric.Value.passing) absolute=Optional(Evaluations.Metric.Value.scoring(0.0))
+ROW id=b exact=Optional(Evaluations.Metric.Value.failing) absolute=Optional(Evaluations.Metric.Value.scoring(1.0))
+ROW id=c exact=Optional(Evaluations.Metric.Value.passing) absolute=Optional(Evaluations.Metric.Value.scoring(0.0))
+ROW id=skip exact=Optional(Evaluations.Metric.Value.ignore) absolute=Optional(Evaluations.Metric.Value.ignore)
+ROW id=error exact=Optional(Evaluations.Metric.Value.ignore) absolute=Optional(Evaluations.Metric.Value.scoring(0.0))
+JSON reload rows=5; summary column type is String (aggregateValue after reload was observed to crash)
+RUN generic-subject rows=4 exactMatch.mean=0.6666666666666666 absoluteError.mean=0.3333333333333333
+ERRORS inference=0 evaluator=0 anyInference=true metricsNotFound=[]
+ROW id=a exact=Optional(Evaluations.Metric.Value.passing) absolute=Optional(Evaluations.Metric.Value.scoring(0.0))
+ROW id=b exact=Optional(Evaluations.Metric.Value.failing) absolute=Optional(Evaluations.Metric.Value.scoring(1.0))
+ROW id=c exact=Optional(Evaluations.Metric.Value.passing) absolute=Optional(Evaluations.Metric.Value.scoring(0.0))
+ROW id=skip exact=Optional(Evaluations.Metric.Value.ignore) absolute=Optional(Evaluations.Metric.Value.ignore)
+JSON reload rows=4; summary column type is String (aggregateValue after reload was observed to crash)

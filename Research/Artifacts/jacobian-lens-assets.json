@@ -1,0 +1,1373 @@
+{
+  "schema_version": 1,
+  "audited_at_utc": "2026-11-10T02:39:18.741583+00:00",
+  "repository": "https://huggingface.co/neuronpedia/jacobian-lens",
+  "revision": "d2527c3cdbaa60dd4b65cbca1604921f044e989a",
+  "revision_source": "official Hugging Face model API",
+  "tree_api": "https://huggingface.co/api/models/neuronpedia/jacobian-lens/tree/d2527c3cdbaa60dd4b65cbca1604921f044e989a?recursive=true&expand=false&limit=1000",
+  "tree_items": 405,
+  "tree_pagination_complete": true,
+  "scope": "Only neuronpedia/jacobian-lens repository metadata, README, config.yaml, CREDIT.md, NOTICE and LICENSE. Small-model inventory uses folder labels of 2B or less, not measured parameter counts. No other repositories, implementation code, tensor payloads or pickle execution.",
+  "requested_model_availability": [
+    {
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "asset_present": false
+    },
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "asset_present": false
+    },
+    {
+      "model": "Qwen/Qwen3-0.6B",
+      "asset_present": false
+    }
+  ],
+  "decision": "No supplied asset can honestly be bound to the exact cached SmolLM2-135M-Instruct or Qwen2.5-0.5B-Instruct checkpoint, nor future Qwen3-0.6B. Do not mark any compatible.",
+  "assets": [
+    {
+      "path": "dolos-1.5b/jlens/Salesforce-wikitext/Dolos-1.5B_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "Poseidon-Research/Dolos-1.5B",
+      "size_bytes": 127412070,
+      "sha256_hf_lfs_reported": "7b29ee119e3f726474ec0573d80dc91fec84ab09161e6f5d7a6553224c43a5b7",
+      "git_blob_oid": "2171a2b4c810d0d27ea02ce302d9d8c4efed92de",
+      "xet_hash": "6aea5ce3eac383695ddcd539a162cf5763facd5059e75788f895932f085c7db1",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/dolos-1.5b/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "a5eb06684ca40fe421c44af081062c53757e1c1a8640542dccc112cde292e30b",
+      "metadata": {
+        "np_model_id": "dolos-1.5b",
+        "hf_model_name": "Poseidon-Research/Dolos-1.5B",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": null,
+          "split": null,
+          "text_field": null,
+          "max_chars": null
+        },
+        "fit": {
+          "method": "jlens",
+          "n_prompts": 64,
+          "max_seq_len": 128,
+          "target_layer": 27,
+          "skip_first": 16,
+          "lrp_mode": "none"
+        },
+        "lens": {
+          "file": "Dolos-1.5B_jacobian_lens.pt",
+          "source": "bubskee/dolos-qwen25-workspace-lenses@4fdc5766105646edd7da8a5df64cd7ff1250abc9:lenses/dolos/j/lens.pt (sha256 9889a85c8ea19ca6ca769823a1f8fdadc3967a0757e9304820a11ef905daba5e)",
+          "dtype": "float16",
+          "fp16_max_rel_err": 0.0002510600024834275,
+          "d_model": 1536,
+          "source_layers_first": 0,
+          "source_layers_last": 26,
+          "n_source_layers": 27,
+          "capture_point": "block_output",
+          "stream_reduce": "none",
+          "stream_index": null,
+          "capture_point_derived_from": null
+        },
+        "estimator_metadata": {
+          "cluster_projection_dim": 0,
+          "creation_time": "2026-10-23_23-05-50",
+          "jacobian_rows_per_pass": 16,
+          "lens_type": "jacobian",
+          "lrp_mode": "none",
+          "next_prompt_idx": 0,
+          "num_clusters": 0,
+          "relative_end_transport_layer": -1
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "dolos-1.5b/jpp/Salesforce-wikitext/Dolos-1.5B_jpp_lens.pt",
+      "kind": "jpp",
+      "model_id_declared": "Poseidon-Research/Dolos-1.5B",
+      "size_bytes": 127411841,
+      "sha256_hf_lfs_reported": "453099ae0467ba2f492717ac31e0c4686dd4c92b7a58584612f35714ccb4c09c",
+      "git_blob_oid": "1d497b665a20d1e06e6e901da9f2524ec8b9fc88",
+      "xet_hash": "bff7c243533146986c14596a01468fbeae50059f22b8b059a52ede77e50bb424",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/dolos-1.5b/jpp/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "7ee40a44d99a4d2893666a431f527fee012e3203b249fa639b4fd4b2c11747e3",
+      "metadata": {
+        "np_model_id": "dolos-1.5b",
+        "hf_model_name": "Poseidon-Research/Dolos-1.5B",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": null,
+          "split": null,
+          "text_field": null,
+          "max_chars": null
+        },
+        "fit": {
+          "method": "jpp",
+          "n_prompts": 64,
+          "max_seq_len": 128,
+          "target_layer": 27,
+          "skip_first": 16,
+          "lrp_mode": "rlens"
+        },
+        "lens": {
+          "file": "Dolos-1.5B_jpp_lens.pt",
+          "source": "bubskee/dolos-qwen25-workspace-lenses@4fdc5766105646edd7da8a5df64cd7ff1250abc9:lenses/dolos/jpp/lens.pt (sha256 2ec599935e3392877969ba3a26ae57dafe30304350eff74d1885e3d9bd1e4043)",
+          "dtype": "float16",
+          "fp16_max_rel_err": 0.00025492164422757924,
+          "d_model": 1536,
+          "source_layers_first": 0,
+          "source_layers_last": 26,
+          "n_source_layers": 27,
+          "capture_point": "block_output",
+          "stream_reduce": "none",
+          "stream_index": null,
+          "capture_point_derived_from": null
+        },
+        "estimator_metadata": {
+          "cluster_projection_dim": 0,
+          "creation_time": "2026-10-23_21-21-28",
+          "jacobian_rows_per_pass": 16,
+          "lens_type": "jacobian",
+          "lrp_mode": "rlens",
+          "next_prompt_idx": 0,
+          "num_clusters": 0,
+          "relative_end_transport_layer": -1
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "dolos-1.5b/rlens/Salesforce-wikitext/Dolos-1.5B_rlens.pt",
+      "kind": "rlens",
+      "model_id_declared": "Poseidon-Research/Dolos-1.5B",
+      "size_bytes": 127411742,
+      "sha256_hf_lfs_reported": "4f985df6ed291fd7bb8b816a20abbfdd69fbe43ef7ac1e04473c31495dfd470e",
+      "git_blob_oid": "56f11a1304fdd54e8d33fbaa6ee73b93965db63b",
+      "xet_hash": "62252c9895a32ec8d528a61eb71a6acef24ed3193f5610da3892d0f811bd041e",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/dolos-1.5b/rlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "bfe60412f22b1ae9a7f0184d7f3cacd15dcb1c291ee3ae55239ed3f12991ab4f",
+      "metadata": {
+        "np_model_id": "dolos-1.5b",
+        "hf_model_name": "Poseidon-Research/Dolos-1.5B",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": null,
+          "split": null,
+          "text_field": null,
+          "max_chars": null
+        },
+        "fit": {
+          "method": "rlens",
+          "n_prompts": 64,
+          "max_seq_len": 128,
+          "target_layer": 27,
+          "skip_first": 16,
+          "lrp_mode": "rlens"
+        },
+        "lens": {
+          "file": "Dolos-1.5B_rlens.pt",
+          "source": "bubskee/dolos-qwen25-workspace-lenses@4fdc5766105646edd7da8a5df64cd7ff1250abc9:lenses/dolos/r/lens.pt (sha256 f39e44e1c5be26db398b3aa69980ca4eae5135d169e7c2f1d96015274360b436)",
+          "dtype": "float16",
+          "fp16_max_rel_err": 0.00026266268105246127,
+          "d_model": 1536,
+          "source_layers_first": 0,
+          "source_layers_last": 26,
+          "n_source_layers": 27,
+          "capture_point": "block_output",
+          "stream_reduce": "none",
+          "stream_index": null,
+          "capture_point_derived_from": null
+        },
+        "estimator_metadata": {
+          "cluster_projection_dim": 0,
+          "creation_time": "2026-10-23_21-21-28",
+          "jacobian_rows_per_pass": 16,
+          "lens_type": "jacobian",
+          "lrp_mode": "rlens",
+          "next_prompt_idx": 0,
+          "num_clusters": 0,
+          "relative_end_transport_layer": -1
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "gemma-2-2b-it/jlens/Salesforce-wikitext/gemma-2-2b-it_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "google/gemma-2-2b-it",
+      "size_bytes": 265429252,
+      "sha256_hf_lfs_reported": "48d3e83cb53805340a0b036399a7673bbd428e95cfec7201e51629e91512e6df",
+      "git_blob_oid": "9b2bb85a64e1fccb8201aec5a6cff3f1af831338",
+      "xet_hash": "a65b50fbe00fdc3b7c22f04b425a2d3c2d26950af8af419937d6781cdf3cfa97",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Gemma Terms of Use + Gemma Prohibited Use Policy",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-2-2b-it/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "d542e2077d6ec943d4f1764b7f7ba1b80d813886fc2c82cb63ca38f324b086d6",
+      "metadata": {
+        "np_model_id": "gemma-2-2b-it",
+        "hf_model_name": "google/gemma-2-2b-it",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 128,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.002,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.11.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": null,
+          "jlens_commit": null,
+          "recorded": "backfilled 2026-09-20 from neuronpedia_utils/jlens/uv.lock as committed with these fits (a69f3394); the fit did not record its environment"
+        },
+        "results": {
+          "prompts_fitted": 337,
+          "final_identity_distance": 0.473329,
+          "final_mean_rel_change": 0.00180945
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "gemma-2-2b/jlens/Salesforce-wikitext/gemma-2-2b_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "google/gemma-2-2b",
+      "size_bytes": 265429159,
+      "sha256_hf_lfs_reported": "837219484bdcce54495bccb34b45cf1a48f41044bdb3eac59028c2d20d8c8d64",
+      "git_blob_oid": "aaadec5934b57cfca6489d95fb9d96bd8a7cce25",
+      "xet_hash": "112a59fda5df066a2a7cfa10892c4bea078de5f043bfabac92aec53491968997",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Gemma Terms of Use + Gemma Prohibited Use Policy",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-2-2b/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "9863e19d3632018a240558c2c8b28d7aba6abac0bc98a98ef2a4421ecc952f47",
+      "metadata": {
+        "np_model_id": "gemma-2-2b",
+        "hf_model_name": "google/gemma-2-2b",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 128,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.002,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.11.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": null,
+          "jlens_commit": null,
+          "recorded": "backfilled 2026-09-20 from neuronpedia_utils/jlens/uv.lock as committed with these fits (a69f3394); the fit did not record its environment"
+        },
+        "results": {
+          "prompts_fitted": 454,
+          "final_identity_distance": 0.478237,
+          "final_mean_rel_change": 0.00149694
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "gemma-3-1b-it/jlens/Salesforce-wikitext/gemma-3-1b-it_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "google/gemma-3-1b-it",
+      "size_bytes": 66363652,
+      "sha256_hf_lfs_reported": "7810e50cd83a6a30bfd66e615a6590dcd0f3e92db76e9f831dda95936c20c8a7",
+      "git_blob_oid": "504a06323e197dfa0f22de0deac852148aabbab0",
+      "xet_hash": "1814fccd622fcaeff9f17581dac95ebcafba1593d1a38c6c106d95fda982bbbd",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Gemma Terms of Use + Gemma Prohibited Use Policy",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-3-1b-it/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "80846572e218cb74cd136ce6d679a644338ef9210140a5ae80528ed994a80e94",
+      "metadata": {
+        "np_model_id": "gemma-3-1b-it",
+        "hf_model_name": "google/gemma-3-1b-it",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 128,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.002,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.11.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": null,
+          "jlens_commit": null,
+          "recorded": "backfilled 2026-09-20 from neuronpedia_utils/jlens/uv.lock as committed with these fits (a69f3394); the fit did not record its environment"
+        },
+        "results": {
+          "prompts_fitted": 460,
+          "final_identity_distance": 0.730268,
+          "final_mean_rel_change": 0.00171839
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "gemma-3-1b/jlens/Salesforce-wikitext/gemma-3-1b-pt_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "google/gemma-3-1b-pt",
+      "size_bytes": 66363652,
+      "sha256_hf_lfs_reported": "39f61074bfdb7c896b5027612a21e9648ca348d6516f0fbdbca6e5690c8b1ab1",
+      "git_blob_oid": "8d03958c633add43f70bad9ad8132df955660e98",
+      "xet_hash": "99b946a66c7507ef544d6cbf11ff4de49b5a6996f6ea528a01900ad15d5cd1d6",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Gemma Terms of Use + Gemma Prohibited Use Policy",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-3-1b/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "4025f43eba60d711803a3629a911bc0aba2740faad478185394f5844cfc35935",
+      "metadata": {
+        "np_model_id": "gemma-3-1b",
+        "hf_model_name": "google/gemma-3-1b-pt",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 128,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.002,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.11.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": null,
+          "jlens_commit": null,
+          "recorded": "backfilled 2026-09-20 from neuronpedia_utils/jlens/uv.lock as committed with these fits (a69f3394); the fit did not record its environment"
+        },
+        "results": {
+          "prompts_fitted": 467,
+          "final_identity_distance": 0.780745,
+          "final_mean_rel_change": 0.00203065
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "gemma-3-270m-it/jlens/Salesforce-wikitext/gemma-3-270m-it_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "google/gemma-3-270m-it",
+      "size_bytes": 13932714,
+      "sha256_hf_lfs_reported": "3f032617e3f87aa89bd51612c33c090802c04ac67d6e5b99b64d681130907b8e",
+      "git_blob_oid": "d88661f8f33d5652eb6fa7a1fb6c94d5cfbef08c",
+      "xet_hash": "12ca0bfdda3c20eaaf205455c4b8a931070a8a8b51a2197605501f5dd630bd8c",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Gemma Terms of Use + Gemma Prohibited Use Policy",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-3-270m-it/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "c40f05fb095ad7b058564a4dfb5ee993a409fde9b4a91c3fa72828fd611ff58b",
+      "metadata": {
+        "np_model_id": "gemma-3-270m-it",
+        "hf_model_name": "google/gemma-3-270m-it",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 128,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.002,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.11.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": null,
+          "jlens_commit": null,
+          "recorded": "backfilled 2026-09-20 from neuronpedia_utils/jlens/uv.lock as committed with these fits (a69f3394); the fit did not record its environment"
+        },
+        "results": {
+          "prompts_fitted": 278,
+          "final_identity_distance": 3.48938,
+          "final_mean_rel_change": 0.00186562
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "gemma-3-270m/jlens/Salesforce-wikitext/gemma-3-270m_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "google/gemma-3-270m",
+      "size_bytes": 13932645,
+      "sha256_hf_lfs_reported": "5a14d0a2779c538bf09c34518357bec595a0ca9d9ad27992ecc641469fc5d439",
+      "git_blob_oid": "62a811a549c9975847c3b40a5192d15f18281ebe",
+      "xet_hash": "11f0207b75f24e763e333da504988b56926956aabe8cd274e02ee58f23368f7c",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Gemma Terms of Use + Gemma Prohibited Use Policy",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-3-270m/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "716c0ed493d22d33c5fb24254ef6cca544aa6ab36c1b0480c789019203ddff16",
+      "metadata": {
+        "np_model_id": "gemma-3-270m",
+        "hf_model_name": "google/gemma-3-270m",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 128,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.002,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.11.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": null,
+          "jlens_commit": null,
+          "recorded": "backfilled 2026-09-20 from neuronpedia_utils/jlens/uv.lock as committed with these fits (a69f3394); the fit did not record its environment"
+        },
+        "results": {
+          "prompts_fitted": 302,
+          "final_identity_distance": 3.509132,
+          "final_mean_rel_change": 0.00152177
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "gpt2-small/jlens/Salesforce-wikitext/gpt2_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "openai-community/gpt2",
+      "size_bytes": 12980477,
+      "sha256_hf_lfs_reported": "d1800a1335ada089ef2e1ec0e4bd4d5bd61e6011eacc31f8618fdb3d10aae762",
+      "git_blob_oid": "a165c2b0f25f5bdebb03d8f2db2b26dea70df806",
+      "xet_hash": "52aabc46c30db8295314d1d19a874b3d6310cc047d10b3829cd12dd569495634",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gpt2-small/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "65f1ea18b05ccb894a9cb2c1ed895153f64cd33008d696529970ef92b46de609",
+      "metadata": {
+        "np_model_id": "gpt2-small",
+        "hf_model_name": "openai-community/gpt2",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 128,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.002,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.11.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": null,
+          "jlens_commit": null,
+          "recorded": "backfilled 2026-09-20 from neuronpedia_utils/jlens/uv.lock as committed with these fits (a69f3394); the fit did not record its environment"
+        },
+        "results": {
+          "prompts_fitted": 277,
+          "final_identity_distance": 1.305569,
+          "final_mean_rel_change": 0.00159806
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "pythia-70m-deduped/jlens/Salesforce-wikitext/pythia-70m-deduped_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "EleutherAI/pythia-70m-deduped",
+      "size_bytes": 2624492,
+      "sha256_hf_lfs_reported": "96385b7a44000fe4682bf0957b2ce9f1639333833d71620f27ba9bb29bbaba3d",
+      "git_blob_oid": "a48cdf77c61301d3866f1ba2a501d031cbcf415b",
+      "xet_hash": "53a53709ce8afba88f4acbb49e9f2ba2433859d80b1653fb9df123ee5d7d06a0",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/pythia-70m-deduped/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "30da57d9cf175d3763e77f159cef2cd27594738de3e3f4c57b3fecc3bd5a0647",
+      "metadata": {
+        "np_model_id": "pythia-70m-deduped",
+        "hf_model_name": "EleutherAI/pythia-70m-deduped",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 64,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.001,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.11.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": null,
+          "jlens_commit": null,
+          "recorded": "backfilled 2026-09-20 from neuronpedia_utils/jlens/uv.lock as committed with these fits (a69f3394); the fit did not record its environment"
+        },
+        "results": {
+          "prompts_fitted": 1000,
+          "final_identity_distance": 1.111593,
+          "final_mean_rel_change": 0.00951349
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "qwen2.5-1.5b-it/jlens/Salesforce-wikitext/Qwen2.5-1.5B-Instruct_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "Qwen/Qwen2.5-1.5B-Instruct",
+      "size_bytes": 127412433,
+      "sha256_hf_lfs_reported": "4de3428b6e7af61ced6a868e31db700c05c015929cfa656276c0a5eb3d78d5ef",
+      "git_blob_oid": "06412cc5e26a82ac2607d528b5b173e5d510fc90",
+      "xet_hash": "67a9a88c39381636661bc28cb07cfb06262cb9689263e5b0a348c48dbe9e2def",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen2.5-1.5b-it/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "5ee62f53ab0aea585cce94bd54b7268c22daa4ad53d110b808d5f6d154854d80",
+      "metadata": {
+        "np_model_id": "qwen2.5-1.5b-it",
+        "hf_model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": null,
+          "split": null,
+          "text_field": null,
+          "max_chars": null
+        },
+        "fit": {
+          "method": "jlens",
+          "n_prompts": 64,
+          "max_seq_len": 128,
+          "target_layer": 27,
+          "skip_first": 16,
+          "lrp_mode": "none"
+        },
+        "lens": {
+          "file": "Qwen2.5-1.5B-Instruct_jacobian_lens.pt",
+          "source": "bubskee/dolos-qwen25-workspace-lenses@4fdc5766105646edd7da8a5df64cd7ff1250abc9:lenses/parent/j/lens.pt (sha256 464fb07829c5e8cd915f151aa886b3522f5a3aea4bb16799f1d926576eaf2fc4)",
+          "dtype": "float16",
+          "fp16_max_rel_err": 0.0002543482987675816,
+          "d_model": 1536,
+          "source_layers_first": 0,
+          "source_layers_last": 26,
+          "n_source_layers": 27,
+          "capture_point": "block_output",
+          "stream_reduce": "none",
+          "stream_index": null,
+          "capture_point_derived_from": null
+        },
+        "estimator_metadata": {
+          "cluster_projection_dim": 0,
+          "creation_time": "2026-10-23_23-46-34",
+          "jacobian_rows_per_pass": 16,
+          "lens_type": "jacobian",
+          "lrp_mode": "none",
+          "next_prompt_idx": 0,
+          "num_clusters": 0,
+          "relative_end_transport_layer": -1
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "qwen2.5-1.5b-it/jpp/Salesforce-wikitext/Qwen2.5-1.5B-Instruct_jpp_lens.pt",
+      "kind": "jpp",
+      "model_id_declared": "Qwen/Qwen2.5-1.5B-Instruct",
+      "size_bytes": 127412268,
+      "sha256_hf_lfs_reported": "9ea82c4578ac2525b2d63b00450a0b261a7259fc1f84c8f19ac6780ee7b46837",
+      "git_blob_oid": "31472370f9ff77670e7e9adab5257f18249b8d39",
+      "xet_hash": "b6a1bf4d95b43e19c24e0e272cff535285e56bf8d8a10e747d14b1c85c1702b4",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen2.5-1.5b-it/jpp/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "e065e6fd2d7d2247011ba8f148e4b528e927989b3820ea98e2a6a58941d761dd",
+      "metadata": {
+        "np_model_id": "qwen2.5-1.5b-it",
+        "hf_model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": null,
+          "split": null,
+          "text_field": null,
+          "max_chars": null
+        },
+        "fit": {
+          "method": "jpp",
+          "n_prompts": 64,
+          "max_seq_len": 128,
+          "target_layer": 27,
+          "skip_first": 16,
+          "lrp_mode": "rlens"
+        },
+        "lens": {
+          "file": "Qwen2.5-1.5B-Instruct_jpp_lens.pt",
+          "source": "bubskee/dolos-qwen25-workspace-lenses@4fdc5766105646edd7da8a5df64cd7ff1250abc9:lenses/parent/jpp/lens.pt (sha256 55e59d528d941c69295bac6a0835c75af0f2e3141f1225016ce14f25460419d4)",
+          "dtype": "float16",
+          "fp16_max_rel_err": 0.0002411873865639791,
+          "d_model": 1536,
+          "source_layers_first": 0,
+          "source_layers_last": 26,
+          "n_source_layers": 27,
+          "capture_point": "block_output",
+          "stream_reduce": "none",
+          "stream_index": null,
+          "capture_point_derived_from": null
+        },
+        "estimator_metadata": {
+          "cluster_projection_dim": 0,
+          "creation_time": "2026-10-23_23-24-55",
+          "jacobian_rows_per_pass": 16,
+          "lens_type": "jacobian",
+          "lrp_mode": "rlens",
+          "next_prompt_idx": 0,
+          "num_clusters": 0,
+          "relative_end_transport_layer": -1
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "qwen2.5-1.5b-it/rlens/Salesforce-wikitext/Qwen2.5-1.5B-Instruct_rlens.pt",
+      "kind": "rlens",
+      "model_id_declared": "Qwen/Qwen2.5-1.5B-Instruct",
+      "size_bytes": 127412169,
+      "sha256_hf_lfs_reported": "b2131629d76fef21adb5978c2fac46ffae992535ec347baef72d031a72490d5b",
+      "git_blob_oid": "302e4ba7bfaa7b9aa8f44c727a9c1ce5a2b0e8bb",
+      "xet_hash": "1ec23af9a53079333369f034564c95fbf7dbd4ca6e5efa4e7f98754351470674",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen2.5-1.5b-it/rlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "4cf40c63b9d299545f9ac8be9da3660c2bb10bb59f7b6a44794f5109ecf2740b",
+      "metadata": {
+        "np_model_id": "qwen2.5-1.5b-it",
+        "hf_model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": null,
+          "split": null,
+          "text_field": null,
+          "max_chars": null
+        },
+        "fit": {
+          "method": "rlens",
+          "n_prompts": 64,
+          "max_seq_len": 128,
+          "target_layer": 27,
+          "skip_first": 16,
+          "lrp_mode": "rlens"
+        },
+        "lens": {
+          "file": "Qwen2.5-1.5B-Instruct_rlens.pt",
+          "source": "bubskee/dolos-qwen25-workspace-lenses@4fdc5766105646edd7da8a5df64cd7ff1250abc9:lenses/parent/r/lens.pt (sha256 9f5974cd0a7d463b3a800779597358fb9846c3c6dc33bba2c5633d29cb242e2d)",
+          "dtype": "float16",
+          "fp16_max_rel_err": 0.00026504226843826473,
+          "d_model": 1536,
+          "source_layers_first": 0,
+          "source_layers_last": 26,
+          "n_source_layers": 27,
+          "capture_point": "block_output",
+          "stream_reduce": "none",
+          "stream_index": null,
+          "capture_point_derived_from": null
+        },
+        "estimator_metadata": {
+          "cluster_projection_dim": 0,
+          "creation_time": "2026-10-23_23-24-55",
+          "jacobian_rows_per_pass": 16,
+          "lens_type": "jacobian",
+          "lrp_mode": "rlens",
+          "next_prompt_idx": 0,
+          "num_clusters": 0,
+          "relative_end_transport_layer": -1
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "qwen3-1.7b/jlens/Salesforce-wikitext/Qwen3-1.7B_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "Qwen/Qwen3-1.7B",
+      "size_bytes": 226501315,
+      "sha256_hf_lfs_reported": "6fcc79011bd921ffd87612255e2e99950a124fa519470ee44ebaf161c39be9d6",
+      "git_blob_oid": "f3154d024006ddf9df71d8a296363423ebd05ffc",
+      "xet_hash": "e9cd988af0ee9c943013bca191f10fb8cc6026621ab2eca8932e0ce1b9798cc3",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3-1.7b/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "d381e4f057dca489042f942e8ded836f91c1efe886ea7efda233adcbe1491089",
+      "metadata": {
+        "np_model_id": "qwen3-1.7b",
+        "hf_model_name": "Qwen/Qwen3-1.7B",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 128,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.002,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.11.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": null,
+          "jlens_commit": null,
+          "recorded": "backfilled 2026-09-20 from neuronpedia_utils/jlens/uv.lock as committed with these fits (a69f3394); the fit did not record its environment"
+        },
+        "results": {
+          "prompts_fitted": 466,
+          "final_identity_distance": 0.52469,
+          "final_mean_rel_change": 0.00183261
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "qwen3.5-0.8b/jlens/Salesforce-wikitext/Qwen3.5-0.8B_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "Qwen/Qwen3.5-0.8B",
+      "size_bytes": 48242373,
+      "sha256_hf_lfs_reported": "aa26b68ed73cf903280dbd8d1806f4ed8580aad205f396a5c997ee19259c9b48",
+      "git_blob_oid": "34887522213800e209b20b20f746909a3d04a476",
+      "xet_hash": "ab090d4db792fac7ec486e4ca481d5708ba4aab878a3a16ef3b4f3a40cccd74d",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-0.8b/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "84ca6db87ef698f34ba8c778d6b4300c699c51da389fa9a8db088912e39fee07",
+      "metadata": {
+        "np_model_id": "qwen3.5-0.8b",
+        "hf_model_name": "Qwen/Qwen3.5-0.8B",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 128,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.002,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.11.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": null,
+          "jlens_commit": null,
+          "recorded": "backfilled 2026-09-20 from neuronpedia_utils/jlens/uv.lock as committed with these fits (a69f3394); the fit did not record its environment"
+        },
+        "results": {
+          "prompts_fitted": 233,
+          "final_identity_distance": 0.531437,
+          "final_mean_rel_change": 0.00194905
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "qwen3.5-0.8b/jpp/Salesforce-wikitext/Qwen3.5-0.8B_jpp_lens.pt",
+      "kind": "jpp",
+      "model_id_declared": "Qwen/Qwen3.5-0.8B",
+      "size_bytes": 48243275,
+      "sha256_hf_lfs_reported": "39bf7690b7e1d917ccff9c0fd7418abeaa02fe334691edfb7e814ee890b99c06",
+      "git_blob_oid": "d0286bab9feb6aed8f8959b95dd714895b993a44",
+      "xet_hash": "fae67923db275c3d6d0d129df87fd81d83a494dae1a6348ccbd6a7bec7095385",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-0.8b/jpp/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "1da1a753301ade04952fce7b595abfe4fed2d3d8daef75a03c514ad728402a55",
+      "metadata": {
+        "np_model_id": "qwen3.5-0.8b",
+        "hf_model_name": "Qwen/Qwen3.5-0.8B",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": null,
+          "split": null,
+          "text_field": null,
+          "max_chars": null
+        },
+        "fit": {
+          "method": "jpp",
+          "n_prompts": 96,
+          "max_seq_len": 128,
+          "target_layer": 23,
+          "skip_first": 16,
+          "lrp_mode": "rlens"
+        },
+        "lens": {
+          "file": "Qwen3.5-0.8B_jpp_lens.pt",
+          "source": "neuronpedia fit, safety-research/jpp_lens recipe, 96 WikiText prompts",
+          "dtype": "float16",
+          "fp16_max_rel_err": 0.00023128988686949015,
+          "d_model": 1024,
+          "source_layers_first": 0,
+          "source_layers_last": 22,
+          "n_source_layers": 23,
+          "capture_point": "block_output",
+          "stream_reduce": "none",
+          "stream_index": null,
+          "capture_point_derived_from": null
+        },
+        "estimator_metadata": {
+          "cluster_projection_dim": 0,
+          "creation_time": "2026-10-07_00-51-51",
+          "jacobian_rows_per_pass": 16,
+          "lens_type": "jacobian",
+          "lrp_mode": "rlens",
+          "next_prompt_idx": 0,
+          "num_clusters": 0,
+          "relative_end_transport_layer": -1
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "qwen3.5-2b-pt/jlens/Salesforce-wikitext/Qwen3.5-2B-Base_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "Qwen/Qwen3.5-2B-Base",
+      "size_bytes": 192945948,
+      "sha256_hf_lfs_reported": "df64711d203b6c431a996a38f9e2b8b15124f4e277412cedaac95567ca52f818",
+      "git_blob_oid": "b562e538ac0238e98e6819c7f931f0d36c8e59fa",
+      "xet_hash": "ee22df807967ee8c78e9d80143a1903827a56a6d0c1004c230baf1ae9b8e6f7d",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-2b-pt/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "97acd62b65585c89b4bc830f5f6c28b04f5f37907f0ae76b9e94f177a05410c3",
+      "metadata": {
+        "np_model_id": "qwen3.5-2b-pt",
+        "hf_model_name": "Qwen/Qwen3.5-2B-Base",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 128,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.002,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.11.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": null,
+          "jlens_commit": null,
+          "recorded": "backfilled 2026-09-20 from neuronpedia_utils/jlens/uv.lock as committed with these fits (a69f3394); the fit did not record its environment"
+        },
+        "results": {
+          "prompts_fitted": 335,
+          "final_identity_distance": 0.44175,
+          "final_mean_rel_change": 0.001569
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "qwen3.5-2b/jlens/Salesforce-wikitext/Qwen3.5-2B_jacobian_lens.pt",
+      "kind": "jlens",
+      "model_id_declared": "Qwen/Qwen3.5-2B",
+      "size_bytes": 192946315,
+      "sha256_hf_lfs_reported": "69e02a9794c340da7a69cfaa1638c0267192f25a64e7f4fa23f3021e72393c82",
+      "git_blob_oid": "32df85167a9fe24773aee1061ff1f18473aa4186",
+      "xet_hash": "2349e1618163c7aba5e91123b9ab2a921d300a32842411fa0c78edb2b7124b2e",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16 (repository model-card schema)",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-2b/jlens/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "dd62598850a1ee4cde90ff1df6e00676f09a61ba4cd269acb221f4da076ba2d2",
+      "metadata": {
+        "np_model_id": "qwen3.5-2b",
+        "hf_model_name": "Qwen/Qwen3.5-2B",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": "wikitext-103-raw-v1",
+          "split": "train",
+          "text_field": "text",
+          "max_chars": 2000
+        },
+        "fit": {
+          "n_prompts": 1000,
+          "dim_batch": 64,
+          "max_seq_len": 128,
+          "target_layer": null,
+          "dtype": "bfloat16",
+          "device_map": "cuda",
+          "compile": true,
+          "trust_remote_code": false,
+          "stop_at_delta": 0.002,
+          "min_prompts": 100,
+          "stop_window": 10,
+          "levels": "1e-2,5e-3,1e-3"
+        },
+        "environment": {
+          "transformers": "5.17.0",
+          "torch": "2.11.0+cu128",
+          "accelerate": "1.14.0",
+          "datasets": "5.0.0",
+          "python": "3.12.3",
+          "jlens_commit": "443065697f37316346e1218dc8a8b4cdd03402de"
+        },
+        "results": {
+          "prompts_fitted": 283,
+          "final_identity_distance": 0.467558,
+          "final_mean_rel_change": 0.00200682
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    },
+    {
+      "path": "qwen3.5-2b/jpp/Salesforce-wikitext/Qwen3.5-2B_jpp_lens.pt",
+      "kind": "jpp",
+      "model_id_declared": "Qwen/Qwen3.5-2B",
+      "size_bytes": 192946705,
+      "sha256_hf_lfs_reported": "fbaa6ecd00a718370a658f4778c23b647a4b295ffc3f4a4836e5850784b1a649",
+      "git_blob_oid": "32a5e2a1ec970e4b4da56c9f4f911b1b1d56a5bc",
+      "xet_hash": "536bc958b01a58682c932d2770a4ee91d8884d293d1f203eeb50aee3c8a6a08c",
+      "digest_verified_against_payload": false,
+      "format_declared": "PyTorch torch.save dictionary (.pt); payload not inspected",
+      "map_dtype_declared": "float16",
+      "license_declared_for_weights": "Apache-2.0",
+      "config_url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-2b/jpp/Salesforce-wikitext/config.yaml",
+      "config_sha256_observed": "64006ea523b181f37bbc91c132a4f28461c56802de58635500f64285ad90ad44",
+      "metadata": {
+        "np_model_id": "qwen3.5-2b",
+        "hf_model_name": "Qwen/Qwen3.5-2B",
+        "dataset": {
+          "name": "Salesforce/wikitext",
+          "config": null,
+          "split": null,
+          "text_field": null,
+          "max_chars": null
+        },
+        "fit": {
+          "method": "jpp",
+          "n_prompts": 96,
+          "max_seq_len": 128,
+          "target_layer": 23,
+          "skip_first": 16,
+          "lrp_mode": "rlens"
+        },
+        "lens": {
+          "file": "Qwen3.5-2B_jpp_lens.pt",
+          "source": "neuronpedia fit, safety-research/jpp_lens recipe, 96 WikiText prompts",
+          "dtype": "float16",
+          "fp16_max_rel_err": 0.00022949108097236603,
+          "d_model": 2048,
+          "source_layers_first": 0,
+          "source_layers_last": 22,
+          "n_source_layers": 23,
+          "capture_point": "block_output",
+          "stream_reduce": "none",
+          "stream_index": null,
+          "capture_point_derived_from": null
+        },
+        "estimator_metadata": {
+          "cluster_projection_dim": 0,
+          "creation_time": "2026-10-07_01-38-11",
+          "jacobian_rows_per_pass": 64,
+          "lens_type": "jacobian",
+          "lrp_mode": "rlens",
+          "next_prompt_idx": 0,
+          "num_clusters": 0,
+          "relative_end_transport_layer": -1
+        }
+      },
+      "exact_checkpoint_binding_verified": false
+    }
+  ],
+  "non_jacobian_safetensors_in_small_folders": [
+    {
+      "path": "qwen3.5-0.8b/oracle/adapter_model.safetensors",
+      "size_bytes": 43340824,
+      "sha256_hf_lfs_reported": "2e88d5efb917838cf553396ea31b408200065a9dc4cad53001413b244cd43e4a",
+      "declared_format": "safetensors adapter",
+      "classification": "oracle adapter, excluded from Jacobian map catalog",
+      "license_file_observed": "Apache-2.0",
+      "payload_downloaded": false
+    },
+    {
+      "path": "qwen3.5-2b/oracle/adapter_model.safetensors",
+      "size_bytes": 67327072,
+      "sha256_hf_lfs_reported": "65b896ea972910cc10a53ac8d09c94147748a72821754f5c910ca5a2f16bde4a",
+      "declared_format": "safetensors adapter",
+      "classification": "oracle adapter, excluded from Jacobian map catalog",
+      "license_file_observed": "Apache-2.0",
+      "payload_downloaded": false
+    }
+  ],
+  "unknowns": [
+    "No corresponding asset exists for any of the three requested models at this revision.",
+    "Inspected small-model descriptors do not pin a base-model commit or weight file digest. A lens source-repository revision identifies the source lens, not the base checkpoint.",
+    "No tokenizer revision, tokenizer file digests, vocabulary/added-token identity, chat template identity or tokenized-prompt fingerprint is recorded in the inspected descriptors.",
+    "No dataset commit, content digest, row IDs, complete prompt list, shuffle seed, tokenization options or exact token sequence fingerprint is recorded in the inspected descriptors. Converted-fit dataset config/split/text-field/max-chars are null.",
+    "Ordinary Jacobian YAMLs record bfloat16 fit dtype but not separate accumulation dtype. Converted-fit YAMLs record float16 artifact dtype and quantization error; original forward/fit and accumulator dtype are not pinned there.",
+    "For ordinary Jacobian YAMLs, target_layer is null; the model card declares final-block targeting. Capture point and stream reduction fields are absent there. No payload provenance was read. Converted fits explicitly declare block_output and no stream reduction.",
+    "The precise estimator, normalization/averaging convention, padding/attention masking, per-token sampling and final norm implementation are not established by these data descriptors alone. Method names, row batching and some filters are recorded, but no implementation was inspected.",
+    "No statement in the inspected repository grants a corpus-text license or establishes the underlying corpus redistribution terms. Base model licenses are asserted by the repository but were not independently checked against other repositories or external legal pages.",
+    "Map keys, shapes, finite values and serialization safety are unverified because no tensor payload was downloaded or deserialized. API-reported SHA-256s were not recomputed from payloads.",
+    "No local model/cache files were read. Compatibility cannot be concluded from matching family names, residual width or model IDs; weight/tokenizer/site/dtype/estimator/corpus identity remains required."
+  ],
+  "sources": [
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/README.md",
+      "sha256_observed": "b8136cc4f6b98d654ebae5de9ea922bc11ac91ac7f14c637a221faad074f74d0",
+      "size_bytes": 16482
+    },
+    {
+      "path": "dolos-1.5b/jlens/Salesforce-wikitext/CREDIT.md",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/dolos-1.5b/jlens/Salesforce-wikitext/CREDIT.md",
+      "sha256_observed": "4797fe2a4220fc80f7476fd1b0658c6e86d64f157bf35f076f674447a17f1c49",
+      "size_bytes": 1152
+    },
+    {
+      "path": "dolos-1.5b/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/dolos-1.5b/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "a5eb06684ca40fe421c44af081062c53757e1c1a8640542dccc112cde292e30b",
+      "size_bytes": 3246
+    },
+    {
+      "path": "dolos-1.5b/jpp/Salesforce-wikitext/CREDIT.md",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/dolos-1.5b/jpp/Salesforce-wikitext/CREDIT.md",
+      "sha256_observed": "b5eb64a0cea73415448774b5cd7be680e12caab3b714ef6f9aafcc0c8f618643",
+      "size_bytes": 1265
+    },
+    {
+      "path": "dolos-1.5b/jpp/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/dolos-1.5b/jpp/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "7ee40a44d99a4d2893666a431f527fee012e3203b249fa639b4fd4b2c11747e3",
+      "size_bytes": 3063
+    },
+    {
+      "path": "dolos-1.5b/rlens/Salesforce-wikitext/CREDIT.md",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/dolos-1.5b/rlens/Salesforce-wikitext/CREDIT.md",
+      "sha256_observed": "ac386730670b70605d49331934a5e936022cd29efd9dd6ff41503c234cc53054",
+      "size_bytes": 1194
+    },
+    {
+      "path": "dolos-1.5b/rlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/dolos-1.5b/rlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "bfe60412f22b1ae9a7f0184d7f3cacd15dcb1c291ee3ae55239ed3f12991ab4f",
+      "size_bytes": 3092
+    },
+    {
+      "path": "gemma-2-2b-it/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-2-2b-it/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "d542e2077d6ec943d4f1764b7f7ba1b80d813886fc2c82cb63ca38f324b086d6",
+      "size_bytes": 2832
+    },
+    {
+      "path": "gemma-2-2b/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-2-2b/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "9863e19d3632018a240558c2c8b28d7aba6abac0bc98a98ef2a4421ecc952f47",
+      "size_bytes": 2814
+    },
+    {
+      "path": "gemma-3-1b-it/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-3-1b-it/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "80846572e218cb74cd136ce6d679a644338ef9210140a5ae80528ed994a80e94",
+      "size_bytes": 2832
+    },
+    {
+      "path": "gemma-3-1b/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-3-1b/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "4025f43eba60d711803a3629a911bc0aba2740faad478185394f5844cfc35935",
+      "size_bytes": 2823
+    },
+    {
+      "path": "gemma-3-270m-it/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-3-270m-it/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "c40f05fb095ad7b058564a4dfb5ee993a409fde9b4a91c3fa72828fd611ff58b",
+      "size_bytes": 2843
+    },
+    {
+      "path": "gemma-3-270m/NOTICE",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-3-270m/NOTICE",
+      "sha256_observed": "734b43639e9834762f2ec5f0f13411714f33f7bdd7ebe128c587b3009a8fd5d1",
+      "size_bytes": 455
+    },
+    {
+      "path": "gemma-3-270m/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gemma-3-270m/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "716c0ed493d22d33c5fb24254ef6cca544aa6ab36c1b0480c789019203ddff16",
+      "size_bytes": 2826
+    },
+    {
+      "path": "gpt2-small/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/gpt2-small/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "65f1ea18b05ccb894a9cb2c1ed895153f64cd33008d696529970ef92b46de609",
+      "size_bytes": 2826
+    },
+    {
+      "path": "pythia-70m-deduped/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/pythia-70m-deduped/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "30da57d9cf175d3763e77f159cef2cd27594738de3e3f4c57b3fecc3bd5a0647",
+      "size_bytes": 2872
+    },
+    {
+      "path": "qwen2.5-1.5b-it/jlens/Salesforce-wikitext/CREDIT.md",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen2.5-1.5b-it/jlens/Salesforce-wikitext/CREDIT.md",
+      "sha256_observed": "6227f773802866fd114b4ee091021d9be8b7af67b6ce94ffb7f222e332de7a7e",
+      "size_bytes": 1151
+    },
+    {
+      "path": "qwen2.5-1.5b-it/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen2.5-1.5b-it/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "5ee62f53ab0aea585cce94bd54b7268c22daa4ad53d110b808d5f6d154854d80",
+      "size_bytes": 3245
+    },
+    {
+      "path": "qwen2.5-1.5b-it/jpp/Salesforce-wikitext/CREDIT.md",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen2.5-1.5b-it/jpp/Salesforce-wikitext/CREDIT.md",
+      "sha256_observed": "f83d3b7da6d7da371cbd17a6b3252e9276ce0154f92e2e921ecb24415d3f3f9b",
+      "size_bytes": 1264
+    },
+    {
+      "path": "qwen2.5-1.5b-it/jpp/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen2.5-1.5b-it/jpp/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "e065e6fd2d7d2247011ba8f148e4b528e927989b3820ea98e2a6a58941d761dd",
+      "size_bytes": 3061
+    },
+    {
+      "path": "qwen2.5-1.5b-it/rlens/Salesforce-wikitext/CREDIT.md",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen2.5-1.5b-it/rlens/Salesforce-wikitext/CREDIT.md",
+      "sha256_observed": "3b3f275955b7baf190e5de41af20da80f36d3df5ccd289fa3aab050b3407c173",
+      "size_bytes": 1193
+    },
+    {
+      "path": "qwen2.5-1.5b-it/rlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen2.5-1.5b-it/rlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "4cf40c63b9d299545f9ac8be9da3660c2bb10bb59f7b6a44794f5109ecf2740b",
+      "size_bytes": 3091
+    },
+    {
+      "path": "qwen3-1.7b/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3-1.7b/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "d381e4f057dca489042f942e8ded836f91c1efe886ea7efda233adcbe1491089",
+      "size_bytes": 2807
+    },
+    {
+      "path": "qwen3.5-0.8b/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-0.8b/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "84ca6db87ef698f34ba8c778d6b4300c699c51da389fa9a8db088912e39fee07",
+      "size_bytes": 2820
+    },
+    {
+      "path": "qwen3.5-0.8b/jpp/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-0.8b/jpp/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "1da1a753301ade04952fce7b595abfe4fed2d3d8daef75a03c514ad728402a55",
+      "size_bytes": 2532
+    },
+    {
+      "path": "qwen3.5-0.8b/oracle/LICENSE",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-0.8b/oracle/LICENSE",
+      "sha256_observed": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size_bytes": 11357
+    },
+    {
+      "path": "qwen3.5-2b-pt/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-2b-pt/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "97acd62b65585c89b4bc830f5f6c28b04f5f37907f0ae76b9e94f177a05410c3",
+      "size_bytes": 2829
+    },
+    {
+      "path": "qwen3.5-2b/jlens/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-2b/jlens/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "dd62598850a1ee4cde90ff1df6e00676f09a61ba4cd269acb221f4da076ba2d2",
+      "size_bytes": 2608
+    },
+    {
+      "path": "qwen3.5-2b/jpp/Salesforce-wikitext/config.yaml",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-2b/jpp/Salesforce-wikitext/config.yaml",
+      "sha256_observed": "64006ea523b181f37bbc91c132a4f28461c56802de58635500f64285ad90ad44",
+      "size_bytes": 2514
+    },
+    {
+      "path": "qwen3.5-2b/oracle/LICENSE",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/d2527c3cdbaa60dd4b65cbca1604921f044e989a/qwen3.5-2b/oracle/LICENSE",
+      "sha256_observed": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size_bytes": 11357
+    }
+  ]
+}

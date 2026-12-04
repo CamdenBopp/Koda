@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "repository": "a1cd/Shears",
+  "repository_url": "https://github.com/a1cd/Shears",
+  "reviewed_commit": "2938a6903df24ed6f9550df221192408d659d03d",
+  "reviewed_tree": "7abe993e4973b110c293f1bd71fc11feffe0a383",
+  "commit_url": "https://github.com/a1cd/Shears/commit/2938a6903df24ed6f9550df221192408d659d03d",
+  "commit_date_utc": "2026-10-23T04:47:09Z",
+  "review_date": "2026-12-03",
+  "default_branch_observed": "main",
+  "default_branch_sha_verified_via_github_plugin": "2938a6903df24ed6f9550df221192408d659d03d",
+  "github_plugin_used_first": true,
+  "fallback": "External partial git clone for recursive header/license scans and bulk static review; no dependency retrieval or execution",
+  "external_checkout": "/tmp/koda-isolated-shears-2938a690",
+  "isolation": {
+    "koda_implementation_read": false,
+    "other_repository_implementation_read": false,
+    "upstream_code_copied_to_koda": false,
+    "upstream_data_copied_to_koda": false,
+    "upstream_legal_text_copied_to_koda": true,
+    "koda_rules_read": "AGENTS.md research-isolation rules",
+    "external_messages_sent": false,
+    "scope": "Only a1cd/Shears at pinned revision; repository metadata/history inspected for attribution"
+  },
+  "purpose": "MoE expert pruning and teacher-guided low-rank healing; Gemma 4 text engine, quantization/export and inference conveniences",
+  "license": {
+    "spdx": "MIT",
+    "copyright": "Copyright (c) 2026 Everett Wilber",
+    "repository_owner": "a1cd",
+    "commit_author_identities": [
+      "Everett Wilber",
+      "a1cd"
+    ],
+    "same_github_noreply_id": true,
+    "additional_coauthor_trailers_found": false,
+    "authors_file_found": false,
+    "contributors_file_found": false,
+    "citation_file_found": false,
+    "separate_notice_file_found": false,
+    "legal_files": [
+      {
+        "path": "LICENSE",
+        "source_url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/LICENSE",
+        "local_path": "ThirdPartyNotices/Shears/LICENSE",
+        "byte_count": 1071,
+        "sha256": "0d15676af34d68050f3f87b80c36bdbbd5429d44dfb643657efd33cb30ca0818",
+        "exact_upstream_bytes": true
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "source_url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/THIRD_PARTY_NOTICES.md",
+        "local_path": "ThirdPartyNotices/Shears/THIRD_PARTY_NOTICES.md",
+        "byte_count": 4578,
+        "sha256": "e93a5445ea80632745f5e4e2a3ae2c23d2be45761337e1009a3cb71f8191947f",
+        "exact_upstream_bytes": true
+      }
+    ],
+    "file_specific_or_bundling_exceptions": [
+      {
+        "scope": "Gemma 4 model and inference",
+        "declared_origin": "mlx-swift-lm",
+        "declared_license": "MIT",
+        "declared_copyright": "Copyright (c) 2024 ml-explore",
+        "full_license_in_upstream_notice": true
+      },
+      {
+        "scope": "GGUF K-quant/Q5_0 quantizers and Q4_K_M format choices",
+        "declared_origin": "llama.cpp/ggml at a3a1c47",
+        "declared_license": "MIT",
+        "declared_copyright": "Copyright (c) 2023-2026 The ggml authors",
+        "full_license_in_upstream_notice": true
+      },
+      {
+        "scope": "Gemma chat-template test fixture",
+        "declared_license": "Apache-2.0",
+        "declared_attribution": "Google",
+        "full_license_in_upstream_notice": false,
+        "copied_to_koda": false
+      },
+      {
+        "scope": "WMT24++ notebook translation data and generated translations",
+        "declared_license": "Apache-2.0",
+        "dataset_revision_claimed": "fd7405c06494bc66a57b25f55d217a72f96e60dc",
+        "full_license_in_upstream_notice": false,
+        "copied_to_koda": false,
+        "external_terms_independently_verified": false
+      },
+      {
+        "scope": "CUDA release packaging headers",
+        "declared_components": [
+          "CUTLASS BSD-3-Clause",
+          "CCCL Apache-2.0 with LLVM exception"
+        ],
+        "bundled_release_reviewed": false
+      }
+    ],
+    "unresolved": [
+      "Underlying Python/MLX healing recipe author/license not separately cited in reviewed repository",
+      "mlx-lm ports named in bank comments; underlying dependency provenance not independently inspected",
+      "External model, tokenizer, template and dataset rights not established by repository MIT license",
+      "No dependency or release-binary distribution audit performed"
+    ]
+  },
+  "reviewed_files": [
+    {
+      "path": "README.md",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/README.md",
+      "sha256": "d8c8e771015978426f2f93b6f651241a7b06956592d7cb72589c9af8553d30e7"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/LICENSE",
+      "sha256": "0d15676af34d68050f3f87b80c36bdbbd5429d44dfb643657efd33cb30ca0818"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/THIRD_PARTY_NOTICES.md",
+      "sha256": "e93a5445ea80632745f5e4e2a3ae2c23d2be45761337e1009a3cb71f8191947f"
+    },
+    {
+      "path": "Package.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Package.swift",
+      "sha256": "0b04b181829b71d4c55f91ad4b4ab30ca79a19e5278f35507b3c0539f1abeb6c"
+    },
+    {
+      "path": "docs/library.md",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/docs/library.md",
+      "sha256": "dafd9786e896189b981a9c7a5bb428e09455a9248a4f542187806010a9aeadbf"
+    },
+    {
+      "path": "docs/healing.md",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/docs/healing.md",
+      "sha256": "4df8be68bf676004e956f44fc18c0e92cda50b41bccc681775ee69b6ab2e0b28"
+    },
+    {
+      "path": "docs/cli.md",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/docs/cli.md",
+      "sha256": "397e1e17c45ed614c88472e274e8fd6738aaceb68d21ffcd41b72966da3360ea"
+    },
+    {
+      "path": "docs/quantization-and-export.md",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/docs/quantization-and-export.md",
+      "sha256": "f7514a1cd638abd61686d91335af65b9fb74ac08bb2047acec768b79c45d6592"
+    },
+    {
+      "path": "docs/inference-and-serve.md",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/docs/inference-and-serve.md",
+      "sha256": "50c0be5ad930e77b57756c20670da3391d533663575df019e4195771830c468a"
+    },
+    {
+      "path": "docs/notes.md",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/docs/notes.md",
+      "sha256": "002f368df0bf3fcb023014c44b4c35e0f81906e7a9073423d21624a60ea3cc23"
+    },
+    {
+      "path": "Notebooks/data/README.md",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Notebooks/data/README.md",
+      "sha256": "9df7d0d1482c6fec4da7fc46ab671ba77785adf1e786cefe21fe07539a8f31f5"
+    },
+    {
+      "path": "Sources/Shears/ExpertRouter.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/ExpertRouter.swift",
+      "sha256": "8780604be91068ce7972e5324a1814f7a5b723fee90ac00825a8ae37a62946b9"
+    },
+    {
+      "path": "Sources/Shears/ExpertStats.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/ExpertStats.swift",
+      "sha256": "b650cb16a6a95cd8ba62d6a2e23e3818b95b508feb87b4ccd16ea5347fe1854d"
+    },
+    {
+      "path": "Sources/Shears/ExpertPruner.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/ExpertPruner.swift",
+      "sha256": "4d7acefa248e2a6fcbdf934cb18590fab07d7a393e8fae5286bd3cca114e685d"
+    },
+    {
+      "path": "Sources/Shears/SwitchLayers.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/SwitchLayers.swift",
+      "sha256": "b8b542a2a9bd1e6ae377cda6ad860021c96c1d3f9435fba0220ab4e0648dcd1b"
+    },
+    {
+      "path": "Sources/Shears/MoEBlock.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/MoEBlock.swift",
+      "sha256": "1fe8a85f2902103614f6fb624ec359c0581d41616d0a1ad6b6946d62383f0cd6"
+    },
+    {
+      "path": "Sources/Shears/Healing/HealingLoss.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/Healing/HealingLoss.swift",
+      "sha256": "be70ee3c744de0513b623347001d59e9db33a61a12b9830da1d58632b4fe6c4a"
+    },
+    {
+      "path": "Sources/Shears/Healing/HealingOptimizer.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/Healing/HealingOptimizer.swift",
+      "sha256": "5ba46408646ca1ee5d7f1f866f7e9a8c57b499a1e9f4502a7020c3ea218589b2"
+    },
+    {
+      "path": "Sources/Shears/Healing/HealingTypes.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/Healing/HealingTypes.swift",
+      "sha256": "592c841931e7e4691e91395b6ba09089e56e4c07cc68a949972696a0d76c7aad"
+    },
+    {
+      "path": "Sources/Shears/Healing/ExpertSelection.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/Healing/ExpertSelection.swift",
+      "sha256": "cc35d7d692d123b51fd33710485b4ec0759e0f1227ee6958daafdd15535737c8"
+    },
+    {
+      "path": "Sources/Shears/Healing/HealableMoE.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/Healing/HealableMoE.swift",
+      "sha256": "7cebc23aae0b342f8f81358424662f9f9ba509821ff864a7e36b2f331aeb2919"
+    },
+    {
+      "path": "Sources/Shears/Healing/HealingAdapters.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/Healing/HealingAdapters.swift",
+      "sha256": "41c4998cd27c168c4ce65d39c8c0d1bce7c7f77b12b722606a74a5acee97d57a"
+    },
+    {
+      "path": "Sources/Shears/Healing/PruneHealer.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/Healing/PruneHealer.swift",
+      "sha256": "d1697fa236fd8a9456bc8d8bcce77a6e5a4e99a2ad2cde5ab7e1ede722968c2d"
+    },
+    {
+      "path": "Sources/Shears/Runner/RowFile.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Sources/Shears/Runner/RowFile.swift",
+      "sha256": "2230c4f4d2fb48de34afb0acd3a3b12bf3619f80792e9e71c396dc5d5b829c00"
+    },
+    {
+      "path": "Tests/ShearsTests/PruningTests.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Tests/ShearsTests/PruningTests.swift",
+      "sha256": "45425edb2919f1c404a3c7f1c7f24307a5387506a2950827a4510ba9c179baa4",
+      "review_extent": "test names/assertions surveyed; no tests run"
+    },
+    {
+      "path": "Tests/ShearsTests/HealingCoreTests.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Tests/ShearsTests/HealingCoreTests.swift",
+      "sha256": "00c7c60de6b4dd5010209da9062b1974976ab64baeb67b5b3841717ba4138545",
+      "review_extent": "test names/assertions surveyed; no tests run"
+    },
+    {
+      "path": "Tests/ShearsTests/RouterAdapterTests.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Tests/ShearsTests/RouterAdapterTests.swift",
+      "sha256": "9e1856fd6cf5c05b03c7341227f70b35497d539c1911f2ce9644b6aa7019b1c0",
+      "review_extent": "test names/assertions surveyed; no tests run"
+    },
+    {
+      "path": "Tests/ShearsTests/HealingExportTests.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Tests/ShearsTests/HealingExportTests.swift",
+      "sha256": "109f9758d84ecb237c7be6f94daa4d807226aa7337e15b6a4fc13e75e5a76f83",
+      "review_extent": "test names/assertions surveyed; no tests run"
+    },
+    {
+      "path": "Tests/ShearsTests/TeacherPassTests.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Tests/ShearsTests/TeacherPassTests.swift",
+      "sha256": "145532077c5a5fa95fbfeabec070f0cc129b1eca265c795eb378accca9988920",
+      "review_extent": "test names/assertions surveyed; no tests run"
+    },
+    {
+      "path": "Tests/ShearsTests/BlockPipelineTests.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Tests/ShearsTests/BlockPipelineTests.swift",
+      "sha256": "a1b08abd95e02d8d66cc2c44b7d067f8017250f23ba6a21c9c2a77b4d8729849",
+      "review_extent": "test names/assertions surveyed; no tests run"
+    },
+    {
+      "path": "Tests/ShearsTests/QuantizationAwareTests.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Tests/ShearsTests/QuantizationAwareTests.swift",
+      "sha256": "bf71ef637b2fb53d6b5b55003e5605db171c64cce092f7d61d7b53b0c9b50ba0",
+      "review_extent": "test names/assertions surveyed; no tests run"
+    },
+    {
+      "path": "Tests/ShearsTests/QuantizedHealingTests.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Tests/ShearsTests/QuantizedHealingTests.swift",
+      "sha256": "3da591aaa76352994bc4b514968ec5bf13940f599f769d55cbfb58c6e383fe58",
+      "review_extent": "test names/assertions surveyed; no tests run"
+    },
+    {
+      "path": "Tests/ShearsTests/StoredTeacherTests.swift",
+      "url": "https://github.com/a1cd/Shears/blob/2938a6903df24ed6f9550df221192408d659d03d/Tests/ShearsTests/StoredTeacherTests.swift",
+      "sha256": "22d979c98b923ece5df07d9b6ff83d535549f4992ec8e48730631e3817a2ab99",
+      "review_extent": "test names/assertions surveyed; no tests run"
+    }
+  ],
+  "verification": {
+    "method": "Static documentation/source/public-contract/legal review; independent arithmetic fixtures",
+    "upstream_tests_executed": false,
+    "upstream_benchmarks_reproduced": false,
+    "models_downloaded": false,
+    "network_inference_performed": false,
+    "independent_examples_recomputed": true
+  },
+  "capability_limits": [
+    "Gemma 4 text is the reviewed production-specific model family; generic MoE components do not imply arbitrary model support",
+    "Qwen sparse MLP loader is synthetic-tested upstream, not verified on real checkpoints by this review",
+    "Tiny first-party MoE pruning/healing cannot establish large-model Gemma quality, byte-exact GGUF or memory equivalence",
+    "Do not conflate simple expert calibration ranking with reconstruction-aware subset search",
+    "Router top-k ties are backend-specific upstream; deterministic lower-ID routing is an explicit independent convention"
+  ],
+  "recommended_credit": "MoE pruning and teacher-guided low-rank healing informed by Shears, by Everett Wilber (a1cd), reviewed at 2938a6903df24ed6f9550df221192408d659d03d. Independently implemented from a behavioral specification; no Shears source or data incorporated.",
+  "spec_path": "Research/Specs/shears.md",
+  "spec_sha256": "8bf64ec8de4b4564a3abafe72d40769c539168b3ff3e7130d912b56be6378e8b"
+}

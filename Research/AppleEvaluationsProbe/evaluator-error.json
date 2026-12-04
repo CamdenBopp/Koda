@@ -1,0 +1,140 @@
+{
+  "durationInMilliseconds" : 0,
+  "endTime" : "2026-11-09T21:09:07.449Z",
+  "evaluationID" : "MatchedEvaluation",
+  "evaluationInfo" : {
+
+  },
+  "resultID" : "EB11D329-BB50-440F-8CEC-112407265DCD",
+  "results" : [
+    {
+      "absoluteError" : {
+        "evaluatorKind" : "custom",
+        "kind" : "score",
+        "value" : 0
+      },
+      "EvaluatorErrors" : null,
+      "exactMatch" : {
+        "evaluatorKind" : "custom",
+        "kind" : "pass",
+        "value" : true
+      },
+      "Expected" : "2",
+      "Input" : "{\n  \"expected\" : 2,\n  \"id\" : \"a\",\n  \"input\" : 1\n}",
+      "Response" : {
+        "typeName" : "Int",
+        "value" : "2"
+      }
+    },
+    {
+      "absoluteError" : {
+        "evaluatorKind" : "custom",
+        "kind" : "score",
+        "value" : 1
+      },
+      "EvaluatorErrors" : null,
+      "exactMatch" : {
+        "evaluatorKind" : "custom",
+        "kind" : "fail",
+        "value" : false
+      },
+      "Expected" : "5",
+      "Input" : "{\n  \"expected\" : 5,\n  \"id\" : \"b\",\n  \"input\" : 2\n}",
+      "Response" : {
+        "typeName" : "Int",
+        "value" : "4"
+      }
+    },
+    {
+      "absoluteError" : {
+        "evaluatorKind" : "custom",
+        "kind" : "score",
+        "value" : 0
+      },
+      "EvaluatorErrors" : null,
+      "exactMatch" : {
+        "evaluatorKind" : "custom",
+        "kind" : "pass",
+        "value" : true
+      },
+      "Expected" : "-6",
+      "Input" : "{\n  \"expected\" : -6,\n  \"id\" : \"c\",\n  \"input\" : -3\n}",
+      "Response" : {
+        "typeName" : "Int",
+        "value" : "-6"
+      }
+    },
+    {
+      "absoluteError" : {
+        "evaluatorKind" : "custom",
+        "kind" : "ignore",
+        "rationale" : "fixture requests ignore",
+        "value" : null
+      },
+      "EvaluatorErrors" : null,
+      "exactMatch" : {
+        "evaluatorKind" : "custom",
+        "kind" : "ignore",
+        "rationale" : "fixture requests ignore",
+        "value" : null
+      },
+      "Expected" : "999",
+      "Input" : "{\n  \"expected\" : 999,\n  \"id\" : \"skip\",\n  \"input\" : 0\n}",
+      "Response" : {
+        "typeName" : "Int",
+        "value" : "0"
+      }
+    },
+    {
+      "absoluteError" : {
+        "evaluatorKind" : "custom",
+        "kind" : "score",
+        "value" : 0
+      },
+      "EvaluatorErrors" : [
+        "[Evaluator<Fixture>] The operation couldn’t be completed. (main.FixtureError error 1.)"
+      ],
+      "exactMatch" : {
+        "kind" : "ignore",
+        "rationale" : "No inference was produced for this sample, so the metric was not evaluated.",
+        "value" : null
+      },
+      "Expected" : "1998",
+      "Input" : "{\n  \"expected\" : 1998,\n  \"id\" : \"error\",\n  \"input\" : 999\n}",
+      "Response" : {
+        "typeName" : "Int",
+        "value" : "1998"
+      }
+    }
+  ],
+  "runErrors" : {
+    "anyInferenceProduced" : true,
+    "evaluatorFailureCount" : 1,
+    "failingEvaluatorTypes" : [
+      "Evaluator<Fixture>"
+    ],
+    "inferenceFailureCount" : 0,
+    "metricsNotFound" : [
+
+    ]
+  },
+  "startTime" : "2026-11-09T21:09:07.449Z",
+  "summary" : [
+    {
+      "Mean of absoluteError" : {
+        "operation" : {
+          "metric" : "absoluteError",
+          "type" : "mean"
+        },
+        "value" : 0.25
+      },
+      "Mean of exactMatch" : {
+        "operation" : {
+          "metric" : "exactMatch",
+          "type" : "mean"
+        },
+        "value" : 0.66666666666666663
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-03",
+  "upstream": {
+    "url": "https://github.com/a1cd/Shears",
+    "revision": "2938a6903df24ed6f9550df221192408d659d03d",
+    "author": "Everett Wilber (a1cd)",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 Everett Wilber",
+    "licenseSHA256": {
+      "LICENSE": "0d15676af34d68050f3f87b80c36bdbbd5429d44dfb643657efd33cb30ca0818",
+      "THIRD_PARTY_NOTICES.md": "e93a5445ea80632745f5e4e2a3ae2c23d2be45761337e1009a3cb71f8191947f"
+    },
+    "implementationOrDataAdopted": false,
+    "review": "Fresh isolated analyst; coordinator read only language-neutral specification. Exact legal texts retained."
+  },
+  "tests": {
+    "core": 96,
+    "MLX": 50,
+    "newPruningTests": 10,
+    "AppleEvaluationsRerun": false
+  },
+  "execution": "Independent Swift Float64 untrained two-block vector MoE fixture; no production Gemma/Qwen inference.",
+  "runs": {
+    "reference": "Runs/shears-reference-2026-12-03-002",
+    "tensorPruning": "Runs/shears-tensors-2026-12-03-001",
+    "adapterHealing": "Runs/shears-adapter-2026-12-03-001"
+  },
+  "reportSHA256": {
+    "Runs/shears-reference-2026-12-03-002/report.json": "9d0b3ddd3847bea71b275c74c244307fbac1ae13ac38558bd06c3592d4ecd3c2",
+    "Runs/shears-tensors-2026-12-03-001/report.json": "82d80f5cf74d8fa078f91cc017fe17a0b2dc93570dcd7261ffc71fe568008721",
+    "Runs/shears-adapter-2026-12-03-001/report.json": "f7deb34e30d7432b3d776fc9072432bcd5989c00525772e0797a8a651b34933e"
+  },
+  "sourceSHA256": {
+    "Package.swift": "17417feb5f294a8aa4068eb302ac731c4bf3431e3672a290b03555bd18b981a0",
+    "Sources/Koda/Exports.swift": "e213fadba634b5361f7ca3cb13165d010d0c4ef03f50b885c31cb827cf15a69c",
+    "Sources/KodaCLI/KodaCLI.swift": "965ca2b84ac709bb424422400f269395792307bc552e665b709db00a395c542f",
+    "Tests/KodaTests/PruningTests.swift": "4b09bbabdfb8b7df4b2dd3d5022f895bb599baa8cfe0a6b3d6d9e19dd61e1368",
+    "Documentation/ExpertPruning.md": "3c3822c519c2052046297a4192ad569e57bc35cf7dec0fbe7994fe6525ccaa7a",
+    "ThirdPartyNotices/README.md": "8304bff200d6d364228648c0769f5488d61866472c3e25d021a1daa4012fd06e",
+    "Research/Specs/shears.md": "8bf64ec8de4b4564a3abafe72d40769c539168b3ff3e7130d912b56be6378e8b",
+    "Research/Artifacts/shears-repository.json": "edd4c3dcbd8fe9201f9d492c23e4849c3f7f47a8e6376b5a7b41689eaf785854",
+    "Sources/KodaPruning/Healing.swift": "30d8abaef6b7b7435021e98c13d15f9faef00463eb5f50e295c25197849d22a5",
+    "Sources/KodaPruning/HealingArtifacts.swift": "b46686a31877b63344f819e1d14421fa5da3d2ea01bc1b7ef02a328ca75cf0e9",
+    "Sources/KodaPruning/Reference.swift": "697cb441f0fdc88fb35ba2dcd5d944015ab1ea04e453d04733aeb28f6e9eb5a6",
+    "Sources/KodaPruning/Routing.swift": "05482c79ed8a31d66f15e7d173b95ca0ecd9b06dd9ca064ab59af76b8e0a89e5",
+    "Sources/KodaPruning/TensorPruning.swift": "f82beb806f3540257290fbe10a4cd3087f00a04c9036e31f752fa09ce0681472"
+  },
+  "checkerBinarySHA256": "056a23c04723a6d831da78c8bd7b4e90126f616627b7f994fb080d75671907cb",
+  "reference": {
+    "seed": 614,
+    "trainingRows": 32,
+    "heldOutRows": 16,
+    "expertsBefore": 8,
+    "expertsAfter": 4,
+    "retainedOriginalIDs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "trainingLosses": [
+      {
+        "before": 0.009428498822843587,
+        "after": 0.006594355362070356,
+        "updates": 80
+      },
+      {
+        "before": 0.009679235537359885,
+        "after": 0.006195259088574774,
+        "updates": 80
+      }
+    ],
+    "unhealedHeldOutPin": 0.020549953461165973,
+    "healedHeldOutPin": 0.030023520331847346,
+    "heldOutUsedForSelection": false,
+    "heldOutImprovementClaim": false,
+    "reopenedForwardAndTrainingReplay": "exact"
+  },
+  "tensorPruning": {
+    "keptIDs": [
+      1,
+      2
+    ],
+    "sourceSHA256": "51bdf1848608d37e28c523858218fecf243f1a1f7bf4aec3c927027672205b32",
+    "payloadBytesBefore": 1568,
+    "payloadBytesAfter": 784,
+    "retainedAndUntouchedPayloads": "Exact source-byte replay; no dtype conversion",
+    "completeModelExport": false
+  },
+  "adapterHealing": {
+    "initialLoss": 0.009428498822843587,
+    "finalLoss": 0.006594355362070356,
+    "updates": 80,
+    "lossHistoryAndFactorsReplay": "exact",
+    "independentTrainingMatchesFixture": true
+  },
+  "adversarial": [
+    {
+      "name": "forged retained payload with updated hash",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda: Pruned tensor replay differs: expert-scales"
+    },
+    {
+      "name": "forged selection with updated hash",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda: Pruning statistics/keep-set replay differs"
+    },
+    {
+      "name": "empty keep set rejected",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda: Invalid expert-pruning configuration"
+    },
+    {
+      "name": "wrong exact source rejected",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda: Invalid pruning report/source identity"
+    },
+    {
+      "name": "forged trained adapter with updated hash",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda: Teacher-guided fixed-step replay differs"
+    },
+    {
+      "name": "existing pruning output refused",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda: Staging destination exists or is not a file URL"
+    },
+    {
+      "name": "SIGINT during fixed-step healing",
+      "exitCode": 130,
+      "expected": 130,
+      "passed": true,
+      "published": false,
+      "remainingLeases": 0,
+      "output": "koda: signal 2; cancellation requested, waiting for the current step to finish.\nkoda: cancelled"
+    }
+  ],
+  "limits": [
+    "Production Gemma/Qwen model adapters, swap search, full end-to-end/dirty phases, QAT/GGUF, inference server and streamed prepasses not implemented.",
+    "Reference adapter site is shared block residual, not upstream per-expert/router/attention coverage.",
+    "Float64 and stable routing ties differ from upstream numeric/tie contracts.",
+    "Fixed positive learning rate, no correction/clipping/skips/schedule/resume; separate block optimizers are not a globally averaged-gradient implementation.",
+    "All-zero pin weight rejected; hidden pin denominator floors at1 while KL normalizes by weight sum.",
+    "Tensor axes and complete expert-state coverage are caller assertions. Weight-only output cannot bypass accepted-model materialization.",
+    "Training samples and declared model/vocabulary identities are not authenticated by replay.",
+    "No language quality, large-model memory/throughput, storage-cast equivalence or upstream benchmark reproduction claim.",
+    "Held-out reference pin worsened; frozen data/settings unchanged."
+  ]
+}

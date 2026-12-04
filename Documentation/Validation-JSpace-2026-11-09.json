@@ -1,0 +1,1915 @@
+{
+  "adversarialChecks": {
+    "changedLensBytes": {
+      "exit": 1,
+      "output": "koda-mlx: J-space artifact bytes changed: lens.json"
+    },
+    "frozenConfigChangedWithUpdatedHash": {
+      "exit": 1,
+      "output": "koda-mlx: J-space frozen configuration mismatch"
+    },
+    "liveFitCancellation": {
+      "exit": 130,
+      "lastCompletedProgress": {
+        "completedRows": 33,
+        "kind": "diagnostic-not-resume-state",
+        "prompt": 0,
+        "runID": "712D43B4-ACA7-40C4-9746-9EE6DC82F484",
+        "width": 576
+      },
+      "message": "koda: signal 2; cancellation requested, waiting for the current step to finish.\nkoda-mlx: cancelled",
+      "publishedOutputExists": false,
+      "remainingLeases": []
+    },
+    "meanMatrixChangedWithUpdatedHash": {
+      "exit": 1,
+      "output": "koda-mlx: J-space matrices disagree with equal-prompt Float32 mean"
+    },
+    "missingCellWithUpdatedHash": {
+      "exit": 1,
+      "output": "koda-mlx: Missing/duplicate J-space cells"
+    },
+    "modifiedResidualFreshReplayRejected": {
+      "exit": 1,
+      "output": "koda-mlx: Fresh J-space readout differs from saved residuals, scores, tokens or ranks"
+    },
+    "modifiedResidualStructurallyConsistent": {
+      "exit": 0,
+      "output": "J-space artifact consistency: 2 complete prompt matrices, equal-prompt mean and readout census; inference not rerun"
+    },
+    "wrongModelBinding": {
+      "exit": 1,
+      "output": "koda-mlx: J-space lens belongs to a different model/tokenizer/decoder/precision"
+    }
+  },
+  "environment": "macOS 27.2, Xcode 27.1, Swift 6.4, Apple silicon 16 GB; local execution",
+  "interpretation": "Real locally fitted averaged residual Jacobians; no finite-difference fitting or imported tensors. Two/six-prompt fits are exploratory, with mixed/noisy semantic readouts. All four inspections replay exactly and fresh directional probes pass. No workspace-recovery, cognition, reasoning-efficiency, consciousness or live-steering claim. Fresh verification samples matrix projections, not all matrix entries.",
+  "recordedAtUTC": "2026-11-10T03:02:13.399336+00:00",
+  "remoteCIExecuted": false,
+  "research": {
+    "assetRepositoryRevision": "d2527c3cdbaa60dd4b65cbca1604921f044e989a",
+    "cachedSmallModelPrefitsAvailable": false,
+    "isolationNote": "Fresh analysts performed implementation reviews. Coordinator saw public README while resolving official link, and public research paper; no implementation files opened.",
+    "license": "Apache-2.0; no implementation/data adopted",
+    "officialRepositoryRevision": "581d398613e5602a5af361e1c34d3a92ea82ba8e"
+  },
+  "runs": [
+    {
+      "artifactBytes": {
+        "configuration.json": 1034,
+        "fit.json": 48411431,
+        "lens.json": 13967197,
+        "readout-0.json": 337140,
+        "readout-1.json": 328108
+      },
+      "artifactSHA256": {
+        "configuration.json": "cb17d6b17d5a2b05f893346fe8035093a50780201ba486d85fa8430f1923db74",
+        "fit.json": "ba1a328d6bb169aa44c12b0dd77f62f2ed9d774702ca8e0211b28e7fe2e8a8e7",
+        "lens.json": "340e37db97e3645a6882acadc7138d5507d79a5a7b42af52f3c0e11e509597e3",
+        "readout-0.json": "9b77ac008a308f70782ab1916ea374604956b937a3e04ad04f65ddcc6121edd2",
+        "readout-1.json": "4c721089417c140a588baf86fc7d545d3e48ec3ac780d459d80045a09400e904"
+      },
+      "binding": {
+        "architecture": "llama",
+        "artifacts": {
+          "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+          "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+          "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+          "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+        },
+        "compute": "all-real-parameters-float32;raw-text-special-tokens;nil-cache",
+        "decoder": "rmsnorm+tied-embedding",
+        "layerCount": 30,
+        "modelID": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "producer": "koda-jspace-vjp-1;float32-parameters;nil-cache;post-block;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "vocabulary": 49152,
+        "width": 576
+      },
+      "calibration": [
+        {
+          "id": "workshop",
+          "sourceLayers": [
+            0,
+            14
+          ],
+          "text": "In a quiet workshop, a person placed a copper kettle beside a blue cup before opening the window to let the morning air inside.",
+          "tokenCount": 26,
+          "validPositions": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "id": "garden",
+          "sourceLayers": [
+            0,
+            14
+          ],
+          "text": "After the rain stopped, the gardener returned the tools to a wooden shelf and checked the young plants growing near the stone wall.",
+          "tokenCount": 25,
+          "validPositions": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        }
+      ],
+      "configuration": {
+        "calibration": [
+          {
+            "id": "workshop",
+            "text": "In a quiet workshop, a person placed a copper kettle beside a blue cup before opening the window to let the morning air inside."
+          },
+          {
+            "id": "garden",
+            "text": "After the rain stopped, the gardener returned the tools to a wooden shelf and checked the young plants growing near the stone wall."
+          }
+        ],
+        "id": "small-read-only-jacobian-lens-1",
+        "inspection": [
+          {
+            "id": "geography",
+            "positions": [
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1
+            ],
+            "text": "The country shaped like a boot has a capital named"
+          },
+          {
+            "id": "arithmetic",
+            "positions": [
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1
+            ],
+            "text": "Compute three times four, then add two. The result is"
+          }
+        ],
+        "maximumTokens": 48,
+        "schemaVersion": 1,
+        "skipFirst": 16,
+        "sourceLayers": [
+          0,
+          14
+        ],
+        "topK": 8,
+        "trackedTokenIDs": []
+      },
+      "directory": "Runs/jspace-smol-fit-001",
+      "elapsedSeconds": 84.18227696418762,
+      "initialProbes": [
+        {
+          "binding": {
+            "architecture": "llama",
+            "artifacts": {
+              "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+              "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+              "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+              "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+              "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+              "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+            },
+            "compute": "all-real-parameters-float32;raw-text-special-tokens;nil-cache",
+            "decoder": "rmsnorm+tied-embedding",
+            "layerCount": 30,
+            "modelID": "HuggingFaceTB/SmolLM2-135M-Instruct",
+            "producer": "koda-jspace-vjp-1;float32-parameters;nil-cache;post-block;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+            "vocabulary": 49152,
+            "width": 576
+          },
+          "decoderParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          },
+          "derivativeChecks": [
+            {
+              "absoluteTolerance": 0.005,
+              "analytic": 0.17464981704087595,
+              "finiteDifferences": [
+                0.17489409738002948,
+                0.17472165515552973
+              ],
+              "layer": 0,
+              "relativeTolerance": 0.03,
+              "seed": 907,
+              "steps": [
+                0.02,
+                0.01
+              ]
+            },
+            {
+              "absoluteTolerance": 0.005,
+              "analytic": 0.0012645585262087977,
+              "finiteDifferences": [
+                0.0012940544655393182,
+                0.000687289896994514
+              ],
+              "layer": 14,
+              "relativeTolerance": 0.03,
+              "seed": 907,
+              "steps": [
+                0.02,
+                0.01
+              ]
+            }
+          ],
+          "elapsedSeconds": 1.842532992362976,
+          "inputTokenIDs": [
+            788,
+            253,
+            8354,
+            11992,
+            28,
+            253,
+            1055,
+            4294,
+            253,
+            8548,
+            44328,
+            19032,
+            253,
+            4461,
+            7118,
+            1092,
+            6021,
+            260,
+            5700,
+            288,
+            1303,
+            260,
+            5738,
+            1512,
+            2972,
+            30
+          ],
+          "maximumCausalityError": 0,
+          "restorationParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          },
+          "skipFirst": 16,
+          "sourceLayers": [
+            0,
+            14
+          ],
+          "wrapperParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          }
+        }
+      ],
+      "inspections": [
+        {
+          "SHA256": "9b77ac008a308f70782ab1916ea374604956b937a3e04ad04f65ddcc6121edd2",
+          "cellCount": 30,
+          "decoderMaximumError": 0,
+          "file": "readout-0.json",
+          "inputTokenIDs": [
+            504,
+            1798,
+            7957,
+            702,
+            253,
+            17355,
+            553,
+            253,
+            3575,
+            3365
+          ],
+          "jacobianTop1": [
+            {
+              "display": "pend",
+              "layer": 0,
+              "position": 4,
+              "score": 13.979479789733887,
+              "tokenID": 19026
+            },
+            {
+              "display": "ers",
+              "layer": 0,
+              "position": 5,
+              "score": 26.741443634033203,
+              "tokenID": 366
+            },
+            {
+              "display": "rots",
+              "layer": 0,
+              "position": 6,
+              "score": 16.036514282226562,
+              "tokenID": 13073
+            },
+            {
+              "display": "radd",
+              "layer": 0,
+              "position": 7,
+              "score": 13.40014362335205,
+              "tokenID": 39979
+            },
+            {
+              "display": " theorists",
+              "layer": 0,
+              "position": 8,
+              "score": 15.316526412963867,
+              "tokenID": 29252
+            },
+            {
+              "display": "oples",
+              "layer": 0,
+              "position": 9,
+              "score": 10.660815238952637,
+              "tokenID": 7008
+            },
+            {
+              "display": "icken",
+              "layer": 14,
+              "position": 4,
+              "score": 23.54693603515625,
+              "tokenID": 41166
+            },
+            {
+              "display": "strap",
+              "layer": 14,
+              "position": 5,
+              "score": 34.04521942138672,
+              "tokenID": 30220
+            },
+            {
+              "display": " extruder",
+              "layer": 14,
+              "position": 6,
+              "score": 24.63374900817871,
+              "tokenID": 29737
+            },
+            {
+              "display": " stool",
+              "layer": 14,
+              "position": 7,
+              "score": 24.06022071838379,
+              "tokenID": 21019
+            },
+            {
+              "display": "ite",
+              "layer": 14,
+              "position": 8,
+              "score": 19.58431625366211,
+              "tokenID": 663
+            },
+            {
+              "display": " fountain",
+              "layer": 14,
+              "position": 9,
+              "score": 13.00979232788086,
+              "tokenID": 29905
+            }
+          ],
+          "ordinaryTop1DifferentCount": 12,
+          "positions": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "prompt": "The country shaped like a boot has a capital named",
+          "sourceLayers": [
+            0,
+            14
+          ],
+          "trackedTokenCount": 22
+        },
+        {
+          "SHA256": "4c721089417c140a588baf86fc7d545d3e48ec3ac780d459d80045a09400e904",
+          "cellCount": 30,
+          "decoderMaximumError": 0,
+          "file": "readout-1.json",
+          "inputTokenIDs": [
+            45319,
+            1296,
+            1711,
+            1876,
+            28,
+            965,
+            803,
+            827,
+            30,
+            378,
+            966,
+            314
+          ],
+          "jacobianTop1": [
+            {
+              "display": "lying",
+              "layer": 0,
+              "position": 6,
+              "score": 22.225341796875,
+              "tokenID": 2150
+            },
+            {
+              "display": " legis",
+              "layer": 0,
+              "position": 7,
+              "score": 11.385684967041016,
+              "tokenID": 4901
+            },
+            {
+              "display": "\ufffd\ufffd",
+              "layer": 0,
+              "position": 8,
+              "score": 13.644370079040527,
+              "tokenID": 44847
+            },
+            {
+              "display": "radd",
+              "layer": 0,
+              "position": 9,
+              "score": 17.12835121154785,
+              "tokenID": 39979
+            },
+            {
+              "display": "ing",
+              "layer": 0,
+              "position": 10,
+              "score": 17.52001953125,
+              "tokenID": 274
+            },
+            {
+              "display": "ouds",
+              "layer": 0,
+              "position": 11,
+              "score": 17.68965721130371,
+              "tokenID": 9381
+            },
+            {
+              "display": "/",
+              "layer": 14,
+              "position": 6,
+              "score": 25.90519142150879,
+              "tokenID": 31
+            },
+            {
+              "display": "/",
+              "layer": 14,
+              "position": 7,
+              "score": 25.171062469482422,
+              "tokenID": 31
+            },
+            {
+              "display": "/~",
+              "layer": 14,
+              "position": 8,
+              "score": 20.190279006958008,
+              "tokenID": 38392
+            },
+            {
+              "display": " python",
+              "layer": 14,
+              "position": 9,
+              "score": 19.71906089782715,
+              "tokenID": 11129
+            },
+            {
+              "display": " of",
+              "layer": 14,
+              "position": 10,
+              "score": 23.608829498291016,
+              "tokenID": 282
+            },
+            {
+              "display": " landfill",
+              "layer": 14,
+              "position": 11,
+              "score": 20.542051315307617,
+              "tokenID": 22856
+            }
+          ],
+          "ordinaryTop1DifferentCount": 12,
+          "positions": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "prompt": "Compute three times four, then add two. The result is",
+          "sourceLayers": [
+            0,
+            14
+          ],
+          "trackedTokenCount": 20
+        }
+      ],
+      "operatorDiagnostics": [
+        {
+          "frobeniusDistanceFromIdentity": 62.62590112808831,
+          "frobeniusNorm": 59.580935902533895,
+          "layer": 0
+        },
+        {
+          "frobeniusDistanceFromIdentity": 43.64118567352008,
+          "frobeniusNorm": 42.34146456016908,
+          "layer": 14
+        }
+      ],
+      "peakMLXBytes": 808073096,
+      "reportSHA256": "ef6353b533a7fe74dd94c5b39fb2f682e187fbc624861471a99f15d3afdef4e8",
+      "runID": "E950F25E-0BE6-4474-AD4C-DAAFE3C96B51",
+      "verification": {
+        "exactReadoutCount": 2,
+        "freshProbe": {
+          "binding": {
+            "architecture": "llama",
+            "artifacts": {
+              "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+              "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+              "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+              "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+              "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+              "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+            },
+            "compute": "all-real-parameters-float32;raw-text-special-tokens;nil-cache",
+            "decoder": "rmsnorm+tied-embedding",
+            "layerCount": 30,
+            "modelID": "HuggingFaceTB/SmolLM2-135M-Instruct",
+            "producer": "koda-jspace-vjp-1;float32-parameters;nil-cache;post-block;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+            "vocabulary": 49152,
+            "width": 576
+          },
+          "decoderParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          },
+          "derivativeChecks": [
+            {
+              "absoluteTolerance": 0.005,
+              "analytic": 0.17464981704087595,
+              "finiteDifferences": [
+                0.17489409738002948,
+                0.17472165515552973
+              ],
+              "layer": 0,
+              "relativeTolerance": 0.03,
+              "seed": 907,
+              "steps": [
+                0.02,
+                0.01
+              ]
+            },
+            {
+              "absoluteTolerance": 0.005,
+              "analytic": 0.0012645585262087977,
+              "finiteDifferences": [
+                0.0012940544655393182,
+                0.000687289896994514
+              ],
+              "layer": 14,
+              "relativeTolerance": 0.03,
+              "seed": 907,
+              "steps": [
+                0.02,
+                0.01
+              ]
+            }
+          ],
+          "elapsedSeconds": 1.7128729820251465,
+          "inputTokenIDs": [
+            788,
+            253,
+            8354,
+            11992,
+            28,
+            253,
+            1055,
+            4294,
+            253,
+            8548,
+            44328,
+            19032,
+            253,
+            4461,
+            7118,
+            1092,
+            6021,
+            260,
+            5700,
+            288,
+            1303,
+            260,
+            5738,
+            1512,
+            2972,
+            30
+          ],
+          "maximumCausalityError": 0,
+          "restorationParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          },
+          "skipFirst": 16,
+          "sourceLayers": [
+            0,
+            14
+          ],
+          "wrapperParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          }
+        },
+        "lensSHA256": "340e37db97e3645a6882acadc7138d5507d79a5a7b42af52f3c0e11e509597e3",
+        "maximumOperatorProbeError": 1.675822871582966e-07,
+        "reportSHA256": "ef6353b533a7fe74dd94c5b39fb2f682e187fbc624861471a99f15d3afdef4e8",
+        "runID": "E950F25E-0BE6-4474-AD4C-DAAFE3C96B51",
+        "schemaVersion": 1,
+        "semantics": "Fresh exact-base Float32 model: repeat VJP/finite-difference/causality/decoder checks, compare independent directional projections against first calibration matrices, replay every inspection residual and saved top/tracked score/rank exactly. Entire matrix fitting was not repeated; no semantic or cognitive claim."
+      },
+      "verificationFile": "Runs/jspace-smol-verification-001.json",
+      "verificationSHA256": "7a3441f69bd88262d93a07f7e7c856954821ff71bd9ed42e16cae70ed002373e"
+    },
+    {
+      "artifactBytes": {
+        "configuration.json": 1850,
+        "fit.json": 57584787,
+        "lens.json": 7049677,
+        "readout-0.json": 194224,
+        "readout-1.json": 194421
+      },
+      "artifactSHA256": {
+        "configuration.json": "e716e9e8462784caf31ee418d6e8a4aff26b1df3fcccf4578bb3d48f574e6a35",
+        "fit.json": "a8319106b31076ec4028950f3811b3361ee4008d12f92cb2d3c8c4202aec5f67",
+        "lens.json": "c6b7dcc7e130dd29fe3dec67832787f27ad12705c8d5d3e29b5facb5c7145abb",
+        "readout-0.json": "c313e0f999a6972e598d46591543df93e3bbc44dc8683dd0fe8732258cd9f95f",
+        "readout-1.json": "4577ae2bd67761c1368e7d3c9c70c2c222255e7c6d0c3b34f5832c5974ce9be8"
+      },
+      "binding": {
+        "architecture": "llama",
+        "artifacts": {
+          "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+          "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+          "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+          "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+        },
+        "compute": "all-real-parameters-float32;raw-text-special-tokens;nil-cache",
+        "decoder": "rmsnorm+tied-embedding",
+        "layerCount": 30,
+        "modelID": "HuggingFaceTB/SmolLM2-135M-Instruct",
+        "producer": "koda-jspace-vjp-1;float32-parameters;nil-cache;post-block;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "vocabulary": 49152,
+        "width": 576
+      },
+      "calibration": [
+        {
+          "id": "workshop",
+          "sourceLayers": [
+            14
+          ],
+          "text": "In a quiet workshop, a person placed a copper kettle beside a blue cup before opening the window to let the morning air inside.",
+          "tokenCount": 26,
+          "validPositions": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "id": "garden",
+          "sourceLayers": [
+            14
+          ],
+          "text": "After the rain stopped, the gardener returned the tools to a wooden shelf and checked the young plants growing near the stone wall.",
+          "tokenCount": 25,
+          "validPositions": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "id": "harbor",
+          "sourceLayers": [
+            14
+          ],
+          "text": "On a windy afternoon, clouds gathered above the harbor while a small fishing boat returned to the dock and its crew secured the ropes.",
+          "tokenCount": 26,
+          "validPositions": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "id": "library",
+          "sourceLayers": [
+            14
+          ],
+          "text": "The library kept maps, letters, and travel journals in labeled boxes so that visitors could compare descriptions of the same region across different years.",
+          "tokenCount": 27,
+          "validPositions": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "id": "freezing",
+          "sourceLayers": [
+            14
+          ],
+          "text": "When water freezes, its structure changes as the molecules form a regular arrangement, and the resulting ice occupies more space than the liquid did.",
+          "tokenCount": 27,
+          "validPositions": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "id": "rehearsal",
+          "sourceLayers": [
+            14
+          ],
+          "text": "During the rehearsal, the violin player listened to the piano before repeating the melody more slowly, giving every note enough time to settle.",
+          "tokenCount": 26,
+          "validPositions": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
+        }
+      ],
+      "configuration": {
+        "calibration": [
+          {
+            "id": "workshop",
+            "text": "In a quiet workshop, a person placed a copper kettle beside a blue cup before opening the window to let the morning air inside."
+          },
+          {
+            "id": "garden",
+            "text": "After the rain stopped, the gardener returned the tools to a wooden shelf and checked the young plants growing near the stone wall."
+          },
+          {
+            "id": "harbor",
+            "text": "On a windy afternoon, clouds gathered above the harbor while a small fishing boat returned to the dock and its crew secured the ropes."
+          },
+          {
+            "id": "library",
+            "text": "The library kept maps, letters, and travel journals in labeled boxes so that visitors could compare descriptions of the same region across different years."
+          },
+          {
+            "id": "freezing",
+            "text": "When water freezes, its structure changes as the molecules form a regular arrangement, and the resulting ice occupies more space than the liquid did."
+          },
+          {
+            "id": "rehearsal",
+            "text": "During the rehearsal, the violin player listened to the piano before repeating the melody more slowly, giving every note enough time to settle."
+          }
+        ],
+        "id": "six-prompt-exploratory-jacobian-lens-1",
+        "inspection": [
+          {
+            "id": "boats",
+            "positions": [
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1
+            ],
+            "text": "Two small boats moved slowly across the lake. One carried a"
+          },
+          {
+            "id": "telescope",
+            "positions": [
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1
+            ],
+            "text": "An astronomer checked the telescope after the sky became dark."
+          }
+        ],
+        "maximumTokens": 48,
+        "schemaVersion": 1,
+        "skipFirst": 16,
+        "sourceLayers": [
+          14
+        ],
+        "topK": 8,
+        "trackedTokenIDs": []
+      },
+      "directory": "Runs/jspace-smol-six-001",
+      "elapsedSeconds": 305.01236402988434,
+      "initialProbes": [
+        {
+          "binding": {
+            "architecture": "llama",
+            "artifacts": {
+              "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+              "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+              "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+              "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+              "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+              "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+            },
+            "compute": "all-real-parameters-float32;raw-text-special-tokens;nil-cache",
+            "decoder": "rmsnorm+tied-embedding",
+            "layerCount": 30,
+            "modelID": "HuggingFaceTB/SmolLM2-135M-Instruct",
+            "producer": "koda-jspace-vjp-1;float32-parameters;nil-cache;post-block;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+            "vocabulary": 49152,
+            "width": 576
+          },
+          "decoderParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          },
+          "derivativeChecks": [
+            {
+              "absoluteTolerance": 0.005,
+              "analytic": 0.0012645585262087977,
+              "finiteDifferences": [
+                0.0012940544655393182,
+                0.000687289896994514
+              ],
+              "layer": 14,
+              "relativeTolerance": 0.03,
+              "seed": 907,
+              "steps": [
+                0.02,
+                0.01
+              ]
+            }
+          ],
+          "elapsedSeconds": 2.2540390491485596,
+          "inputTokenIDs": [
+            788,
+            253,
+            8354,
+            11992,
+            28,
+            253,
+            1055,
+            4294,
+            253,
+            8548,
+            44328,
+            19032,
+            253,
+            4461,
+            7118,
+            1092,
+            6021,
+            260,
+            5700,
+            288,
+            1303,
+            260,
+            5738,
+            1512,
+            2972,
+            30
+          ],
+          "maximumCausalityError": 0,
+          "restorationParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          },
+          "skipFirst": 16,
+          "sourceLayers": [
+            14
+          ],
+          "wrapperParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          }
+        }
+      ],
+      "inspections": [
+        {
+          "SHA256": "c313e0f999a6972e598d46591543df93e3bbc44dc8683dd0fe8732258cd9f95f",
+          "cellCount": 18,
+          "decoderMaximumError": 0,
+          "file": "readout-0.json",
+          "inputTokenIDs": [
+            10345,
+            1165,
+            13768,
+            4935,
+            6351,
+            1699,
+            260,
+            8690,
+            30,
+            1963,
+            4891,
+            253
+          ],
+          "jacobianTop1": [
+            {
+              "display": " valleys",
+              "layer": 14,
+              "position": 6,
+              "score": 23.71336555480957,
+              "tokenID": 20232
+            },
+            {
+              "display": ".",
+              "layer": 14,
+              "position": 7,
+              "score": 25.817834854125977,
+              "tokenID": 30
+            },
+            {
+              "display": " prairies",
+              "layer": 14,
+              "position": 8,
+              "score": 18.89947509765625,
+              "tokenID": 40623
+            },
+            {
+              "display": " of",
+              "layer": 14,
+              "position": 9,
+              "score": 22.957233428955078,
+              "tokenID": 282
+            },
+            {
+              "display": " cargo",
+              "layer": 14,
+              "position": 10,
+              "score": 21.691516876220703,
+              "tokenID": 16545
+            },
+            {
+              "display": " tray",
+              "layer": 14,
+              "position": 11,
+              "score": 22.311227798461914,
+              "tokenID": 25477
+            }
+          ],
+          "ordinaryTop1DifferentCount": 6,
+          "positions": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "prompt": "Two small boats moved slowly across the lake. One carried a",
+          "sourceLayers": [
+            14
+          ],
+          "trackedTokenCount": 14
+        },
+        {
+          "SHA256": "4577ae2bd67761c1368e7d3c9c70c2c222255e7c6d0c3b34f5832c5974ce9be8",
+          "cellCount": 18,
+          "decoderMaximumError": 0,
+          "file": "readout-1.json",
+          "inputTokenIDs": [
+            2089,
+            25498,
+            12775,
+            260,
+            13776,
+            990,
+            260,
+            6376,
+            2163,
+            3605,
+            30
+          ],
+          "jacobianTop1": [
+            {
+              "display": " which",
+              "layer": 14,
+              "position": 5,
+              "score": 27.269529342651367,
+              "tokenID": 527
+            },
+            {
+              "display": " barbecue",
+              "layer": 14,
+              "position": 6,
+              "score": 22.114721298217773,
+              "tokenID": 48309
+            },
+            {
+              "display": "lings",
+              "layer": 14,
+              "position": 7,
+              "score": 27.87910270690918,
+              "tokenID": 13501
+            },
+            {
+              "display": "\u00a0",
+              "layer": 14,
+              "position": 8,
+              "score": 24.8906192779541,
+              "tokenID": 15442
+            },
+            {
+              "display": "ened",
+              "layer": 14,
+              "position": 9,
+              "score": 31.446897506713867,
+              "tokenID": 2302
+            },
+            {
+              "display": " Hypothesis",
+              "layer": 14,
+              "position": 10,
+              "score": 23.809619903564453,
+              "tokenID": 41189
+            }
+          ],
+          "ordinaryTop1DifferentCount": 6,
+          "positions": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "prompt": "An astronomer checked the telescope after the sky became dark.",
+          "sourceLayers": [
+            14
+          ],
+          "trackedTokenCount": 14
+        }
+      ],
+      "operatorDiagnostics": [
+        {
+          "frobeniusDistanceFromIdentity": 35.84116156904164,
+          "frobeniusNorm": 34.31932840100673,
+          "layer": 14
+        }
+      ],
+      "peakMLXBytes": 808073096,
+      "reportSHA256": "6c182016a5adad98314c3357b591eb21d158f8a51692b7a928b7c341d304bac0",
+      "runID": "61B5F1E4-563A-465F-BD3D-7EE93712CCF1",
+      "verification": {
+        "exactReadoutCount": 2,
+        "freshProbe": {
+          "binding": {
+            "architecture": "llama",
+            "artifacts": {
+              "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+              "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+              "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+              "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+              "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+              "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+            },
+            "compute": "all-real-parameters-float32;raw-text-special-tokens;nil-cache",
+            "decoder": "rmsnorm+tied-embedding",
+            "layerCount": 30,
+            "modelID": "HuggingFaceTB/SmolLM2-135M-Instruct",
+            "producer": "koda-jspace-vjp-1;float32-parameters;nil-cache;post-block;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+            "vocabulary": 49152,
+            "width": 576
+          },
+          "decoderParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          },
+          "derivativeChecks": [
+            {
+              "absoluteTolerance": 0.005,
+              "analytic": 0.0012645585262087977,
+              "finiteDifferences": [
+                0.0012940544655393182,
+                0.000687289896994514
+              ],
+              "layer": 14,
+              "relativeTolerance": 0.03,
+              "seed": 907,
+              "steps": [
+                0.02,
+                0.01
+              ]
+            }
+          ],
+          "elapsedSeconds": 1.7979400157928467,
+          "inputTokenIDs": [
+            788,
+            253,
+            8354,
+            11992,
+            28,
+            253,
+            1055,
+            4294,
+            253,
+            8548,
+            44328,
+            19032,
+            253,
+            4461,
+            7118,
+            1092,
+            6021,
+            260,
+            5700,
+            288,
+            1303,
+            260,
+            5738,
+            1512,
+            2972,
+            30
+          ],
+          "maximumCausalityError": 0,
+          "restorationParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          },
+          "skipFirst": 16,
+          "sourceLayers": [
+            14
+          ],
+          "wrapperParity": {
+            "comparedValues": 1277952,
+            "perPositionMaximumError": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "positions": 26,
+            "vocabulary": 49152
+          }
+        },
+        "lensSHA256": "c6b7dcc7e130dd29fe3dec67832787f27ad12705c8d5d3e29b5facb5c7145abb",
+        "maximumOperatorProbeError": 1.9610830672041335e-09,
+        "reportSHA256": "6c182016a5adad98314c3357b591eb21d158f8a51692b7a928b7c341d304bac0",
+        "runID": "61B5F1E4-563A-465F-BD3D-7EE93712CCF1",
+        "schemaVersion": 1,
+        "semantics": "Fresh exact-base Float32 model: repeat VJP/finite-difference/causality/decoder checks, compare independent directional projections against first calibration matrices, replay every inspection residual and saved top/tracked score/rank exactly. Entire matrix fitting was not repeated; no semantic or cognitive claim."
+      },
+      "verificationFile": "Runs/jspace-smol-six-verification-001.json",
+      "verificationSHA256": "77a6a7b5a6ab9319d2c490a68d10c0b5c104f48ad2f70a650d7e44e46126e255"
+    }
+  ],
+  "schemaVersion": 1,
+  "sourceSHA256": {
+    "Examples/jspace-six-prompt.json": "442767f8304ba07b51bafba1e4440058fd3c27bbbaa95f9a5f3eb718cfd6ee54",
+    "Examples/jspace-small.json": "5f0f0543ba1e131ad128fee685e7ae8d678fc5e4fefd4d8aca62436921e04046",
+    "Integrations/MLX/Sources/KodaMLX/JSpace.swift": "55d9867b090c34e279e56620874cc6884144bd76afd2242d1d3f6aa2f3b2e712",
+    "Integrations/MLX/Sources/KodaMLX/JSpaceProbe.swift": "1059312d40d999f52fc3e81b9bedf79d4e6660808eee8406093884dd7c0ec7a8",
+    "Integrations/MLX/Sources/KodaMLX/JacobianSupport.swift": "e98cabdf1ef3eff12ff910b5735e5a085686de61757c9c814bf364da3d9435dc",
+    "Integrations/MLX/Sources/KodaMLXCLI/Main.swift": "813a051a6b78c73203cf8776c36ce00221003c0f32972a5c7813bbbf4eb60539",
+    "Integrations/MLX/Tests/KodaMLXTests/JacobianTests.swift": "0513d5b72498c8e0317a32a8c66a173ac9a0121176dc11e03eb4b4a95914da6d",
+    "Package.swift": "dd3e6ed0bb4957bfe9e2b1a83a681dc5063bf75e63e2a9bfa70df1e7d11e1cd8",
+    "Scripts/run-jspace.sh": "1b2ff090fa9a3c6cf145a2af4c8cc779fc8ecab79800b66e7e9f4e1926196e67",
+    "Scripts/validate-native.sh": "8f6d06a438a3a75cd28949b02f4eeb1e74650343123bee902e9245604461f496",
+    "Sources/Koda/Exports.swift": "f067a1055e6330a26699ef4d3e0ae24c36e122e0aca1132fe0e53f54acb30548",
+    "Sources/KodaExplorer/JSpaceExplorerView.swift": "a1109adbd534b85041391e04e2083bc4197f5f52a8ef16e14afeda80c33380dc",
+    "Sources/KodaExplorer/KodaExplorer.swift": "0bd0eebce92b362195c7ec0d7e5cdbe9bd4e862e04e1b2a7a6045bae87b32000",
+    "Sources/KodaJSpace/JSpace.swift": "9b5d6a1fc6ffad5d9912b669ed587665dda53dbbcfe4f48bf94beee14135f79f",
+    "Sources/KodaJSpace/Readout.swift": "d573d5479a8d1ee627bec402a6ee72252d4d5db5cdfde164afae42fa527392e8",
+    "Tests/KodaTests/JSpaceTests.swift": "48d9caa1867d33e10a20157ef4bdcde8f218052aa900774a994069c63e5a86fe"
+  },
+  "standaloneProbes": [
+    {
+      "SHA256": "b48aadc077f4d59f0f281c61070ef98ea6f686a404fc7a14a4777a6c7d6e645b",
+      "data": {
+        "binding": {
+          "architecture": "llama",
+          "artifacts": {
+            "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+            "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+            "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+            "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+            "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+            "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+          },
+          "compute": "all-real-parameters-float32;raw-text-special-tokens;nil-cache",
+          "decoder": "rmsnorm+tied-embedding",
+          "layerCount": 30,
+          "modelID": "HuggingFaceTB/SmolLM2-135M-Instruct",
+          "producer": "koda-jspace-vjp-1;float32-parameters;nil-cache;post-block;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+          "vocabulary": 49152,
+          "width": 576
+        },
+        "decoderParity": {
+          "comparedValues": 835584,
+          "perPositionMaximumError": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positions": 17,
+          "vocabulary": 49152
+        },
+        "derivativeChecks": [
+          {
+            "absoluteTolerance": 0.005,
+            "analytic": -0.06662000553419417,
+            "finiteDifferences": [
+              -0.0664991396817527,
+              -0.06568296109250582
+            ],
+            "layer": 0,
+            "relativeTolerance": 0.03,
+            "seed": 907,
+            "steps": [
+              0.02,
+              0.01
+            ]
+          },
+          {
+            "absoluteTolerance": 0.005,
+            "analytic": -0.0714559139233961,
+            "finiteDifferences": [
+              -0.07161058579718826,
+              -0.07067905333588698
+            ],
+            "layer": 14,
+            "relativeTolerance": 0.03,
+            "seed": 907,
+            "steps": [
+              0.02,
+              0.01
+            ]
+          }
+        ],
+        "elapsedSeconds": 3.637640953063965,
+        "inputTokenIDs": [
+          49,
+          8548,
+          44328,
+          9318,
+          19032,
+          253,
+          4461,
+          7118,
+          979,
+          260,
+          8354,
+          3589,
+          4412,
+          351,
+          5738,
+          1420,
+          30
+        ],
+        "maximumCausalityError": 0,
+        "restorationParity": {
+          "comparedValues": 835584,
+          "perPositionMaximumError": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positions": 17,
+          "vocabulary": 49152
+        },
+        "skipFirst": 2,
+        "sourceLayers": [
+          0,
+          14
+        ],
+        "wrapperParity": {
+          "comparedValues": 835584,
+          "perPositionMaximumError": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positions": 17,
+          "vocabulary": 49152
+        }
+      },
+      "file": "Runs/jspace-smol-probe-001.json"
+    },
+    {
+      "SHA256": "df3bd1c9aceaeed7f3d8ee49e962493ca57bfa8238b828053b995ded55d11ca8",
+      "data": {
+        "binding": {
+          "architecture": "qwen2",
+          "artifacts": {
+            "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+            "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+            "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+            "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+            "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+            "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+          },
+          "compute": "all-real-parameters-float32;raw-text-special-tokens;nil-cache",
+          "decoder": "rmsnorm+tied-embedding",
+          "layerCount": 24,
+          "modelID": "Qwen/Qwen2.5-0.5B-Instruct",
+          "producer": "koda-jspace-vjp-1;float32-parameters;nil-cache;post-block;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+          "vocabulary": 151936,
+          "width": 896
+        },
+        "decoderParity": {
+          "comparedValues": 2582912,
+          "perPositionMaximumError": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positions": 17,
+          "vocabulary": 151936
+        },
+        "derivativeChecks": [
+          {
+            "absoluteTolerance": 0.005,
+            "analytic": -0.0012474676690051832,
+            "finiteDifferences": [
+              -0.0012546524745415955,
+              -0.00132555961069869
+            ],
+            "layer": 0,
+            "relativeTolerance": 0.03,
+            "seed": 907,
+            "steps": [
+              0.02,
+              0.01
+            ]
+          },
+          {
+            "absoluteTolerance": 0.005,
+            "analytic": -0.0536117550867233,
+            "finiteDifferences": [
+              -0.053624678695352035,
+              -0.053614093168874444
+            ],
+            "layer": 12,
+            "relativeTolerance": 0.03,
+            "seed": 907,
+            "steps": [
+              0.02,
+              0.01
+            ]
+          }
+        ],
+        "elapsedSeconds": 3.796770930290222,
+        "inputTokenIDs": [
+          32,
+          23285,
+          72318,
+          14638,
+          29388,
+          264,
+          6303,
+          10525,
+          1393,
+          279,
+          11340,
+          3054,
+          10199,
+          448,
+          6556,
+          3100,
+          13
+        ],
+        "maximumCausalityError": 0,
+        "restorationParity": {
+          "comparedValues": 2582912,
+          "perPositionMaximumError": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positions": 17,
+          "vocabulary": 151936
+        },
+        "skipFirst": 2,
+        "sourceLayers": [
+          0,
+          12
+        ],
+        "wrapperParity": {
+          "comparedValues": 2582912,
+          "perPositionMaximumError": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "positions": 17,
+          "vocabulary": 151936
+        }
+      },
+      "file": "Runs/jspace-qwen-probe-001.json"
+    }
+  ],
+  "testCounts": {
+    "apple": 2,
+    "core": 82,
+    "native": 48
+  },
+  "totalTests": 132,
+  "ui": {
+    "bundleIdentifier": "dev.koda.jspace-explorer",
+    "checks": [
+      "J-space layer/token view loaded from actual saved readout",
+      "cell selection displays matching top/tracked score/rank",
+      "ordinary-lens control distinctly labeled and changes source rows",
+      "actual model output final row remains labeled separately",
+      "pinning London changes full-vocabulary rank to 1 at actual last-position cell",
+      "final app opens full six-prompt run directory and displays matched calibration count/skip16",
+      "screenshot layout reviewed, horizontal scrolling retains offscreen token columns"
+    ],
+    "currentApp": "Runs/KodaJSpaceExplorer-002.app",
+    "currentExecutableSHA256": "96662561fef6d69cb77ba8609c05e19f9e3d2bd69be92e870c9d51a883ae69fa",
+    "nature": "Observed native UI checks, not automated repeatable UI or full VoiceOver coverage. Separate debug bundle ID preserves previous feature-explorer window.",
+    "testedApps": [
+      "Runs/KodaJSpaceExplorer-001.app",
+      "Runs/KodaJSpaceExplorer-002.app"
+    ]
+  }
+}

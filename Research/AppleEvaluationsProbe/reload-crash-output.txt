@@ -1,0 +1,1 @@
+Could not cast value of type 'TabularData.Column<Swift.String>' (0x1fbbae2b0) to 'TabularData.Column<Evaluations.AggregateMetric>' (0x1fbbafa38).

@@ -1,0 +1,43 @@
+name: Validate Koda
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      native:
+        description: Run Metal and Apple Evaluations on a provisioned Koda Mac
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test and smoke-test optimized source release
+        run: ./Scripts/validate-release.sh Runs/ci-core
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: core-validation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: Runs/ci-core
+          if-no-files-found: ignore
+  native:
+    if: github.event_name == 'workflow_dispatch' && inputs.native
+    runs-on: [self-hosted, macOS, ARM64, koda-metal]
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./Scripts/bootstrap.sh
+      - run: swift test --package-path Integrations/MLX
+      - run: swift test --package-path Integrations/AppleEvaluations
+      - run: ./Scripts/validate-native.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-validation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: Runs/ci-${{ github.run_id }}-${{ github.run_attempt }}

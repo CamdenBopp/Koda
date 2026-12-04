@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "first-party-held-out-jspace-2026-11-28-v1",
+  "sourceLayers": [
+    14
+  ],
+  "minimumPosition": 16,
+  "maximumTokens": 64,
+  "repetitions": 3,
+  "prompts": [
+    {
+      "id": "bread",
+      "text": "The baker set three fresh loaves on the counter and waited for them to cool. A customer arrived with a cloth bag and asked for the smallest loaf to take home for lunch.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "train",
+      "text": "The train left the station just after noon and crossed a wide field before entering a tunnel. Inside the carriage, a child counted the lights while the other passengers read their books in silence.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "parcel",
+      "text": "A small parcel arrived at the front desk with a note tied around it. The clerk checked the name on the label, called the person upstairs, and placed the package on a nearby chair.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "bicycle",
+      "text": "Sam checked both tires before taking the bicycle out onto the road. The route went up a gentle hill, past several houses, and down toward the park where friends were waiting near the entrance.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "museum",
+      "text": "A guide led the visitors into a room filled with old clocks. Each clock showed a different time, so she explained how the pieces were made and why some no longer kept the correct hour.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "soup",
+      "text": "The cook put chopped carrots and a pinch of salt into the pot. Once the soup began to bubble, he turned down the heat and covered it with a lid until the guests arrived.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "school",
+      "text": "The teacher handed each student a blank sheet of paper and a pencil. Their task was to draw a route from the school to the nearest shop, marking every turn along the way with an arrow.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "camp",
+      "text": "The group reached the camp before sunset and chose a flat place for the tents. They put their food in a closed box, gathered dry sticks, and made a small fire to keep warm.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "clinic",
+      "text": "At the front desk of the clinic, a visitor filled in a form and took a seat. A nurse soon called the next name on the list and showed the person into a quiet room.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "bridge",
+      "text": "Workers closed one side of the bridge so they could repair the road surface. Cars used the other side in turn while a person at each end held a sign to control the flow of traffic.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "laundry",
+      "text": "The clothes were still damp when the cycle ended, so Maya hung them on a line. She left enough space between the shirts for air to pass through and brought the empty basket back inside.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "market",
+      "text": "The fruit stall opened early on Saturday, with apples stacked in neat rows near the front. A shopper compared two bags, paid for one, and carried it across the square to meet a friend.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "printer",
+      "text": "The office printer stopped halfway through a long document because its paper tray was empty. Lee added a fresh stack, checked the screen for errors, and pressed the button to finish the remaining pages.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "match",
+      "text": "The match began with a short pass across the field and a quick run toward the goal. When the ball went out of play, the referee stopped the game and pointed to the place for the restart.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "letter",
+      "text": "Before sealing the envelope, Nora read the letter once more to check the address and the date. She added a stamp, put on her coat, and walked to the post box at the end of the street.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "snow",
+      "text": "Snow covered the front steps during the night, making the path hard to see. In the morning, Alex cleared a narrow strip with a shovel and spread sand over the ice beside the gate.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "battery",
+      "text": "The remote control would not turn on the television, even after several tries. Pat opened the back cover, replaced the old batteries with new ones, and tested the power button from across the room.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "stage",
+      "text": "Before the play began, the crew checked the lights and moved a table to the center of the stage. The audience found their seats, the room grew quiet, and the curtain slowly rose above the floor.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "beach",
+      "text": "The tide had gone out by the time the family reached the beach. They left their shoes beside a large rock and walked along the wet sand, looking for shells in the shallow pools of water.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "recipe",
+      "text": "The recipe called for two eggs, a cup of flour, and a little milk. Dana mixed them in a bowl until the batter was smooth, then poured a small amount into the hot pan.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "lift",
+      "text": "A sign beside the lift said it was out of order until the next day. The delivery driver took the stairs instead, carrying one box at a time and leaving each beside the correct door.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "hike",
+      "text": "At the fork in the trail, the hikers stopped to read the wooden sign. One path climbed toward the ridge while the other followed a stream, so they checked their map before choosing which way to go.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "budget",
+      "text": "The club wrote down the cost of the room, the food, and the printed tickets before planning the event. They added the amounts together and compared the total with the money already in their account.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    },
+    {
+      "id": "lamp",
+      "text": "The desk lamp cast a bright circle of light across the page while the rest of the room stayed dim. Robin moved the shade slightly to remove a shadow and continued reading until the last chapter was finished.",
+      "positions": [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ]
+    }
+  ]
+}

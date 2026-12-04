@@ -1,0 +1,163 @@
+{
+  "acceptance": {
+    "maximumAccuracyDrop": 0,
+    "maximumMeanKL": 0.01,
+    "maximumMeanNLLRegression": 0,
+    "minimumSamplesPerSplit": 12,
+    "requireRuntimeEquivalence": false,
+    "runtimeAbsoluteTolerance": 0.0001
+  },
+  "dataset": {
+    "audit": [
+      {
+        "id": "audit-00",
+        "prefix": "The capital of Italy is",
+        "continuation": " Rome"
+      },
+      {
+        "id": "audit-01",
+        "prefix": "The capital of Australia is",
+        "continuation": " Canberra"
+      },
+      {
+        "id": "audit-02",
+        "prefix": "The capital of Egypt is",
+        "continuation": " Cairo"
+      },
+      {
+        "id": "audit-03",
+        "prefix": "The capital of Mexico is",
+        "continuation": " Mexico City"
+      },
+      {
+        "id": "audit-04",
+        "prefix": "The capital of South Korea is",
+        "continuation": " Seoul"
+      },
+      {
+        "id": "audit-05",
+        "prefix": "The capital of Kenya is",
+        "continuation": " Nairobi"
+      },
+      {
+        "id": "audit-06",
+        "prefix": "Four plus four equals",
+        "continuation": " eight"
+      },
+      {
+        "id": "audit-07",
+        "prefix": "Seven plus two equals",
+        "continuation": " nine"
+      },
+      {
+        "id": "audit-08",
+        "prefix": "Ten minus three equals",
+        "continuation": " seven"
+      },
+      {
+        "id": "audit-09",
+        "prefix": "Six minus four equals",
+        "continuation": " two"
+      },
+      {
+        "id": "audit-10",
+        "prefix": "Three plus five equals",
+        "continuation": " eight"
+      },
+      {
+        "id": "audit-11",
+        "prefix": "Nine minus six equals",
+        "continuation": " three"
+      }
+    ],
+    "extractionNegative": [
+      "Two plus two equals",
+      "Three plus four equals",
+      "Five minus two equals",
+      "Nine minus four equals",
+      "One plus three equals",
+      "Eight plus one equals",
+      "Seven minus five equals",
+      "Ten minus six equals"
+    ],
+    "extractionPositive": [
+      "The capital of France is",
+      "The capital of Germany is",
+      "The capital of Japan is",
+      "The capital of Canada is",
+      "The capital of Norway is",
+      "The capital of Sweden is",
+      "The capital of India is",
+      "The capital of Brazil is"
+    ],
+    "validation": [
+      {
+        "id": "validation-00",
+        "prefix": "The capital of Spain is",
+        "continuation": " Madrid"
+      },
+      {
+        "id": "validation-01",
+        "prefix": "The capital of Portugal is",
+        "continuation": " Lisbon"
+      },
+      {
+        "id": "validation-02",
+        "prefix": "The capital of Netherlands is",
+        "continuation": " Amsterdam"
+      },
+      {
+        "id": "validation-03",
+        "prefix": "The capital of Greece is",
+        "continuation": " Athens"
+      },
+      {
+        "id": "validation-04",
+        "prefix": "The capital of Poland is",
+        "continuation": " Warsaw"
+      },
+      {
+        "id": "validation-05",
+        "prefix": "The capital of Austria is",
+        "continuation": " Vienna"
+      },
+      {
+        "id": "validation-06",
+        "prefix": "Six plus one equals",
+        "continuation": " seven"
+      },
+      {
+        "id": "validation-07",
+        "prefix": "Four plus three equals",
+        "continuation": " seven"
+      },
+      {
+        "id": "validation-08",
+        "prefix": "Five plus five equals",
+        "continuation": " ten"
+      },
+      {
+        "id": "validation-09",
+        "prefix": "Nine minus one equals",
+        "continuation": " eight"
+      },
+      {
+        "id": "validation-10",
+        "prefix": "Eight minus two equals",
+        "continuation": " six"
+      },
+      {
+        "id": "validation-11",
+        "prefix": "Two plus six equals",
+        "continuation": " eight"
+      }
+    ]
+  },
+  "divergenceWeight": 0.5,
+  "maximumPrefixTokens": 64,
+  "maximumStrength": 1.5,
+  "schemaVersion": 1,
+  "candidateExecution": "bakedWeights",
+  "scoringMode": "fullContinuation",
+  "maximumContinuationTokens": 32
+}

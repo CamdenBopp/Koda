@@ -1,0 +1,1225 @@
+{
+  "adversarialChecks": {
+    "cancellation": {
+      "exit": 130,
+      "matchingRemainingLeases": [],
+      "output": "koda: signal 2; cancellation requested, waiting for the current step to finish.\nkoda-mlx: cancelled",
+      "publishedOutputExists": false
+    },
+    "changedPatchBytes": {
+      "exit": 1,
+      "output": "koda-mlx: Additive patch bytes changed"
+    },
+    "duplicateCalibrationSource": {
+      "exit": 1,
+      "output": "koda-mlx: Calibration source census/position mismatch"
+    },
+    "duplicateSampleWithUpdatedHash": {
+      "exit": 1,
+      "output": "koda-mlx: Generation ordering/duplicate/pair identity mismatch"
+    },
+    "existingOutput": {
+      "exit": 1,
+      "output": "koda-mlx: Output already exists"
+    },
+    "foreignControlSeed": {
+      "exit": 1,
+      "output": "koda-mlx: Control is not the declared seeded orthogonal/norm matched edit"
+    },
+    "missingFittedMatrix": {
+      "exit": 1,
+      "output": "koda-mlx: Incomplete additive matrix/parity evidence"
+    }
+  },
+  "commands": [
+    "swift test",
+    "swift test --package-path Integrations/MLX",
+    "swift test --package-path Integrations/AppleEvaluations"
+  ],
+  "environment": "macOS 27.2, Xcode 27.1, Swift 6.4, Apple silicon 16 GB; local execution, no remote CI claim",
+  "interpretation": "Independent small-model numerical/serialization fixtures. All four runs failed the unchanged declared runtime/baked 0.25 logit tolerance. All twelve edited patches reopened exactly; regenerated samples matched and the base was restored. No accuracy/token-length gain, no thinking-model study, no accepted model export or paper reproduction. Hash checker does not replay inference. Models/Runs remain local ignored artifacts.",
+  "localRuns": [
+    {
+      "arms": [
+        {
+          "cacheOffsets": [
+            20,
+            20,
+            21,
+            21
+          ],
+          "capHits": 4,
+          "correctSamples": 4,
+          "forwardCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generatedCandidateCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generationSHA256": "c972f5e2d88d953e9990343272d44f92f9fb03101cab1700b894863728f288e3",
+          "id": "base",
+          "matrixEvidence": [],
+          "patchSHA256": null,
+          "promptCounts": [
+            9,
+            9,
+            10,
+            10
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0,
+          "runtimeTolerancePassed": true,
+          "sampleCount": 4,
+          "stopHits": 0
+        },
+        {
+          "cacheOffsets": [
+            20,
+            20,
+            21,
+            21
+          ],
+          "capHits": 4,
+          "correctSamples": 4,
+          "forwardCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generatedCandidateCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generationSHA256": "0d9fa3b6aa9a831ae515b2c1c6cbec3644a1e9a2a39bf9896bbe36276c0f53e0",
+          "id": "fitted",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.1374814146053016,
+              "controlRelativeNormError": null,
+              "controlSeed": null,
+              "directionDotFitted": 0.9999999999999978,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.02,
+              "fittedPostCastNorm": 0.13709870719969502,
+              "realizedPostCastNorm": 0.13709870719969502,
+              "shape": [
+                576,
+                1536
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            },
+            {
+              "analyticalPreCastNorm": 0.13227810038939333,
+              "controlRelativeNormError": null,
+              "controlSeed": null,
+              "directionDotFitted": 1.0000000000000004,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.02,
+              "fittedPostCastNorm": 0.12482765295403485,
+              "realizedPostCastNorm": 0.12482765295403485,
+              "shape": [
+                576,
+                1536
+              ],
+              "site": "model.layers.1.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "1c656c6e6c2e50e9e5f6c355bd8e268fc4ca9195f9319f02474555b43a2668d4",
+          "promptCounts": [
+            9,
+            9,
+            10,
+            10
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.4375,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 4,
+          "stopHits": 0
+        },
+        {
+          "cacheOffsets": [
+            20,
+            20,
+            21,
+            21
+          ],
+          "capHits": 4,
+          "correctSamples": 4,
+          "forwardCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generatedCandidateCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generationSHA256": "c87068974102b4bef14ee8cd0216f2e168edc9b5ad78faf8ca9499e8f70fcc21",
+          "id": "control-11",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.1374814146053016,
+              "controlRelativeNormError": 0.003145415404043407,
+              "controlSeed": 11,
+              "directionDotFitted": -2.913793338554793e-18,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.02,
+              "fittedPostCastNorm": 0.13709870719969502,
+              "realizedPostCastNorm": 0.13666747481419467,
+              "shape": [
+                576,
+                1536
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            },
+            {
+              "analyticalPreCastNorm": 0.13641179102656187,
+              "controlRelativeNormError": 0.016343706289327083,
+              "controlSeed": 11,
+              "directionDotFitted": 1.3064636178450328e-17,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.020625,
+              "fittedPostCastNorm": 0.12482765295403485,
+              "realizedPostCastNorm": 0.12686779945070165,
+              "shape": [
+                576,
+                1536
+              ],
+              "site": "model.layers.1.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "f38b623d1e7a9a8f56742b00db2952a0154582df3cef074417d156f3279e1684",
+          "promptCounts": [
+            9,
+            9,
+            10,
+            10
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.6943359375,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 4,
+          "stopHits": 0
+        },
+        {
+          "cacheOffsets": [
+            20,
+            20,
+            21,
+            21
+          ],
+          "capHits": 4,
+          "correctSamples": 4,
+          "forwardCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generatedCandidateCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generationSHA256": "c3fef2b968d6e01407e9b509dc577ace459304a6252ab03f6f45016789377507",
+          "id": "control-22",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.1374814146053016,
+              "controlRelativeNormError": 0.007327661343454208,
+              "controlSeed": 22,
+              "directionDotFitted": -1.0570971181733668e-17,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.02,
+              "fittedPostCastNorm": 0.13709870719969502,
+              "realizedPostCastNorm": 0.13609409430271027,
+              "shape": [
+                576,
+                1536
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            },
+            {
+              "analyticalPreCastNorm": 0.13641179102656187,
+              "controlRelativeNormError": 0.011681001284153147,
+              "controlSeed": 22,
+              "directionDotFitted": -7.555533889508359e-18,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.020625,
+              "fittedPostCastNorm": 0.12482765295403485,
+              "realizedPostCastNorm": 0.12628576492848875,
+              "shape": [
+                576,
+                1536
+              ],
+              "site": "model.layers.1.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "d23a4441e8eedf39cc8b573e1be12511de1f8f3591d37f2b6508647ddc2cb9ac",
+          "promptCounts": [
+            9,
+            9,
+            10,
+            10
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.515625,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 4,
+          "stopHits": 0
+        }
+      ],
+      "calibrationEvidenceCount": 8,
+      "calibrationObserverMaximumError": 0,
+      "comparisons": [
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 4,
+          "candidateArm": "fitted",
+          "candidateCapHits": 4,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 2,
+          "samplesPerProblem": 2
+        },
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 4,
+          "candidateArm": "control-11",
+          "candidateCapHits": 4,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 2,
+          "samplesPerProblem": 2
+        },
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 4,
+          "candidateArm": "control-22",
+          "candidateCapHits": 4,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 2,
+          "samplesPerProblem": 2
+        }
+      ],
+      "controlNormRelativeTolerance": 0.02,
+      "directory": "Runs/additive-smol-001",
+      "elapsedSeconds": 36.67195904254913,
+      "modelArtifacts": {
+        "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+        "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+        "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+        "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+        "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+        "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+      },
+      "peakMLXBytes": 293036248,
+      "producer": "koda-calibrated-additive-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+      "reportSHA256": "cc37b5b4649b156ccd4524687e16c8c05559ba1a59c32e68ae6e4c71e249dd34",
+      "runID": "BC1D28AF-9484-4E9A-A404-CA7F219988FD",
+      "runtimeBakedTolerance": 0.25,
+      "specificationSHA256": "7240da170c4a09579a1695c0f5c7df1b6ee17eb7cbf3df611a4b8936427ec4c4",
+      "status": "runtime-baked-tolerance-failed",
+      "writerCount": 2
+    },
+    {
+      "arms": [
+        {
+          "cacheOffsets": [
+            33
+          ],
+          "capHits": 1,
+          "correctSamples": 0,
+          "forwardCounts": [
+            16
+          ],
+          "generatedCandidateCounts": [
+            16
+          ],
+          "generationSHA256": "51daf3cf00f8a1d398b1d1f8e59d64db4627aac9f34ff0eb186b069afd473d6a",
+          "id": "base",
+          "matrixEvidence": [],
+          "patchSHA256": null,
+          "promptCounts": [
+            18
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0,
+          "runtimeTolerancePassed": true,
+          "sampleCount": 1,
+          "stopHits": 0
+        },
+        {
+          "cacheOffsets": [
+            33
+          ],
+          "capHits": 1,
+          "correctSamples": 0,
+          "forwardCounts": [
+            16
+          ],
+          "generatedCandidateCounts": [
+            16
+          ],
+          "generationSHA256": "b5b0a958213fd7e327723791079b762a5c1da69d1c55fe84c0a0d04872514221",
+          "id": "fitted",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.013748141460530163,
+              "controlRelativeNormError": null,
+              "controlSeed": null,
+              "directionDotFitted": 0.9999999999999978,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.002,
+              "fittedPostCastNorm": 0.01368569317724651,
+              "realizedPostCastNorm": 0.01368569317724651,
+              "shape": [
+                576,
+                1536
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "bafd31b1eaa1c5de9a8887efc68b379708a9589613a0b4a689ad1041852ec293",
+          "promptCounts": [
+            18
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.8125,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 1,
+          "stopHits": 0
+        },
+        {
+          "cacheOffsets": [
+            33
+          ],
+          "capHits": 1,
+          "correctSamples": 0,
+          "forwardCounts": [
+            16
+          ],
+          "generatedCandidateCounts": [
+            16
+          ],
+          "generationSHA256": "e355b40d9ad5878a7d870bb2fd54d52c79e7682dbd88a81cf09631334bce9db2",
+          "id": "control-11",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.014607400301813298,
+              "controlRelativeNormError": 0.002814550324555166,
+              "controlSeed": 11,
+              "directionDotFitted": -2.913793338554793e-18,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.002125,
+              "fittedPostCastNorm": 0.01368569317724651,
+              "realizedPostCastNorm": 0.013647174105072728,
+              "shape": [
+                576,
+                1536
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "fe5b298457ceffa33d23906cbbbc28811605954cf2361ebb306e58e6cdb28b61",
+          "promptCounts": [
+            18
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.59375,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 1,
+          "stopHits": 0
+        },
+        {
+          "cacheOffsets": [
+            33
+          ],
+          "capHits": 1,
+          "correctSamples": 0,
+          "forwardCounts": [
+            16
+          ],
+          "generatedCandidateCounts": [
+            16
+          ],
+          "generationSHA256": "abef70c7012f3ddce512e87f03447807a728e8c15075fd27baa22867a9905390",
+          "id": "control-22",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.014607400301813298,
+              "controlRelativeNormError": 0.012621155375483367,
+              "controlSeed": 22,
+              "directionDotFitted": -1.0570971181733668e-17,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.002125,
+              "fittedPostCastNorm": 0.01368569317724651,
+              "realizedPostCastNorm": 0.01385842243725773,
+              "shape": [
+                576,
+                1536
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "b618a2e0fa34712a9a5ec83ead93b85e540f3ff697ad2334cd437d8c8080d76d",
+          "promptCounts": [
+            18
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.59375,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 1,
+          "stopHits": 0
+        }
+      ],
+      "calibrationEvidenceCount": 4,
+      "calibrationObserverMaximumError": 0,
+      "comparisons": [
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 1,
+          "candidateArm": "fitted",
+          "candidateCapHits": 1,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 1,
+          "samplesPerProblem": 1
+        },
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 1,
+          "candidateArm": "control-11",
+          "candidateCapHits": 1,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 1,
+          "samplesPerProblem": 1
+        },
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 1,
+          "candidateArm": "control-22",
+          "candidateCapHits": 1,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 1,
+          "samplesPerProblem": 1
+        }
+      ],
+      "controlNormRelativeTolerance": 0.02,
+      "directory": "Runs/additive-smol-stop-001",
+      "elapsedSeconds": 16.633677005767822,
+      "modelArtifacts": {
+        "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+        "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+        "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+        "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+        "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+        "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+      },
+      "peakMLXBytes": 292261676,
+      "producer": "koda-calibrated-additive-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+      "reportSHA256": "638eb1b2fb61ef5d2b5c50f4585b01d34ff1dd5503c06ee994a671bf2975ac43",
+      "runID": "D6ADE902-5956-42BD-AD00-B57049154E33",
+      "runtimeBakedTolerance": 0.25,
+      "specificationSHA256": "c9cd608ea7652b160071e577d60506bdcaef2b852148aad948cf2e1d7008c8c8",
+      "status": "runtime-baked-tolerance-failed",
+      "writerCount": 1
+    },
+    {
+      "arms": [
+        {
+          "cacheOffsets": [
+            20,
+            20,
+            21,
+            21
+          ],
+          "capHits": 4,
+          "correctSamples": 0,
+          "forwardCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generatedCandidateCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generationSHA256": "5023097df4d0f463c90082caf0c4df37f9f23cfbf0382bdf817ff130e204c45d",
+          "id": "base",
+          "matrixEvidence": [],
+          "patchSHA256": null,
+          "promptCounts": [
+            9,
+            9,
+            10,
+            10
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0,
+          "runtimeTolerancePassed": true,
+          "sampleCount": 4,
+          "stopHits": 0
+        },
+        {
+          "cacheOffsets": [
+            20,
+            20,
+            21,
+            21
+          ],
+          "capHits": 4,
+          "correctSamples": 0,
+          "forwardCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generatedCandidateCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generationSHA256": "4be0739df1a9fe8c38923270f507668f6b05aed800924a9d41e7ca6ae62818a8",
+          "id": "fitted",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.017748558447573812,
+              "controlRelativeNormError": null,
+              "controlSeed": null,
+              "directionDotFitted": 0.9999999999999992,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.02,
+              "fittedPostCastNorm": 0.01669404612533518,
+              "realizedPostCastNorm": 0.01669404612533518,
+              "shape": [
+                896,
+                4864
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            },
+            {
+              "analyticalPreCastNorm": 0.014842144820777873,
+              "controlRelativeNormError": null,
+              "controlSeed": null,
+              "directionDotFitted": 0.9999999999999996,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.02,
+              "fittedPostCastNorm": 0.012646174435313606,
+              "realizedPostCastNorm": 0.012646174435313606,
+              "shape": [
+                896,
+                4864
+              ],
+              "site": "model.layers.1.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "f194ff1f910362de8afc7ad280baf48a4745c94a4f9b4d9eff7a05dc41bd5acd",
+          "promptCounts": [
+            9,
+            9,
+            10,
+            10
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.78125,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 4,
+          "stopHits": 0
+        },
+        {
+          "cacheOffsets": [
+            20,
+            20,
+            21,
+            21
+          ],
+          "capHits": 4,
+          "correctSamples": 0,
+          "forwardCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generatedCandidateCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generationSHA256": "f26d7e5c2c4eebb2b67f00e8b009805c262b8ce5e855a2740bfe98db243c7220",
+          "id": "control-11",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.017748558447573812,
+              "controlRelativeNormError": 0.0008875246516337382,
+              "controlSeed": 11,
+              "directionDotFitted": 1.1709383462843448e-17,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.02,
+              "fittedPostCastNorm": 0.01669404612533518,
+              "realizedPostCastNorm": 0.016679229747863435,
+              "shape": [
+                896,
+                4864
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            },
+            {
+              "analyticalPreCastNorm": 0.014842144820777873,
+              "controlRelativeNormError": 0.009492159226630298,
+              "controlSeed": 11,
+              "directionDotFitted": -1.6046192152785466e-17,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.02,
+              "fittedPostCastNorm": 0.012646174435313606,
+              "realizedPostCastNorm": 0.012526134933965868,
+              "shape": [
+                896,
+                4864
+              ],
+              "site": "model.layers.1.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "ddbe082400f108e9abf78aea7be249cc942f50b57dce40f9ce2ddfdb7c7a03c8",
+          "promptCounts": [
+            9,
+            9,
+            10,
+            10
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.75,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 4,
+          "stopHits": 0
+        },
+        {
+          "cacheOffsets": [
+            20,
+            20,
+            21,
+            21
+          ],
+          "capHits": 4,
+          "correctSamples": 0,
+          "forwardCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generatedCandidateCounts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "generationSHA256": "5372542b51df3e96c0c1fb6bb348206d87c3992fac926fb0af0bbcf1e64a22bb",
+          "id": "control-22",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.017748558447573812,
+              "controlRelativeNormError": 0.0015510722356774985,
+              "controlSeed": 22,
+              "directionDotFitted": 4.683753385137379e-17,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.02,
+              "fittedPostCastNorm": 0.01669404612533518,
+              "realizedPostCastNorm": 0.016668152453889053,
+              "shape": [
+                896,
+                4864
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            },
+            {
+              "analyticalPreCastNorm": 0.014842144820777873,
+              "controlRelativeNormError": 0.016505117004269765,
+              "controlSeed": 22,
+              "directionDotFitted": 2.1358782797964437e-17,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.02,
+              "fittedPostCastNorm": 0.012646174435313606,
+              "realizedPostCastNorm": 0.01243744784660235,
+              "shape": [
+                896,
+                4864
+              ],
+              "site": "model.layers.1.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "ba3cdfea1a54e2addc824af6657c16dd2738fa97611f4982c9c1261a1913ed20",
+          "promptCounts": [
+            9,
+            9,
+            10,
+            10
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.453125,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 4,
+          "stopHits": 0
+        }
+      ],
+      "calibrationEvidenceCount": 8,
+      "calibrationObserverMaximumError": 0,
+      "comparisons": [
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 4,
+          "candidateArm": "fitted",
+          "candidateCapHits": 4,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 2,
+          "samplesPerProblem": 2
+        },
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 4,
+          "candidateArm": "control-11",
+          "candidateCapHits": 4,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 2,
+          "samplesPerProblem": 2
+        },
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 4,
+          "candidateArm": "control-22",
+          "candidateCapHits": 4,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 2,
+          "samplesPerProblem": 2
+        }
+      ],
+      "controlNormRelativeTolerance": 0.02,
+      "directory": "Runs/additive-qwen-001",
+      "elapsedSeconds": 85.15302407741547,
+      "modelArtifacts": {
+        "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+        "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+        "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "peakMLXBytes": 1071141284,
+      "producer": "koda-calibrated-additive-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+      "reportSHA256": "327da4718b112c7922bc704af36195075806fad427a4d03122080a44389fd80d",
+      "runID": "07E100AC-925E-482C-ABA2-E75C82CFBB75",
+      "runtimeBakedTolerance": 0.25,
+      "specificationSHA256": "f79f2b6518ee5a0acfdbd80dda86aede065bb8b0538c31b8fe1e5255a1879208",
+      "status": "runtime-baked-tolerance-failed",
+      "writerCount": 2
+    },
+    {
+      "arms": [
+        {
+          "cacheOffsets": [
+            17
+          ],
+          "capHits": 0,
+          "correctSamples": 1,
+          "forwardCounts": [
+            2
+          ],
+          "generatedCandidateCounts": [
+            2
+          ],
+          "generationSHA256": "85de9be2ef6c81c6c2a93ae8fd44d685728153d50e9f308859f8e5b9e4774bc3",
+          "id": "base",
+          "matrixEvidence": [],
+          "patchSHA256": null,
+          "promptCounts": [
+            16
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0,
+          "runtimeTolerancePassed": true,
+          "sampleCount": 1,
+          "stopHits": 1
+        },
+        {
+          "cacheOffsets": [
+            17
+          ],
+          "capHits": 0,
+          "correctSamples": 1,
+          "forwardCounts": [
+            2
+          ],
+          "generatedCandidateCounts": [
+            2
+          ],
+          "generationSHA256": "d768c86fca63c8d8b9466e3b7afaadb4158c3a8fcf803b5a62ee65f129cac039",
+          "id": "fitted",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.0017748558447573813,
+              "controlRelativeNormError": null,
+              "controlSeed": null,
+              "directionDotFitted": 0.9999999999999992,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.002,
+              "fittedPostCastNorm": 0.0015149244894049078,
+              "realizedPostCastNorm": 0.0015149244894049078,
+              "shape": [
+                896,
+                4864
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "efb681bd30cc7fe179ab45a44a8c4d967a090adf104a6f981bed70b7ac72994a",
+          "promptCounts": [
+            16
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.515625,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 1,
+          "stopHits": 1
+        },
+        {
+          "cacheOffsets": [
+            17
+          ],
+          "capHits": 0,
+          "correctSamples": 1,
+          "forwardCounts": [
+            2
+          ],
+          "generatedCandidateCounts": [
+            2
+          ],
+          "generationSHA256": "ba69665c8bd2c3e2b72817d9b641d57925c618245da65f2085c17cfd400b006e",
+          "id": "control-11",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.0018303200899060495,
+              "controlRelativeNormError": 0.008641879504175344,
+              "controlSeed": 11,
+              "directionDotFitted": 1.1709383462843448e-17,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.0020625,
+              "fittedPostCastNorm": 0.0015149244894049078,
+              "realizedPostCastNorm": 0.0015018326945095463,
+              "shape": [
+                896,
+                4864
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "d14e1fbebf0325f274c1ec6d9cd0f86bee9c6feea1333b5650a1caac71ebddbd",
+          "promptCounts": [
+            16
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.453125,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 1,
+          "stopHits": 1
+        },
+        {
+          "cacheOffsets": [
+            17
+          ],
+          "capHits": 0,
+          "correctSamples": 1,
+          "forwardCounts": [
+            2
+          ],
+          "generatedCandidateCounts": [
+            2
+          ],
+          "generationSHA256": "cbd50133e5715b8aa529eaa61fe63616721cc900dcfabd18d79912a05c1a8509",
+          "id": "control-22",
+          "matrixEvidence": [
+            {
+              "analyticalPreCastNorm": 0.0018303200899060495,
+              "controlRelativeNormError": 0.007304522325101102,
+              "controlSeed": 22,
+              "directionDotFitted": 4.683753385137379e-17,
+              "dtype": "bfloat16",
+              "effectiveStrength": 0.0020625,
+              "fittedPostCastNorm": 0.0015149244894049078,
+              "realizedPostCastNorm": 0.0015259902891586084,
+              "shape": [
+                896,
+                4864
+              ],
+              "site": "model.layers.0.mlp.down_proj"
+            }
+          ],
+          "patchSHA256": "7715085423917d05bfba09971841fa692eb9b070ea2b3b6b48083d6d353c0d47",
+          "promptCounts": [
+            16
+          ],
+          "reopenedBakedMaximumError": 0,
+          "reopenedTokensMatch": true,
+          "runtimeBakedMaximumError": 0.5,
+          "runtimeTolerancePassed": false,
+          "sampleCount": 1,
+          "stopHits": 1
+        }
+      ],
+      "calibrationEvidenceCount": 4,
+      "calibrationObserverMaximumError": 0,
+      "comparisons": [
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 0,
+          "candidateArm": "fitted",
+          "candidateCapHits": 0,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 1,
+          "samplesPerProblem": 1
+        },
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 0,
+          "candidateArm": "control-11",
+          "candidateCapHits": 0,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 1,
+          "samplesPerProblem": 1
+        },
+        {
+          "accuracyDelta": 0,
+          "accuracyInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "baseArm": "base",
+          "baseCapHits": 0,
+          "candidateArm": "control-22",
+          "candidateCapHits": 0,
+          "meanNewTokenDelta": 0,
+          "newTokenInterval": {
+            "confidence": 0.95,
+            "lower": 0,
+            "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+            "upper": 0
+          },
+          "problemCount": 1,
+          "samplesPerProblem": 1
+        }
+      ],
+      "controlNormRelativeTolerance": 0.02,
+      "directory": "Runs/additive-qwen-stop-001",
+      "elapsedSeconds": 59.07306396961212,
+      "modelArtifacts": {
+        "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+        "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+        "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "peakMLXBytes": 1057292336,
+      "producer": "koda-calibrated-additive-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+      "reportSHA256": "2b34d5c5505469eb38b08a9617d891daf4fb7598efd45ccfb823ff9d964d2ff2",
+      "runID": "DA302614-5BA7-43F1-95A0-54BDD912120F",
+      "runtimeBakedTolerance": 0.25,
+      "specificationSHA256": "d66abb03ef8207a83b15b0a453cec310328c4bccf66f14ae221d57457c491e2f",
+      "status": "runtime-baked-tolerance-failed",
+      "writerCount": 1
+    }
+  ],
+  "recordedAtUTC": "2026-11-10T00:35:44.532794+00:00",
+  "schemaVersion": 1,
+  "sourceSHA256": {
+    "Integrations/MLX/Sources/KodaMLX/AdditiveExperiment.swift": "4dafdce3b0e263205ba96fb3195d6e86636874a371d15b300bec4b07c8f8384c",
+    "Integrations/MLX/Sources/KodaMLX/AdditiveSupport.swift": "f509d2a06507763e9d8aa9e97dedf54309043bc3777cb8979e243fc6dd664e85",
+    "Integrations/MLX/Sources/KodaMLX/Generation.swift": "d31556c9d9d6941f675052310df12fa0777c709441526cf1130a707f8fd1ca5c",
+    "Sources/KodaAnalysis/AdditiveExperiment.swift": "9b809cb0e9e027303527d823c93c3e1eeb79faf7e9fee28d8411d4a998a43611",
+    "Sources/KodaAnalysis/GenerationLedger.swift": "39342fb02558ef759ad76f78b06bdbe53eab825e312a5c3abef670531c6ddafa",
+    "Sources/KodaNumerics/AdditiveRankOne.swift": "fd115270e60e12215e504138b339ee109f5738e0dddca6f54399646648dbd316"
+  },
+  "testCounts": {
+    "apple": 2,
+    "core": 69,
+    "native": 44
+  },
+  "totalTests": 115
+}

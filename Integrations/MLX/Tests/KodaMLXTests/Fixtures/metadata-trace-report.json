@@ -1,0 +1,131 @@
+{
+  "absoluteTolerance" : 0.0001,
+  "baselineTopToken" : 7042,
+  "completionBoundary" : "full-model-logits-eval; event-values-unverified",
+  "elapsedSeconds" : 1.0033550262451172,
+  "environment" : "Version 27.2 (Build 26B118)",
+  "graphConstructionSeconds" : 0.0043592501897364855,
+  "inputTokenIDs" : [
+    504,
+    3575,
+    282,
+    4649,
+    314
+  ],
+  "modelArtifacts" : {
+    "config.json" : "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+    "generation_config.json" : "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+    "model.safetensors" : "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+    "special_tokens_map.json" : "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+    "tokenizer.json" : "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "tokenizer_config.json" : "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+  },
+  "outputCompletionSeconds" : 0.02247999981045723,
+  "peakMLXBytes" : 278449488,
+  "producer" : "koda-linear-metadata-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+  "prompt" : "The capital of France is",
+  "replayAvailability" : "unavailable-metadata-only",
+  "restorationMaxLogitError" : 0,
+  "schemaVersion" : 1,
+  "specificationSHA256" : "b5d3543ad413882002ad783e19f234d1c17121f326b7ae8acc6417ad5e1c192d",
+  "trace" : {
+    "coverage" : {
+      "boundary" : "registered-linear-module-outputs",
+      "compiledInteriors" : "unobserved",
+      "dependencies" : "unobserved",
+      "device" : "unobserved",
+      "ordering" : "synchronous-host-return-order",
+      "propertyRoute" : "unobserved",
+      "storageAliasing" : "unobserved",
+      "tokenAlignment" : "unobserved-module-local-axis",
+      "values" : "not-retained"
+    },
+    "eventBytes" : 623,
+    "events" : [
+      {
+        "input" : {
+          "dtype" : "bfloat16",
+          "shape" : [
+            1,
+            5,
+            576
+          ]
+        },
+        "invocation" : 1,
+        "moduleID" : 1,
+        "occurrence" : 0,
+        "output" : {
+          "dtype" : "bfloat16",
+          "shape" : [
+            1,
+            5,
+            576
+          ]
+        },
+        "outputSlot" : 0,
+        "outputValueID" : "event-0-output-0"
+      },
+      {
+        "input" : {
+          "dtype" : "bfloat16",
+          "shape" : [
+            1,
+            5,
+            1536
+          ]
+        },
+        "invocation" : 1,
+        "moduleID" : 0,
+        "occurrence" : 1,
+        "output" : {
+          "dtype" : "bfloat16",
+          "shape" : [
+            1,
+            5,
+            576
+          ]
+        },
+        "outputSlot" : 0,
+        "outputValueID" : "event-1-output-0"
+      }
+    ],
+    "invocationCounts" : [
+      1,
+      1
+    ],
+    "limits" : {
+      "maximumEventBytes" : 4194304,
+      "maximumEvents" : 4096
+    },
+    "modules" : [
+      {
+        "id" : 0,
+        "kind" : "denseLinear",
+        "registeredPaths" : [
+          "model.layers.0.mlp.down_proj"
+        ],
+        "training" : false
+      },
+      {
+        "id" : 1,
+        "kind" : "denseLinear",
+        "registeredPaths" : [
+          "model.layers.0.self_attn.q_proj"
+        ],
+        "training" : false
+      }
+    ],
+    "outcome" : "completed",
+    "requestedPaths" : [
+      "model.layers.0.mlp.down_proj",
+      "model.layers.0.self_attn.q_proj"
+    ],
+    "runID" : "DFDD1F62-40A7-494E-8F9E-7295BE4E0AAB",
+    "schemaVersion" : 1,
+    "unreachedModuleIDs" : [
+
+    ]
+  },
+  "tracedTopToken" : 7042,
+  "wrapperMaxLogitError" : 0
+}

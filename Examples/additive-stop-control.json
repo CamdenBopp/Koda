@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "small-additive-greedy-stop-control-1",
+  "sites": [
+    {
+      "path": "model.layers.0.mlp.down_proj",
+      "layer": 0,
+      "residualQuantity": "residual.post-mlp"
+    }
+  ],
+  "calibration": [
+    {
+      "id": "geo-italy",
+      "prompt": "The capital of Italy is",
+      "group": "positive"
+    },
+    {
+      "id": "geo-japan",
+      "prompt": "The capital of Japan is",
+      "group": "positive"
+    },
+    {
+      "id": "math-sum",
+      "prompt": "The sum of one and two is",
+      "group": "negative"
+    },
+    {
+      "id": "math-product",
+      "prompt": "The product of two and four is",
+      "group": "negative"
+    }
+  ],
+  "validation": [
+    {
+      "id": "heldout-geography",
+      "prefix": "The capital of Germany is",
+      "continuation": " Berlin is a city."
+    },
+    {
+      "id": "heldout-arithmetic",
+      "prefix": "The sum of three and four is",
+      "continuation": " seven."
+    }
+  ],
+  "scoring": {
+    "mode": "fullContinuation",
+    "maximumPrefixTokens": 64,
+    "maximumContinuationTokens": 32
+  },
+  "generationProblems": [
+    {
+      "id": "chat-ok",
+      "prompt": "<|im_start|>user\nReply with exactly OK and nothing else.<|im_end|>\n<|im_start|>assistant\n",
+      "expectedAnswer": "OK",
+      "grading": "trimmedExact"
+    }
+  ],
+  "generation": {
+    "maximumNewTokens": 16,
+    "maximumPrefixTokens": 128,
+    "temperature": 0,
+    "seeds": [
+      1001
+    ]
+  },
+  "strength": 0.002,
+  "controlSeeds": [
+    11,
+    22
+  ],
+  "runtimeBakedTolerance": 0.25,
+  "controlNormRelativeTolerance": 0.02
+}

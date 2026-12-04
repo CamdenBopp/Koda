@@ -1,0 +1,206 @@
+{
+  "checks": {
+    "bothNativeCoordinateBundleReplays": true,
+    "cancelledReadRejected": true,
+    "changedActivationWithUpdatedCatalogHashRejected": true,
+    "coreSyntheticBundleReplay": true,
+    "duplicateIdentitiesOrEvidenceRejected": true,
+    "handDerivedSAEMathAndResidualPreservation": true,
+    "mismatchedTokenRowsRejected": true,
+    "noOverwriteBundlePublication": true,
+    "opaqueIdentityAndUnicodeLiteralSearch": true,
+    "optionalTokenDisplaysKeepHistoricalSemanticDecoding": true,
+    "oversizedTokenArrayRejectedWhileDecoding": true,
+    "remoteCIExecuted": false,
+    "shellSyntaxValidation": true
+  },
+  "environment": "macOS 27.2, Xcode 27.1, Swift 6.4, Apple silicon 16 GB; local execution",
+  "limitations": "First native feature exploration slice. Real model runs measure residual coordinates, not learned SAE features or causal concepts. SAE demo is hand-authored and untrained. Inner bundle replay checks saved evidence, not fresh inference or authenticated authorship. No external datasets/assets, hosted API compatibility, semantic embeddings, automatic explanations/scoring, live latent steering, arbitrary SAE formats or circuit generation.",
+  "localModelCaptures": [
+    {
+      "bundleManifestSHA256": "95a750e5b24b00be8047f2b9c3e343db1f707f55f09550c327f8ccfe8a488912",
+      "captureElapsedSeconds": 0.7706489562988281,
+      "captureSHA256": "6e91d47602a0c9f627d5f0835cac7d1be8424b8df74d4d362e0a071264717864",
+      "catalogSHA256": "92be99d3b6adb09999fa1c1c3ed84523b3d242898f913c55959531d438289031",
+      "directory": "Runs/features-smol-001",
+      "explanationCount": 0,
+      "featureCount": 8,
+      "inputTokenIDs": [
+        504,
+        8548,
+        44328,
+        9318,
+        19032,
+        253,
+        4461,
+        7118,
+        30
+      ],
+      "layer": 1,
+      "maximumSelectedValue": 8.125,
+      "minimumSelectedValue": -9.625,
+      "modelArtifacts": {
+        "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+        "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+        "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+        "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+        "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+        "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+      },
+      "nativeManifestSHA256": "5d21c8a60c1c4b005a717474ab72c2ee6e45efb6a0fe646e52c3aeeaf7c748f5",
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "quantity": "residual.post-attention",
+      "representation": "residualChannel",
+      "restorationMaximumError": 0,
+      "snapshotSHA256": "da22106d6420b0df201997bf9d01e43bfad6223a461acd95ae821101daae1e29",
+      "snapshotShape": [
+        1,
+        9,
+        576
+      ],
+      "tokenDisplays": [
+        "The",
+        " copper",
+        " kettle",
+        " stood",
+        " beside",
+        " a",
+        " blue",
+        " cup",
+        "."
+      ],
+      "wrapperMaximumError": 0
+    },
+    {
+      "bundleManifestSHA256": "04c7476bf34ae69147553e755118870adacb39b90a063827325aee64392fe4f3",
+      "captureElapsedSeconds": 2.239657998085022,
+      "captureSHA256": "793f0c9ebf8d2d41216234641032d47c3697fa23fcefa978f68e2d5a8fa3d09b",
+      "catalogSHA256": "3d24d500f498c8d16654fa393a0b90d2e887ffa35b50d9db11c9b9f69451193f",
+      "directory": "Runs/features-qwen-001",
+      "explanationCount": 0,
+      "featureCount": 8,
+      "inputTokenIDs": [
+        32,
+        14961,
+        45505,
+        65429,
+        1790,
+        311,
+        279,
+        6176,
+        19212,
+        13
+      ],
+      "layer": 1,
+      "maximumSelectedValue": 0.96484375,
+      "minimumSelectedValue": -0.48046875,
+      "modelArtifacts": {
+        "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+        "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+        "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      },
+      "nativeManifestSHA256": "04fe3253cf2ec491a31aa2d3b6132def9dd3c4e8b84952c2361899d4d5b5473a",
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "quantity": "residual.pre-attention",
+      "representation": "residualChannel",
+      "restorationMaximumError": 0,
+      "snapshotSHA256": "64abcbce990129f3ae29a0733372215cb5323e0d503fe8c351fbb0453b7e4e4f",
+      "snapshotShape": [
+        1,
+        10,
+        896
+      ],
+      "tokenDisplays": [
+        "A",
+        " silver",
+        " spoon",
+        " rested",
+        " next",
+        " to",
+        " the",
+        " green",
+        " bowl",
+        "."
+      ],
+      "wrapperMaximumError": 0
+    }
+  ],
+  "recordedAtUTC": "2026-11-10T01:46:50.555861+00:00",
+  "research": {
+    "dependencyAdded": false,
+    "hostedDataOrAssetsIncorporated": false,
+    "provenance": "Research/Artifacts/neuronpedia-repository.json",
+    "repository": "https://github.com/hijohnnylin/neuronpedia",
+    "revision": "a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593",
+    "sourceIncorporated": false,
+    "specification": "Research/Specs/neuronpedia.md"
+  },
+  "schemaVersion": 1,
+  "sourceSHA256": {
+    "Integrations/MLX/Sources/KodaMLX/Features.swift": "224d313ec09643b54676831199325c7ef831ca2d03236701dfb5e103410c2e2d",
+    "Integrations/MLX/Sources/KodaMLX/Semantic.swift": "c5c8d907f9d4cebf14de152d8a4d32d1bc703f13df3f669fb3eb46eabe334cd8",
+    "Integrations/MLX/Sources/KodaMLXCLI/Main.swift": "5316c2d67e6e16d108930b90c727357a3e023794baafd4a17344c25ab118d557",
+    "Package.swift": "77f9e2c5de67b6401bb58e041dec93bdd615f6a766298ab0494e4790988e72b7",
+    "Scripts/build-explorer.sh": "50953ba682e02325b42d9fa0c6668f7952d50dd4dc51e1c13a4eea4744a057ac",
+    "Sources/KodaCLI/KodaCLI.swift": "9afd0a5629f36089c422fc000c1d442a2b0871a9afb2928870bf91ee9635685f",
+    "Sources/KodaExplorer/KodaExplorer.swift": "acb45b595da0140d646c96f821b54f1da391d65a64fa17a0b7fce154dae5cdcb",
+    "Sources/KodaFeatures/FeatureBundle.swift": "4a99b0b5fd3b07c2c0fdcb5863bef694c4d2285e68e119496bba1689618ae534",
+    "Sources/KodaFeatures/FeatureCatalog.swift": "fe48998be1ae0529802635c0ccf52fab40b21f6c34a26e25e73c48f3e9895b1e",
+    "Sources/KodaFeatures/FeatureFixtures.swift": "81b23256fc97b0ab70991d72c191de738e107c251ffecd8e066d066d03653609",
+    "Sources/KodaFeatures/SparseDictionary.swift": "e48273779a118c6781f6871bf533cbb41605d6278dfb64915cd29bb68c354140",
+    "Tests/KodaFeaturesTests/FeatureTests.swift": "721ad2ddf2555551c9fed21e6e945aed6b60b1f43a27674d7b85256aa8df89dc"
+  },
+  "testCounts": {
+    "apple": 2,
+    "core": 78,
+    "native": 45
+  },
+  "totalTests": 125,
+  "ui": {
+    "checks": [
+      "native window/split layout visually inspected",
+      "signed token selection displays -2.0 at exact token/ID",
+      "literal latent filter returns four matching records and reconciles selection",
+      "collection creation with selected member and note",
+      "native file exporter saved collection; parsed artifact preserves exactly one member and note",
+      "manual hypothesis editor retains text, declared author, human method and unspecified license",
+      "manual hypothesis export parsed and searched successfully",
+      "invalid schema import shows error and preserves prior valid catalog including unsaved hypothesis",
+      "actual SmolLM2 source bundle opens with 8 features, missing-explanation state, signed values and source-replay status"
+    ],
+    "collectionExport": "Runs/features-ui-001.json",
+    "collectionExportSHA256": "cb52cbd52fb8a67a433de1a5e73e0c49d883bcdb6d00305f277079b4a0ecdcea",
+    "currentApp": "Runs/KodaExplorer-004.app",
+    "currentExecutableSHA256": "ce7a71968ec437f1fc8f64a60e75a13a6b84c82d75a45f7a09bc570e927128c2",
+    "executableSHA256": "7aec4564e2dfe82b61ac72a570b8a6c497e14682edf2e33712f77ad565966a0a",
+    "finalRebuild": "Same verified UI, with final exact UTF-8 dictionary-space binding guard; core tests and three source bundles rechecked.",
+    "hypothesisExport": "Runs/features-ui-hypothesis-001.json",
+    "hypothesisExportSHA256": "5947ed2dc10c0d2f4486b2506f48eac4e986139c3e672d5dff78f74393a7d6eb",
+    "note": "UI verified through native accessibility and screenshot tools; no claim of automated repeatable UI test coverage. First collection export filename was normalized by a local file copy after content verification.",
+    "testedApp": "Runs/KodaExplorer-003.app"
+  }
+}

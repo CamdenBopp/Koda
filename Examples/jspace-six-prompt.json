@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "six-prompt-exploratory-jacobian-lens-1",
+  "sourceLayers": [
+    14
+  ],
+  "skipFirst": 16,
+  "maximumTokens": 48,
+  "calibration": [
+    {
+      "id": "workshop",
+      "text": "In a quiet workshop, a person placed a copper kettle beside a blue cup before opening the window to let the morning air inside."
+    },
+    {
+      "id": "garden",
+      "text": "After the rain stopped, the gardener returned the tools to a wooden shelf and checked the young plants growing near the stone wall."
+    },
+    {
+      "id": "harbor",
+      "text": "On a windy afternoon, clouds gathered above the harbor while a small fishing boat returned to the dock and its crew secured the ropes."
+    },
+    {
+      "id": "library",
+      "text": "The library kept maps, letters, and travel journals in labeled boxes so that visitors could compare descriptions of the same region across different years."
+    },
+    {
+      "id": "freezing",
+      "text": "When water freezes, its structure changes as the molecules form a regular arrangement, and the resulting ice occupies more space than the liquid did."
+    },
+    {
+      "id": "rehearsal",
+      "text": "During the rehearsal, the violin player listened to the piano before repeating the melody more slowly, giving every note enough time to settle."
+    }
+  ],
+  "inspection": [
+    {
+      "id": "boats",
+      "text": "Two small boats moved slowly across the lake. One carried a",
+      "positions": [
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1
+      ]
+    },
+    {
+      "id": "telescope",
+      "text": "An astronomer checked the telescope after the sky became dark.",
+      "positions": [
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1
+      ]
+    }
+  ],
+  "topK": 8,
+  "trackedTokenIDs": []
+}

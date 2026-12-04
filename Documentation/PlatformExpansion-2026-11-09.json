@@ -1,0 +1,1004 @@
+{
+  "artifacts": [
+    {
+      "benchmark": {
+        "artifactSHA256": {
+          "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+          "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+          "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+          "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+        },
+        "environment": "Version 27.2 (Build 26B118); koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "identicalPredictionsAndTokenIDs": true,
+        "maximumRepeatedNLLDifference": 0,
+        "measurements": [
+          {
+            "completedForwardSeconds": 1.6821650408674031,
+            "elapsedSeconds": 7.803559064865112,
+            "inputTokens": 763,
+            "modelLoadSeconds": 0.20945491665042937,
+            "peakMLXBytes": 294511912,
+            "peakProcessResidentBytes": 374882304,
+            "probabilityScoringSeconds": 5.608262500492856,
+            "reportFile": "run-1.json",
+            "reportSHA256": "9dac18fdd7e5115aef539ed88e17b5fef023edf86aab6867946c917a0c69b4b5",
+            "scoredTokens": 174,
+            "tokenizationSeconds": 0.020484500331804156
+          },
+          {
+            "completedForwardSeconds": 2.0608451245352626,
+            "elapsedSeconds": 8.185579061508179,
+            "inputTokens": 763,
+            "modelLoadSeconds": 0.2019515000283718,
+            "peakMLXBytes": 299832384,
+            "peakProcessResidentBytes": 375963648,
+            "probabilityScoringSeconds": 5.611572541529313,
+            "reportFile": "run-2.json",
+            "reportSHA256": "80231f6278c8ae88e5d738782abf97a18e1a742be49603c69415807e84d32fac",
+            "scoredTokens": 174,
+            "tokenizationSeconds": 0.021066500572487712
+          }
+        ],
+        "schemaVersion": 1,
+        "semantics": "One excluded warmup, then sequential fresh-container teacher-forced evaluation. Completed forward includes backend synchronization. Probability scoring and tokenization are separate. Wall time includes hashing/loading/metric aggregation. Memory peaks are cumulative process high-water marks including warmup. This is not autoregressive generation throughput or an Apple inference comparison.",
+        "specificationSHA256": "2495056ec9c90ff7a43d7eb69a7da8a0125b363c4f1d6dcdafc03ae11ad06110",
+        "suiteSHA256": "3edd8bd08e9919d42c96555560769db939930d9c58cd36bef02173dd124350d9",
+        "warmupRuns": 1
+      },
+      "path": "Runs/ci-local-phase2/benchmark/benchmark.json",
+      "sha256": "b99ce03840f8c4722e74c225113674fb1de3207e84c2335165e9a3c1c3445e64"
+    },
+    {
+      "benchmark": {
+        "artifactSHA256": {
+          "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+          "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+          "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+          "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "environment": "Version 27.2 (Build 26B118); koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "identicalPredictionsAndTokenIDs": true,
+        "maximumRepeatedNLLDifference": 0,
+        "measurements": [
+          {
+            "completedForwardSeconds": 2.1872440823353827,
+            "elapsedSeconds": 20.36914300918579,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.6106953748967499,
+            "peakMLXBytes": 1037122208,
+            "peakProcessResidentBytes": 1140834304,
+            "probabilityScoringSeconds": 16.51249095844105,
+            "reportFile": "run-1.json",
+            "reportSHA256": "74d575e989337fadca2aeb8c6522e7468a4dd3b7954e3c395376421a38a1a9ea",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.02051658323034644
+          },
+          {
+            "completedForwardSeconds": 2.074419083772227,
+            "elapsedSeconds": 20.241212964057922,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.5945037915371358,
+            "peakMLXBytes": 1037122208,
+            "peakProcessResidentBytes": 1147633664,
+            "probabilityScoringSeconds": 16.51920195785351,
+            "reportFile": "run-2.json",
+            "reportSHA256": "7aff589e237c9f4ef95c79899d43e36c93cd4abaafbee72e97c9caea1073c47f",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.020544416271150112
+          }
+        ],
+        "schemaVersion": 1,
+        "semantics": "One excluded warmup, then sequential fresh-container teacher-forced evaluation. Completed forward includes backend synchronization. Probability scoring and tokenization are separate. Wall time includes hashing/loading/metric aggregation. Memory peaks are cumulative process high-water marks including warmup. This is not autoregressive generation throughput or an Apple inference comparison.",
+        "specificationSHA256": "0f44fcd2c835aae12754082137eb6f605ec1be7db3e911c8f70f1464d32e45dc",
+        "suiteSHA256": "3edd8bd08e9919d42c96555560769db939930d9c58cd36bef02173dd124350d9",
+        "warmupRuns": 1
+      },
+      "path": "Runs/qwen-dense-benchmark-001/benchmark.json",
+      "sha256": "c12194f55b682588a063ee3c5811aef40e19a6c80b4c4053279f37505484f709"
+    },
+    {
+      "benchmark": {
+        "artifactSHA256": {
+          "config.json": "d7e9a09ee9b9866f5709f8533b45fcd055347e26c73b0266cc5ff09581211c07",
+          "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+          "koda-quantization.json": "62b956952a9bb089213970a00d51569d98a129011e804e4509e550d746145643",
+          "model.safetensors": "c93164a138d31353241ab4b15cb8179f01fb8a853bf4d37860d3a47fab52c2de",
+          "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "environment": "Version 27.2 (Build 26B118); koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "identicalPredictionsAndTokenIDs": true,
+        "maximumRepeatedNLLDifference": 0,
+        "measurements": [
+          {
+            "completedForwardSeconds": 2.0272001659031957,
+            "elapsedSeconds": 20.26458990573883,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.6415864168666303,
+            "peakMLXBytes": 553094552,
+            "peakProcessResidentBytes": 621248512,
+            "probabilityScoringSeconds": 16.93799825035967,
+            "reportFile": "run-1.json",
+            "reportSHA256": "3a93870b80eaa834a70432954172e6d314356a9323d30cbf442787d682d99b0a",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.021631541196256876
+          },
+          {
+            "completedForwardSeconds": 2.342627082951367,
+            "elapsedSeconds": 23.13269793987274,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.6418703747913241,
+            "peakMLXBytes": 553094552,
+            "peakProcessResidentBytes": 621248512,
+            "probabilityScoringSeconds": 19.575674833264202,
+            "reportFile": "run-2.json",
+            "reportSHA256": "521c81033966575ea33f9979c623228fc863be55e5e5e53fb75ccafe4bfb5431",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.02834041742607951
+          }
+        ],
+        "schemaVersion": 1,
+        "semantics": "One excluded warmup, then sequential fresh-container teacher-forced evaluation. Completed forward includes backend synchronization. Probability scoring and tokenization are separate. Wall time includes hashing/loading/metric aggregation. Memory peaks are cumulative process high-water marks including warmup. This is not autoregressive generation throughput or an Apple inference comparison.",
+        "specificationSHA256": "5e45dbdc0fd72bf2ccbbc6828f9ffbfbde54d5c748ec4221e03949a1ff2eea00",
+        "suiteSHA256": "3edd8bd08e9919d42c96555560769db939930d9c58cd36bef02173dd124350d9",
+        "warmupRuns": 1
+      },
+      "path": "Runs/qwen-4bit-benchmark-001/benchmark.json",
+      "sha256": "c43344d6d856017aa992ccfd00041fd2f568b50d6d8773a6d885b0b19263a161"
+    },
+    {
+      "moduleRestoration": "verified",
+      "outcome": "failed",
+      "path": "Runs/trace-failed-001.json.failure.json",
+      "retainedEvents": 1,
+      "sha256": "ef00d8e57ce73d7f86402465cb85a6fc3d5dfb62ae1cd478846fa2e6796ebd7e"
+    },
+    {
+      "comparison": {
+        "appleCaseMeanNLL": 3.1989698963490967,
+        "applePerplexity": 16.377778244986683,
+        "appleSequenceAccuracy": 0,
+        "appleTokenAccuracy": 0.17964071856287425,
+        "appleTokenMeanNLL": 2.795925430946019,
+        "caseCount": 64,
+        "comparisonScope": "metric engines on identical frozen native inference outputs; no independent Apple inference or throughput comparison",
+        "kodaCaseMeanNLL": 3.1989698963490967,
+        "kodaPerplexity": 16.3777782449867,
+        "kodaSequenceAccuracy": 0,
+        "kodaTokenAccuracy": 0.17964071856287425,
+        "kodaTokenMeanNLL": 2.7959254309460198,
+        "matched": true,
+        "sourceSpecificationSHA256": "5e45dbdc0fd72bf2ccbbc6828f9ffbfbde54d5c748ec4221e03949a1ff2eea00",
+        "tokenCount": 167
+      },
+      "path": "Runs/apple-matched-001/native-metrics/comparison.json",
+      "sha256": "0a6d2916722a9e2aff1906c15e7c987fd2a846e8014cdbe287d49a7b5c902765"
+    },
+    {
+      "comparison": {
+        "appleCaseMeanNLL": 3.029373220663437,
+        "applePerplexity": 15.979974156493315,
+        "appleSequenceAccuracy": 0,
+        "appleTokenAccuracy": 0.29310344827586204,
+        "appleTokenMeanNLL": 2.771336323096102,
+        "caseCount": 64,
+        "comparisonScope": "metric engines on identical frozen native inference outputs; no independent Apple inference or throughput comparison",
+        "kodaCaseMeanNLL": 3.029373220663437,
+        "kodaPerplexity": 15.979974156493322,
+        "kodaSequenceAccuracy": 0,
+        "kodaTokenAccuracy": 0.29310344827586204,
+        "kodaTokenMeanNLL": 2.7713363230961026,
+        "matched": true,
+        "sourceSpecificationSHA256": "2495056ec9c90ff7a43d7eb69a7da8a0125b363c4f1d6dcdafc03ae11ad06110",
+        "tokenCount": 174
+      },
+      "path": "Runs/ci-local-phase2/apple/native-metrics/comparison.json",
+      "sha256": "1e6ce36db538df42dad6c254d448f127149535741e3a71c0f846c2806410db9f"
+    },
+    {
+      "path": "Runs/streaming-parity-001.json",
+      "sha256": "3304a36ac9a31f6a43065d5dd599cd3648f9b4fb10d00eb5e285c945b302cee1"
+    },
+    {
+      "path": "Runs/invocation-self-001.json",
+      "sha256": "97bc7b7b8b0f428c5310d61b884359e653a17eff28afa14a2068ad3658ca44ac"
+    },
+    {
+      "path": "Runs/invocation-effect-001.json",
+      "sha256": "4904593ab82ea707ee29db4388b5b955ccad15513ac74f12396af343357953c8"
+    },
+    {
+      "path": "Runs/qwen-dense-selfpatch-001.json",
+      "sha256": "4ff8edf361b9b4ad15bba7c86bc9dfa3f342de2be26e81db24037838d792f262"
+    },
+    {
+      "path": "Runs/qwen-4bit-selfpatch-final.json",
+      "sha256": "fbe4bdae95a60e4551cb54d117356bb58ea432ec7b1768c35030a11be70df113"
+    },
+    {
+      "path": "Models/qwen2.5-0.5b-koda-4bit/koda-quantization.json",
+      "sha256": "62b956952a9bb089213970a00d51569d98a129011e804e4509e550d746145643"
+    },
+    {
+      "path": "Runs/qwen-4bit-semantic-attention.context-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          14,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.context"
+      },
+      "sha256": "d5bd853ae6ac55d2d87c2d57c30a00402b9c04fbca71f55469cc0401145bdb6d",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-4bit-semantic-attention.rotated-keys-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          2,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.rotated-keys"
+      },
+      "sha256": "2278fb7c75694480c5cdb6caca708343680011b990c21e563d224ed7db805f14",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-4bit-semantic-attention.rotated-queries-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          14,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.rotated-queries"
+      },
+      "sha256": "65af1cf34b0274c332e245c45075715cb2683fae152c22ed9616f5354d3d06a2",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-4bit-semantic-attention.values-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          2,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.values"
+      },
+      "sha256": "376e0eb022976defc1212f5e971911480fb7ff6049477571b28cb0202c198ce4",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-4bit-semantic-residual.post-attention-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          5,
+          896
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "residual.post-attention"
+      },
+      "sha256": "b72384eefff0b0097552694ca47cdcb2eb01bfe1fbd491a339e5466113e32982",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-4bit-semantic-residual.post-mlp-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          5,
+          896
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "residual.post-mlp"
+      },
+      "sha256": "1b4e8cc2e992a3f499fbd5fb27eed8e181f80aeb7e80c161bc52a24e98e4da1f",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-4bit-semantic-residual.pre-attention-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          5,
+          896
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "residual.pre-attention"
+      },
+      "sha256": "eda11c76939ac43171ed6339a83819c26ad0b67be65863cfd65899ac1660ed1b",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-dense-semantic-attention.context-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          14,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.context"
+      },
+      "sha256": "1d2d7d54153553c5ae038917a66eca8be92c83b072f9985f5810e0d72c53631e",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-dense-semantic-attention.rotated-keys-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          2,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.rotated-keys"
+      },
+      "sha256": "9b42f11ff346752004eb854ac127ad60084d0f134718e7fcbf3fe7933043b278",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-dense-semantic-attention.rotated-queries-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          14,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.rotated-queries"
+      },
+      "sha256": "1bc5e143d5d0cdc31a0a53454760603b183d46a7560292d10fc93b4dc10140a4",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-dense-semantic-attention.values-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          2,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.values"
+      },
+      "sha256": "b7eb13ac3c3249be8dfd2a92b31b85ed238e5759ff120a6d1a8a32838592530e",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-dense-semantic-residual.post-attention-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          5,
+          896
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "residual.post-attention"
+      },
+      "sha256": "642b64071924d31eea5c28900b02caf855576c9b460c13316f601023dd4e9179",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-dense-semantic-residual.post-mlp-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          5,
+          896
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "residual.post-mlp"
+      },
+      "sha256": "7d9c300f5f15a760dc49f7065b30139c67f28ba286902da296a5a3d5ed57d855",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/qwen-dense-semantic-residual.pre-attention-001.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 1,
+        "modelType": "qwen2",
+        "originalShape": [
+          1,
+          5,
+          896
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "residual.pre-attention"
+      },
+      "sha256": "327493ef45446201eaa7d5c522771b1dca4abddccaf1b94afa2956d5608b167f",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/semantic-attention.context-002.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 0,
+        "modelType": "llama",
+        "originalShape": [
+          1,
+          9,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.context"
+      },
+      "sha256": "a49658e76da2c45ff25688362f219873856aa42bd9f18a1e8ff6b8e0d3d1f367",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/semantic-attention.rotated-keys-002.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 0,
+        "modelType": "llama",
+        "originalShape": [
+          1,
+          3,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.rotated-keys"
+      },
+      "sha256": "bcf48e5842c926bc3ce0f6b7da82bc56ec8491afd38cfc07e414e70387de1783",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/semantic-attention.rotated-queries-002.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 0,
+        "modelType": "llama",
+        "originalShape": [
+          1,
+          9,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.rotated-queries"
+      },
+      "sha256": "badd996180f8bba72c789110f6581b7cf1612aa9fc6cef0e1cdeac2443d72ba2",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/semantic-attention.values-002.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 0,
+        "modelType": "llama",
+        "originalShape": [
+          1,
+          3,
+          5,
+          64
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "attention.values"
+      },
+      "sha256": "54cffbaaee8737a0de2e9eaef71458f58c4dce073571c49b52ddc338c02b5271",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/semantic-residual.post-attention-002.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 0,
+        "modelType": "llama",
+        "originalShape": [
+          1,
+          5,
+          576
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "residual.post-attention"
+      },
+      "sha256": "8cb8555fb81af055533296570494f636b2cef972384d6635286249a981d32edc",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/semantic-residual.post-mlp-002.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 0,
+        "modelType": "llama",
+        "originalShape": [
+          1,
+          5,
+          576
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "residual.post-mlp"
+      },
+      "sha256": "d58c8169fdcc5700a43854e1b0eb1fcbe6d1c314fc807953c0c16020bbf3eb5f",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "Runs/semantic-residual.pre-attention-002.json",
+      "restorationMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "semantic": {
+        "interventionSupport": "observation-only",
+        "layer": 0,
+        "modelType": "llama",
+        "originalShape": [
+          1,
+          5,
+          576
+        ],
+        "positions": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "quantity": "residual.pre-attention"
+      },
+      "sha256": "cc67df1e3b1251faa0cf5b1580bfe215b1605eef8c5a61731272c34135d0b82b",
+      "wrapperMaximumError": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "date": "2026-11-09",
+  "schemaVersion": 1,
+  "sourcePolicy": "Isolated analyst specifications; no upstream implementation inspected by implementer. Not a legal clean-room guarantee.",
+  "testCounts": {
+    "appleComparison": 2,
+    "core": 54,
+    "nativeMLX": 35
+  }
+}

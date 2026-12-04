@@ -1,0 +1,94 @@
+{
+  "durationInMilliseconds" : 1,
+  "endTime" : "2026-11-09T21:09:07.450Z",
+  "evaluationID" : "GenericEvaluation",
+  "evaluationInfo" : {
+
+  },
+  "resultID" : "071CE8F6-CFC2-4ED5-B5FD-A7CAEA53A0D8",
+  "results" : [
+    {
+      "absoluteError" : {
+        "kind" : "score",
+        "value" : 0
+      },
+      "exactMatch" : {
+        "kind" : "pass",
+        "value" : true
+      },
+      "Expected" : "2",
+      "Input" : "{\n  \"expected\" : 2,\n  \"id\" : \"a\",\n  \"input\" : 1\n}",
+      "Response" : {
+        "typeName" : "Int",
+        "value" : "2"
+      }
+    },
+    {
+      "absoluteError" : {
+        "kind" : "score",
+        "value" : 1
+      },
+      "exactMatch" : {
+        "kind" : "fail",
+        "value" : false
+      },
+      "Expected" : "5",
+      "Input" : "{\n  \"expected\" : 5,\n  \"id\" : \"b\",\n  \"input\" : 2\n}",
+      "Response" : {
+        "typeName" : "Int",
+        "value" : "4"
+      }
+    },
+    {
+      "absoluteError" : {
+        "kind" : "score",
+        "value" : 0
+      },
+      "exactMatch" : {
+        "kind" : "pass",
+        "value" : true
+      },
+      "Expected" : "-6",
+      "Input" : "{\n  \"expected\" : -6,\n  \"id\" : \"c\",\n  \"input\" : -3\n}",
+      "Response" : {
+        "typeName" : "Int",
+        "value" : "-6"
+      }
+    },
+    {
+      "absoluteError" : {
+        "kind" : "ignore",
+        "value" : null
+      },
+      "exactMatch" : {
+        "kind" : "ignore",
+        "value" : null
+      },
+      "Expected" : "999",
+      "Input" : "{\n  \"expected\" : 999,\n  \"id\" : \"skip\",\n  \"input\" : 0\n}",
+      "Response" : {
+        "typeName" : "Int",
+        "value" : "0"
+      }
+    }
+  ],
+  "startTime" : "2026-11-09T21:09:07.449Z",
+  "summary" : [
+    {
+      "Mean of absoluteError" : {
+        "operation" : {
+          "metric" : "absoluteError",
+          "type" : "mean"
+        },
+        "value" : 0.33333333333333331
+      },
+      "Mean of exactMatch" : {
+        "operation" : {
+          "metric" : "exactMatch",
+          "type" : "mean"
+        },
+        "value" : 0.66666666666666663
+      }
+    }
+  ]
+}

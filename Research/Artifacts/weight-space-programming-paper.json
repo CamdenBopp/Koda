@@ -1,0 +1,23 @@
+{
+  "assessment": "Research/WeightSpaceProgrammingAssessment.md",
+  "authors": [
+    "Justin Bennington",
+    "Nikki Kaelar",
+    "Spencer Lee",
+    "Mitchell Edwards",
+    "Kojin Glick",
+    "Cilvia Danks"
+  ],
+  "bytes": 179552,
+  "linkedRepositoryAnalystSpec": "Research/Specs/weight-space-programming.md",
+  "linkedRepositoryProvenance": "Research/Artifacts/weight-space-programming-repository.json",
+  "localCachePath": "/Users/camden/Library/Caches/KodaResearch/weight-space-paper/weight-space-programming-8003956b1f9a4a46.pdf",
+  "pages": 6,
+  "review": "All six pages extracted and visually inspected. Paper only; coordinator did not inspect linked repository implementation. No runtime code changed.",
+  "reviewDate": "2026-11-09",
+  "schemaVersion": 1,
+  "sha256": "8003956b1f9a4a461dbed067af7066a83389f44200ff9a6757a710dee6fa0f80",
+  "sourceURL": "https://concept.country/research/weight-space-programming.pdf",
+  "title": "Gradient-Free Weight Editing Reduces Overthinking in Qwen3.8-27B",
+  "version": "Working paper v1, 8 November 2026"
+}

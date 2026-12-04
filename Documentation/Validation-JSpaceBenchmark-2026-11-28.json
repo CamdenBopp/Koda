@@ -1,0 +1,220 @@
+{
+  "date": "2026-11-28",
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "modelBinding": {
+    "architecture": "llama",
+    "artifacts": {
+      "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+      "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+      "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+      "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+      "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+      "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+    },
+    "compute": "all-real-parameters-float32;raw-text-special-tokens;nil-cache",
+    "decoder": "rmsnorm+tied-embedding",
+    "layerCount": 30,
+    "modelID": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "producer": "koda-jspace-vjp-1;float32-parameters;nil-cache;post-block;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+    "vocabulary": 49152,
+    "width": 576
+  },
+  "configurationFileSHA256": "a451bfa783dedbb07ade9c771bcc1595186c6beea79c3c5cdb2ff1a5b2f4cd45",
+  "configurationFingerprint": "71d37f8d54e9bace7444a3094aaff8ee8242d686b57220a2afcfd6dd8cdd7f3b",
+  "configurationFrozenBeforeInference": true,
+  "run": "Runs/jspace-benchmark-2026-11-28-002",
+  "reportSHA256": "1b6a57757873b6a92a5906d2f021ebaf141f42768b814a1ee7c5cf23e1856f88",
+  "executionBuild": "debug",
+  "platform": {
+    "model": "Mac14,10",
+    "physicalMemoryBytes": 17179869184,
+    "macOS": "27.2 (26B118)",
+    "Swift": "6.4 (swiftlang-6.4.0.34.1)"
+  },
+  "initialCaptureBinarySHA256": "d174ef7198ef39a0e1844788f6ba76905f457262c6829f8c50d9aeee2ea49ca7",
+  "finalCheckerBinarySHA256": "2ce2ab27c657497c11965adcadc4850a61b7c134920519679c750d5f19cc6681",
+  "sourceSHA256": {
+    "Sources/KodaJSpace/Benchmark.swift": "79d2ba7f6b16e9120ce4a036d07850d3926509278a12c0b3c7cbb77fb6fe98aa",
+    "Integrations/MLX/Sources/KodaMLX/JSpaceBenchmark.swift": "84646064580fad3f5a633737e1ead139bdc2d240de202db52f77dda219692c21",
+    "Integrations/MLX/Sources/KodaMLXCLI/Main.swift": "7c231c479439a87c05acc900ef36b17c4bd5c7c46c63ef67f910609a32d5e39c",
+    "Tests/KodaTests/JSpaceBenchmarkTests.swift": "7c3cc3471d56928ab3aa86032a451e14cca0c15d4e389ac4eb89eedd40d4e9de",
+    "Integrations/MLX/Tests/KodaMLXTests/JSpaceBenchmarkTests.swift": "348c8d7a683a72b7123f21997032cb26da0053a9d629a1dd33ceb553a864776b",
+    "Examples/jspace-benchmark.json": "a451bfa783dedbb07ade9c771bcc1595186c6beea79c3c5cdb2ff1a5b2f4cd45",
+    "Scripts/run-jspace-benchmark.sh": "a1976fa480a3e211fcf386c53982a12f1aa9fa795d57236bca3972dc0a02bf1a",
+    "Documentation/JSpaceBenchmark.md": "0d4030e8494ddc1cb4f5278c1aa145408d06b8067d14882d244536d2f99cf632"
+  },
+  "tests": {
+    "core": 86,
+    "MLX": 50,
+    "AppleEvaluationsRerun": false
+  },
+  "captures": 144,
+  "freshReplayCount": 48,
+  "freshReplay": "Fresh J-space benchmark verification: 48 exact source/prompt readouts; original fits not repeated",
+  "cancelledRun": {
+    "destination": "Runs/jspace-benchmark-2026-11-28-001",
+    "exitCode": 130,
+    "published": false,
+    "capturesBeforeCancellation": 1
+  },
+  "summaries": [
+    {
+      "source": 0,
+      "calibrationPrompts": 2,
+      "metrics": {
+        "jacobian": {
+          "hitAt10": 0.125,
+          "meanRank": 1949.265625,
+          "meanReciprocalRank": 0.07285967123852562,
+          "top1Agreement": 0.041666666666666664
+        },
+        "layer": 14,
+        "ordinary": {
+          "hitAt10": 0.4739583333333333,
+          "meanRank": 2077.984375,
+          "meanReciprocalRank": 0.22944012747404505,
+          "top1Agreement": 0.140625
+        },
+        "positionCount": 192,
+        "promptCount": 24,
+        "tokenWeightedJacobian": {
+          "hitAt10": 0.125,
+          "meanRank": 1949.265625,
+          "meanReciprocalRank": 0.0728596712385256,
+          "top1Agreement": 0.041666666666666664
+        },
+        "tokenWeightedOrdinary": {
+          "hitAt10": 0.4739583333333333,
+          "meanRank": 2077.984375,
+          "meanReciprocalRank": 0.22944012747404496,
+          "top1Agreement": 0.140625
+        }
+      },
+      "medianCompleteReadoutSeconds": 114.85012441780418,
+      "repetitionReadoutSeconds": [
+        114.85012441780418,
+        119.36144712474197,
+        91.07501483429223
+      ]
+    },
+    {
+      "source": 1,
+      "calibrationPrompts": 6,
+      "metrics": {
+        "jacobian": {
+          "hitAt10": 0.28125,
+          "meanRank": 1219.5885416666667,
+          "meanReciprocalRank": 0.2058041946280582,
+          "top1Agreement": 0.15104166666666666
+        },
+        "layer": 14,
+        "ordinary": {
+          "hitAt10": 0.4739583333333333,
+          "meanRank": 2077.984375,
+          "meanReciprocalRank": 0.22944012747404505,
+          "top1Agreement": 0.140625
+        },
+        "positionCount": 192,
+        "promptCount": 24,
+        "tokenWeightedJacobian": {
+          "hitAt10": 0.28125,
+          "meanRank": 1219.5885416666667,
+          "meanReciprocalRank": 0.20580419462805824,
+          "top1Agreement": 0.15104166666666666
+        },
+        "tokenWeightedOrdinary": {
+          "hitAt10": 0.4739583333333333,
+          "meanRank": 2077.984375,
+          "meanReciprocalRank": 0.22944012747404496,
+          "top1Agreement": 0.140625
+        }
+      },
+      "medianCompleteReadoutSeconds": 116.27095595793799,
+      "repetitionReadoutSeconds": [
+        116.27095595793799,
+        119.25592462392524,
+        90.3060935838148
+      ]
+    }
+  ],
+  "modelLoadSeconds": 0.24085266655310988,
+  "elapsedSeconds": 666.3512070002034,
+  "peakMLXBytes": 808073096,
+  "peakProcessResidentBytes": 853753856,
+  "adversarial": [
+    {
+      "name": "changed aggregate",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda-mlx: Benchmark aggregates disagree with paired evidence"
+    },
+    {
+      "name": "changed token rank evidence",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda-mlx: Benchmark readout/measurement provenance mismatch"
+    },
+    {
+      "name": "missing capture",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda-mlx: Missing/extra J-space benchmark files/captures"
+    },
+    {
+      "name": "unknown schema",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda-mlx: Invalid J-space benchmark identity/budget"
+    },
+    {
+      "name": "self-consistent forged residual passes structure",
+      "exitCode": 0,
+      "expected": 0,
+      "passed": true,
+      "output": "J-space benchmark consistency: 144 captures, exact repeats and recomputed aggregates; inference not rerun"
+    },
+    {
+      "name": "fresh inference rejects forged residual",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda-mlx: Fresh benchmark residuals, predictions or ranks differ"
+    },
+    {
+      "name": "wrong model rejected",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda-mlx: Benchmark belongs to a different source model"
+    },
+    {
+      "name": "existing output refused",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda-mlx: Output already exists"
+    },
+    {
+      "name": "calibration overlap refused",
+      "exitCode": 1,
+      "expected": 1,
+      "passed": true,
+      "output": "koda-mlx: Benchmark overlaps a source calibration/inspection prompt"
+    }
+  ],
+  "limits": [
+    "Descriptive first-use fixture; no fit selected and no causal corpus-size inference.",
+    "Agreement targets final-model predictions, not factual or next-corpus-token accuracy.",
+    "24 narrative prompts, eight correlated near-end positions each; no independent-token confidence interval.",
+    "Repeated timing captures add no agreement observations.",
+    "Debug checked-readout timing includes parity/restoration forwards and full vocabulary sorting; not generation throughput or isolated tracing overhead.",
+    "Process-lifetime memory watermarks are not per-lens allocation.",
+    "Capture executable preceded final validation hardening (leading-exclusion guard, cached validation fingerprints, source hash stability, cross-source ordinary rank equality, position validation and even-count median). Final source was tested and all saved readouts freshly reproduced; numerical fitting/readout implementation unchanged.",
+    "Original derivative fitting and timing/memory were not reproduced by fresh benchmark verification.",
+    "No Metalscope repository source, assets or dependency inspected or adopted."
+  ]
+}

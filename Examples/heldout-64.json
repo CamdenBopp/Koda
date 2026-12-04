@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "id": "koda-heldout-64",
+  "version": "1",
+  "scoring": {
+    "mode": "fullContinuation",
+    "maximumPrefixTokens": 64,
+    "maximumContinuationTokens": 16
+  },
+  "cases": [
+    {
+      "id": "arithmetic-00",
+      "prefix": "Compute 17 + 4:",
+      "continuation": " 21"
+    },
+    {
+      "id": "case-00",
+      "prefix": "Write cat in uppercase:",
+      "continuation": " CAT"
+    },
+    {
+      "id": "json-00",
+      "prefix": "{\"input\":11,\"doubled\":",
+      "continuation": "22}"
+    },
+    {
+      "id": "pattern-00",
+      "prefix": "Continue the arithmetic sequence 11, 14, 17:",
+      "continuation": " 20"
+    },
+    {
+      "id": "arithmetic-01",
+      "prefix": "Compute 20 + 6:",
+      "continuation": " 26"
+    },
+    {
+      "id": "case-01",
+      "prefix": "Write dog in uppercase:",
+      "continuation": " DOG"
+    },
+    {
+      "id": "json-01",
+      "prefix": "{\"input\":12,\"doubled\":",
+      "continuation": "24}"
+    },
+    {
+      "id": "pattern-01",
+      "prefix": "Continue the arithmetic sequence 12, 15, 18:",
+      "continuation": " 21"
+    },
+    {
+      "id": "arithmetic-02",
+      "prefix": "Compute 23 + 8:",
+      "continuation": " 31"
+    },
+    {
+      "id": "case-02",
+      "prefix": "Write red in uppercase:",
+      "continuation": " RED"
+    },
+    {
+      "id": "json-02",
+      "prefix": "{\"input\":13,\"doubled\":",
+      "continuation": "26}"
+    },
+    {
+      "id": "pattern-02",
+      "prefix": "Continue the arithmetic sequence 13, 16, 19:",
+      "continuation": " 22"
+    },
+    {
+      "id": "arithmetic-03",
+      "prefix": "Compute 26 + 10:",
+      "continuation": " 36"
+    },
+    {
+      "id": "case-03",
+      "prefix": "Write blue in uppercase:",
+      "continuation": " BLUE"
+    },
+    {
+      "id": "json-03",
+      "prefix": "{\"input\":14,\"doubled\":",
+      "continuation": "28}"
+    },
+    {
+      "id": "pattern-03",
+      "prefix": "Continue the arithmetic sequence 14, 17, 20:",
+      "continuation": " 23"
+    },
+    {
+      "id": "arithmetic-04",
+      "prefix": "Compute 29 + 12:",
+      "continuation": " 41"
+    },
+    {
+      "id": "case-04",
+      "prefix": "Write green in uppercase:",
+      "continuation": " GREEN"
+    },
+    {
+      "id": "json-04",
+      "prefix": "{\"input\":15,\"doubled\":",
+      "continuation": "30}"
+    },
+    {
+      "id": "pattern-04",
+      "prefix": "Continue the arithmetic sequence 15, 18, 21:",
+      "continuation": " 24"
+    },
+    {
+      "id": "arithmetic-05",
+      "prefix": "Compute 32 + 14:",
+      "continuation": " 46"
+    },
+    {
+      "id": "case-05",
+      "prefix": "Write bird in uppercase:",
+      "continuation": " BIRD"
+    },
+    {
+      "id": "json-05",
+      "prefix": "{\"input\":16,\"doubled\":",
+      "continuation": "32}"
+    },
+    {
+      "id": "pattern-05",
+      "prefix": "Continue the arithmetic sequence 16, 19, 22:",
+      "continuation": " 25"
+    },
+    {
+      "id": "arithmetic-06",
+      "prefix": "Compute 35 + 16:",
+      "continuation": " 51"
+    },
+    {
+      "id": "case-06",
+      "prefix": "Write tree in uppercase:",
+      "continuation": " TREE"
+    },
+    {
+      "id": "json-06",
+      "prefix": "{\"input\":17,\"doubled\":",
+      "continuation": "34}"
+    },
+    {
+      "id": "pattern-06",
+      "prefix": "Continue the arithmetic sequence 17, 20, 23:",
+      "continuation": " 26"
+    },
+    {
+      "id": "arithmetic-07",
+      "prefix": "Compute 38 + 18:",
+      "continuation": " 56"
+    },
+    {
+      "id": "case-07",
+      "prefix": "Write book in uppercase:",
+      "continuation": " BOOK"
+    },
+    {
+      "id": "json-07",
+      "prefix": "{\"input\":18,\"doubled\":",
+      "continuation": "36}"
+    },
+    {
+      "id": "pattern-07",
+      "prefix": "Continue the arithmetic sequence 18, 21, 24:",
+      "continuation": " 27"
+    },
+    {
+      "id": "arithmetic-08",
+      "prefix": "Compute 41 + 20:",
+      "continuation": " 61"
+    },
+    {
+      "id": "case-08",
+      "prefix": "Write sun in uppercase:",
+      "continuation": " SUN"
+    },
+    {
+      "id": "json-08",
+      "prefix": "{\"input\":19,\"doubled\":",
+      "continuation": "38}"
+    },
+    {
+      "id": "pattern-08",
+      "prefix": "Continue the arithmetic sequence 19, 22, 25:",
+      "continuation": " 28"
+    },
+    {
+      "id": "arithmetic-09",
+      "prefix": "Compute 44 + 22:",
+      "continuation": " 66"
+    },
+    {
+      "id": "case-09",
+      "prefix": "Write moon in uppercase:",
+      "continuation": " MOON"
+    },
+    {
+      "id": "json-09",
+      "prefix": "{\"input\":20,\"doubled\":",
+      "continuation": "40}"
+    },
+    {
+      "id": "pattern-09",
+      "prefix": "Continue the arithmetic sequence 20, 23, 26:",
+      "continuation": " 29"
+    },
+    {
+      "id": "arithmetic-10",
+      "prefix": "Compute 47 + 24:",
+      "continuation": " 71"
+    },
+    {
+      "id": "case-10",
+      "prefix": "Write rain in uppercase:",
+      "continuation": " RAIN"
+    },
+    {
+      "id": "json-10",
+      "prefix": "{\"input\":21,\"doubled\":",
+      "continuation": "42}"
+    },
+    {
+      "id": "pattern-10",
+      "prefix": "Continue the arithmetic sequence 21, 24, 27:",
+      "continuation": " 30"
+    },
+    {
+      "id": "arithmetic-11",
+      "prefix": "Compute 50 + 26:",
+      "continuation": " 76"
+    },
+    {
+      "id": "case-11",
+      "prefix": "Write snow in uppercase:",
+      "continuation": " SNOW"
+    },
+    {
+      "id": "json-11",
+      "prefix": "{\"input\":22,\"doubled\":",
+      "continuation": "44}"
+    },
+    {
+      "id": "pattern-11",
+      "prefix": "Continue the arithmetic sequence 22, 25, 28:",
+      "continuation": " 31"
+    },
+    {
+      "id": "arithmetic-12",
+      "prefix": "Compute 53 + 28:",
+      "continuation": " 81"
+    },
+    {
+      "id": "case-12",
+      "prefix": "Write wind in uppercase:",
+      "continuation": " WIND"
+    },
+    {
+      "id": "json-12",
+      "prefix": "{\"input\":23,\"doubled\":",
+      "continuation": "46}"
+    },
+    {
+      "id": "pattern-12",
+      "prefix": "Continue the arithmetic sequence 23, 26, 29:",
+      "continuation": " 32"
+    },
+    {
+      "id": "arithmetic-13",
+      "prefix": "Compute 56 + 30:",
+      "continuation": " 86"
+    },
+    {
+      "id": "case-13",
+      "prefix": "Write fish in uppercase:",
+      "continuation": " FISH"
+    },
+    {
+      "id": "json-13",
+      "prefix": "{\"input\":24,\"doubled\":",
+      "continuation": "48}"
+    },
+    {
+      "id": "pattern-13",
+      "prefix": "Continue the arithmetic sequence 24, 27, 30:",
+      "continuation": " 33"
+    },
+    {
+      "id": "arithmetic-14",
+      "prefix": "Compute 59 + 32:",
+      "continuation": " 91"
+    },
+    {
+      "id": "case-14",
+      "prefix": "Write star in uppercase:",
+      "continuation": " STAR"
+    },
+    {
+      "id": "json-14",
+      "prefix": "{\"input\":25,\"doubled\":",
+      "continuation": "50}"
+    },
+    {
+      "id": "pattern-14",
+      "prefix": "Continue the arithmetic sequence 25, 28, 31:",
+      "continuation": " 34"
+    },
+    {
+      "id": "arithmetic-15",
+      "prefix": "Compute 62 + 34:",
+      "continuation": " 96"
+    },
+    {
+      "id": "case-15",
+      "prefix": "Write rock in uppercase:",
+      "continuation": " ROCK"
+    },
+    {
+      "id": "json-15",
+      "prefix": "{\"input\":26,\"doubled\":",
+      "continuation": "52}"
+    },
+    {
+      "id": "pattern-15",
+      "prefix": "Continue the arithmetic sequence 26, 29, 32:",
+      "continuation": " 35"
+    }
+  ]
+}

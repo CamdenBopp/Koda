@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "koda-alternative-continuations",
+  "version": "1",
+  "scoring": {
+    "mode": "fullContinuation",
+    "maximumPrefixTokens": 64,
+    "maximumContinuationTokens": 32
+  },
+  "cases": [
+    {
+      "id": "paris",
+      "prefix": "The capital of France is",
+      "continuation": " Paris."
+    },
+    {
+      "id": "lyon",
+      "prefix": "The capital of France is",
+      "continuation": " Lyon."
+    }
+  ]
+}

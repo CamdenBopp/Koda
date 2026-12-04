@@ -1,0 +1,225 @@
+{
+  "schema": "isolated-repository-research-provenance/v1",
+  "review_date": "2026-11-09",
+  "repository": "https://github.com/conceptcountry/weight-space-programming",
+  "revision": "01b8389db4884b467af8970cfb7f64a91abbd051",
+  "commit_timestamp": "2026-11-08T12:20:12-05:00",
+  "cache_path": "/Users/camden/Library/Caches/KodaResearch/weight-space-programming-repo",
+  "tracked_file_count": 15,
+  "scope": {
+    "external_repositories_inspected": 1,
+    "other_repositories_inspected": false,
+    "koda_implementation_inspected": false,
+    "upstream_scripts_executed": false,
+    "model_weights_fetched": false,
+    "external_pdf_fetched": false,
+    "external_model_or_engine_sources_fetched": false,
+    "research_only": true,
+    "authorization_to_incorporate_code": false
+  },
+  "license": {
+    "detected": "Apache-2.0",
+    "license_file": "LICENSE",
+    "notice_file": "NOTICE",
+    "attribution": "Weight-Space Programming; Copyright 2026 Concept Country",
+    "third_party_notices_not_independently_verified": [
+      "Qwen3.8-27B: Copyright Alibaba Cloud; Apache-2.0",
+      "Actual Computer evaluation engine: llama.cpp lineage; Copyright Georgi Gerganov and contributors; MIT"
+    ]
+  },
+  "reviewed_file_sha256": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "617053733eb1ffc42b7f5f4e9a131a17c12891b64cc43b2840addf10f419e34e",
+    "README.md": "ed65d807d883b87459f106d7e47fb232f8dd3200baff250a88ed4060160d2e81",
+    "paper/paper.typ": "7c3f8d2a884fa3c748ea0749512eeba8f72d567ffbdf42115575e0729759febf",
+    "paper/numbers.typ": "785ff7411d75d9f2cdbc531c710e71f73ec5595d3dc7251aa99fb67135ad0f75",
+    "emit_results.py": "998f82c5213ab4b833263834d8c9379fe0c2229b75840c05aa62d9de59e9304b",
+    "emit_numbers.py": "1d4dd211350d3e536ceab729d5019c9b7694b5cf252006f15b1a3d92d9c00e15",
+    "emit_robustness.py": "5eed7823cd4bc9f773a1bb0fbbaa09386a1710b8856a8bf772485ce75ad4abd9",
+    "seed_check.py": "344d2baffd5d62b1e9534613c064b965450babcdf988f5ec6e473c82bea0bbe5",
+    "results/results.json": "737d7752a6ce5fec73baf5190fa6c19ae59d7fab477a6a960055341689dcb635",
+    "results/seed_stability.txt": "d97171e42e021691fc5ee885befe719ecc646562b67583a8fc8b96636b221bc5"
+  },
+  "available_bounded_result_artifacts": [
+    "results/results.json",
+    "results/seed_stability.txt",
+    "paper/numbers.typ"
+  ],
+  "missing_referenced_raw_and_graded_files": [
+    "results/aC_Bcc_0.1_gpqa_diamond.jsonl",
+    "results/s4/aC_Rcc_0.1_gpqa_diamond.jsonl",
+    "results/s4/aC_base_gpqa_diamond.jsonl",
+    "results/g_Bcc_0.1_gpqa_diamond.json",
+    "results/g_Rcc_0.1_gpqa_diamond.json",
+    "results/g_base_gpqa_diamond.json",
+    "results/aC_Bcc_0.1_ifbench.jsonl",
+    "results/aC_Rcc_0.1_ifbench.jsonl",
+    "results/s4/aC_base_ifbench.jsonl",
+    "results/g_Bcc_0.1_ifbench.json",
+    "results/g_Rcc_0.1_ifbench.json",
+    "results/g_base_ifbench.json",
+    "results/aC_Bcc_0.1_lcb_v6.jsonl",
+    "results/aC_Rcc_0.1_lcb_v6.jsonl",
+    "results/s4/aC_base_lcb_v6.jsonl",
+    "results/g_Bcc_0.1_lcb_v6.json",
+    "results/g_Rcc_0.1_lcb_v6.json",
+    "results/g_base_lcb_v6.json"
+  ],
+  "other_claimed_but_absent_artifacts": [
+    "direction tensors",
+    "concrete edit/control specifications",
+    "converted-weight file digests",
+    "calibration traces and prompts",
+    "dated preregistration record",
+    "128k raw robustness output"
+  ],
+  "artifact_limit": "All 18 raw/graded paths referenced in aggregate provenance are absent from pinned tree. Aggregate entries carry only 12-hex SHA-256 prefixes for those absent files. Repository clone succeeded; no PDF or external artifact URL was attempted.",
+  "reported_results_generation_utc": "2026-11-08T02:24:48Z",
+  "reported_gpqa_sample_filter": [
+    0,
+    1
+  ],
+  "reported_gpqa_census": {
+    "Bcc_0.1": {
+      "rows_filtered": 396,
+      "rows_unfiltered": 792,
+      "sample_counts_filtered": {
+        "2": 198
+      },
+      "sample_counts_unfiltered": {
+        "4": 198
+      }
+    },
+    "Rcc_0.1": {
+      "rows_filtered": 396,
+      "rows_unfiltered": 396,
+      "sample_counts_filtered": {
+        "2": 198
+      },
+      "sample_counts_unfiltered": {
+        "2": 198
+      }
+    },
+    "base": {
+      "rows_filtered": 396,
+      "rows_unfiltered": 406,
+      "sample_counts_filtered": {
+        "2": 198
+      },
+      "sample_counts_unfiltered": {
+        "2": 192,
+        "3": 2,
+        "4": 4
+      }
+    }
+  },
+  "expected_retained_rows_per_arm": 827,
+  "expected_retained_rows_all_arms": 2481,
+  "independent_aggregate_audit": {
+    "gpqa_diamond": {
+      "paired_transition_totals_match_n": true,
+      "reported_problem_count": 198,
+      "accuracy_deltas_consistent_with_rounded_means_within_0_01": true,
+      "token_percentages_consistent_with_rounded_means": true
+    },
+    "ifbench": {
+      "paired_transition_totals_match_n": true,
+      "reported_problem_count": 300,
+      "accuracy_deltas_consistent_with_rounded_means_within_0_01": true,
+      "token_percentages_consistent_with_rounded_means": true,
+      "binary_transition_count_distribution_check": {
+        "base_to_ctrl": {
+          "exact_conditional_bootstrap_law_95pct": [
+            -6.0,
+            3.333333
+          ],
+          "published_10000_resample_interval": [
+            -6.0,
+            3.33
+          ]
+        },
+        "base_to_edit": {
+          "exact_conditional_bootstrap_law_95pct": [
+            -1.0,
+            8.0
+          ],
+          "published_10000_resample_interval": [
+            -1.0,
+            7.67
+          ]
+        },
+        "ctrl_to_edit": {
+          "exact_conditional_bootstrap_law_95pct": [
+            0.333333,
+            9.333333
+          ],
+          "published_10000_resample_interval": [
+            0.33,
+            9.33
+          ]
+        }
+      }
+    },
+    "lcb_v6": {
+      "paired_transition_totals_match_n": true,
+      "reported_problem_count": 131,
+      "accuracy_deltas_consistent_with_rounded_means_within_0_01": true,
+      "token_percentages_consistent_with_rounded_means": true,
+      "binary_transition_count_distribution_check": {
+        "base_to_ctrl": {
+          "exact_conditional_bootstrap_law_95pct": [
+            -3.816794,
+            9.923664
+          ],
+          "published_10000_resample_interval": [
+            -3.82,
+            9.92
+          ]
+        },
+        "base_to_edit": {
+          "exact_conditional_bootstrap_law_95pct": [
+            5.343511,
+            20.610687
+          ],
+          "published_10000_resample_interval": [
+            6.11,
+            20.61
+          ]
+        },
+        "ctrl_to_edit": {
+          "exact_conditional_bootstrap_law_95pct": [
+            3.053435,
+            16.793893
+          ],
+          "published_10000_resample_interval": [
+            3.82,
+            16.79
+          ]
+        }
+      }
+    }
+  },
+  "audit_method": "Independent data-only arithmetic and exact convolution of a three-point bootstrap law conditional on reported single-sample binary transition counts. No repository program was executed. Exact-law endpoints may differ from finite 10000-resample endpoints by one discrete score step. This does not validate raw identities, grades, paired coverage, calibration, or seeded confidence intervals.",
+  "cannot_reproduce": [
+    "raw or graded problem/sample census",
+    "problem identity or sample pairing",
+    "grade-level GPQA filtering",
+    "seeded bootstrap confidence intervals",
+    "direction normalization and calibration",
+    "actual per-writer norm matching",
+    "post-quantization deltas",
+    "converted model digests",
+    "128k robustness coverage or outcomes"
+  ],
+  "reported_incomplete_robustness": {
+    "cap": 131072,
+    "complete": false,
+    "ids_planned": 24,
+    "pairs_done": 5,
+    "pairs_placeholder": 11,
+    "pairs_planned": 48,
+    "status": "in progress",
+    "tokens_generated": 191055
+  },
+  "output_spec": "/Users/camden/Koda/Research/Specs/weight-space-programming.md"
+}

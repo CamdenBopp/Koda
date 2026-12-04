@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "artifact_kind": "isolated-upstream-research-provenance",
+  "reviewed_on": "2026-11-09",
+  "analyst_role": "isolated Jacobian-lens repository analyst",
+  "spec_path": "/Users/camden/Koda/Research/Specs/jacobian-lens.md",
+  "isolation": {
+    "allowed_upstream_repositories": [
+      "anthropics/jacobian-lens"
+    ],
+    "other_upstream_repositories_inspected": [],
+    "dependency_sources_inspected": false,
+    "external_weights_or_corpora_downloaded": false,
+    "checkout_created": false,
+    "upstream_source_copied_into_koda": false,
+    "upstream_fixtures_copied_into_koda": false,
+    "implementation_coordinator_may_inspect_upstream_source": false,
+    "write_scope": [
+      "/Users/camden/Koda/Research/Specs/jacobian-lens.md",
+      "/Users/camden/Koda/Research/Artifacts/jacobian-lens-repository.json"
+    ]
+  },
+  "repository": {
+    "full_name": "anthropics/jacobian-lens",
+    "id": 1287583035,
+    "url": "https://github.com/anthropics/jacobian-lens",
+    "owner": {
+      "login": "anthropics",
+      "id": 76263028,
+      "type": "Organization"
+    },
+    "visibility": "public",
+    "default_branch": "main",
+    "reviewed_commit": "581d398613e5602a5af361e1c34d3a92ea82ba8e",
+    "reviewed_tree": "e62c7b7cb72a4567fb2d5b3fcba13ccf6ec43494",
+    "commit_message": "Initial release",
+    "commit_author_date": "2026-07-01T23:37:49Z",
+    "commit_committer_date": "2026-07-02T09:07:51Z",
+    "github_commit_verification": {
+      "verified": true,
+      "reason": "valid"
+    },
+    "package_name": "jlens",
+    "package_version": "0.1.0",
+    "package_repository_url": "https://github.com/anthropics/jacobian-lens",
+    "package_paper_url": "https://transformer-circuits.pub/2026/workspace/index.html",
+    "official_identity_evidence": [
+      "GitHub connector get_repo resolved expected repository under anthropics organization with public pull access.",
+      "Pinned package metadata repeats repository and companion paper URLs.",
+      "Pinned README identifies itself as companion code for the same paper.",
+      "Coordinator independently reported official Anthropic research page linking this repository; analyst did not inspect another repository."
+    ]
+  },
+  "acquisition": {
+    "preferred_tool": "GitHub connector",
+    "tools_used": [
+      "github.get_repo",
+      "github.fetch",
+      "github.fetch_file"
+    ],
+    "metadata_urls": [
+      "https://api.github.com/repos/anthropics/jacobian-lens/commits/main",
+      "https://api.github.com/repos/anthropics/jacobian-lens/git/trees/e62c7b7cb72a4567fb2d5b3fcba13ccf6ec43494?recursive=1"
+    ],
+    "file_ref": "581d398613e5602a5af361e1c34d3a92ea82ba8e",
+    "raw_byte_fallback_used": false,
+    "raw_byte_fallback_reason": null,
+    "exact_byte_validation": "For each fetched UTF-8 file: encoded byte count equals pinned tree size, and SHA1('blob '+length+'\\0'+bytes) equals pinned Git blob object ID. SHA-256 computed over those verified bytes.",
+    "source_storage": "Fetched text retained only in isolated tool memory for review/digest calculation; no checkout or upstream-source file written. Delivered files contain mathematical prose, metadata, digests and short legal notices only."
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "license_path": "LICENSE",
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "license_bytes": 11358,
+    "scope": [
+      "Repository code per README and package metadata.",
+      "Anthropic-authored synthetic replication and lens-evaluation prompts per README.",
+      "Bundled blackmail example per jlens/data/README.md."
+    ],
+    "exclusions": [
+      "No model weights or text corpora bundled; runtime-downloaded models and datasets are subject to separate licenses.",
+      "README identifies externally loaded d3 as ISC. Its source/license was outside the one-repository review and was neither inspected nor downloaded."
+    ],
+    "notice_files_in_tree": [],
+    "other_license_or_copyright_files_in_tree": [],
+    "copyright_holder": "Anthropic PBC",
+    "copyright_year": 2026,
+    "notice_scan_scope": "All repository .py files, bundled HTML template, root/package/data README files, package metadata, and root LICENSE. No dependency source or external assets inspected."
+  },
+  "behavior_contract": {
+    "operator": "dense residual-to-residual averaged Jacobian",
+    "matrix_axes": [
+      "target_residual_coordinate",
+      "source_residual_coordinate"
+    ],
+    "site": "output of zero-based residual block before final normalization",
+    "default_target": "n_layers-1",
+    "default_skip_first_positions": 16,
+    "default_fit_max_tokens": 128,
+    "default_apply_max_tokens": 512,
+    "default_output_dimension_batch": 8,
+    "position_set": "V_x={skip_first,...,T_x-2}; identical source and target mask",
+    "per_prompt_estimator": "J_l,x[a,b] = (1/|V_x|) sum_{p in V_x} sum_{q in V_x,q>=p} dH_target[q,a]/dH_l[p,b]",
+    "corpus_estimator": "equal mean of accepted per-prompt matrices",
+    "rank_reduction": false,
+    "centering": false,
+    "fitted_bias": false,
+    "weight_updates": false,
+    "reference_derivatives": "activation automatic differentiation with fixed weights; summed valid-target cotangents",
+    "vjp_contract": "target cotangent 1 at every valid target position in one target coordinate; source-gradient mean over valid source positions yields one matrix row",
+    "jvp_contract": "source tangent 1 at every valid source position in one source coordinate; sum valid-target tangent outputs divided by valid count yields one matrix column",
+    "readout": "model_final_decoder(J_l h), including final norm, head and configured output softcapping",
+    "ordinary_logit_lens": "model_final_decoder(h)",
+    "upstream_storage_dtype_default": "float16",
+    "upstream_compute_accumulation_dtype": "float32",
+    "native_binding_required": true,
+    "finite_difference_parity_claim_permitted": false
+  },
+  "implementation_recommendation": {
+    "language": "Swift",
+    "backend_context": "Coordinator reports MLX pinned 0.33.0; analyst did not inspect backend or Koda sources.",
+    "genuine_small_model_fit_feasible": true,
+    "conditions": [
+      "Original deterministic small causal decoder and tokenizer, with fresh weights and exact model-tail derivatives.",
+      "Explicit model/weight/site/tokenizer/decoder/fit-settings binding.",
+      "No external weights required; label as demonstration-model fit, without pretrained semantic claims."
+    ],
+    "pretrained_fit_support": "Only claim support after actual model provider offers and verifies exact tail differentiation.",
+    "research_only": true
+  },
+  "reviewed_files": [
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "git_blob_sha1": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3806,
+      "sha256": "350f7dc3d7a6921a211083506dc065593b938b7bf223e8d79530373821c3f4b7",
+      "git_blob_sha1": "296ba6e47e3fc01da6bea94a0c38248ff9e6641a",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    },
+    {
+      "path": "data/evaluations/README.md",
+      "bytes": 3815,
+      "sha256": "e061d9cce02a1cc651d58a81927833b760d3cef65bf4995126ecbe372a0ebe07",
+      "git_blob_sha1": "588217f8bd7a05110202a6af9bad02f1d0cda176",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "notice inventory scan"
+    },
+    {
+      "path": "data/experiments/README.md",
+      "bytes": 8570,
+      "sha256": "1d78c702fa22ba610990d545b4c9c96839cc75cd4e451f2badb1cab23e04ad0f",
+      "git_blob_sha1": "7dc8656d24520944ec9f5ec2d3f4795dd583a4f8",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "notice inventory scan"
+    },
+    {
+      "path": "jlens/__init__.py",
+      "bytes": 637,
+      "sha256": "bd7bb6302565a712583b05b91d48c8638d9f5d2ace00e52db0db2fd300f7fe3a",
+      "git_blob_sha1": "564252cb940cebf2109bba4edbda13ab1d2c3f83",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "notice inventory scan"
+    },
+    {
+      "path": "jlens/_logging.py",
+      "bytes": 1804,
+      "sha256": "5943d28520b8fe0e1b2f8ba16d7802522a2370f11f213bc6bb694e09bcfc06ae",
+      "git_blob_sha1": "12aaeb5da13bd021ff70d43146b7e06dad3c922e",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "notice inventory scan"
+    },
+    {
+      "path": "jlens/data/README.md",
+      "bytes": 298,
+      "sha256": "10d36304f8bde26e2b09aa10c31ad1fd7a3c6ef2616ade1159d6d126c87da788",
+      "git_blob_sha1": "918e0e9495896caae540328b505b739bf3e11033",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "notice inventory scan"
+    },
+    {
+      "path": "jlens/data/slice_vis.html",
+      "bytes": 43663,
+      "sha256": "d19d843aa5d1fa5073c925a7723c4e9503b9b83c5622d9775033887c64bf62d9",
+      "git_blob_sha1": "7436be9bdc81f758701bead83527c78de198c093",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "notice inventory scan"
+    },
+    {
+      "path": "jlens/examples.py",
+      "bytes": 6300,
+      "sha256": "17270d800ffa169b72c1ab50940ae9a22cadf8a7a2449d897fa2a74b56569d6d",
+      "git_blob_sha1": "42b2ecd69a07a59cbfdfff64e6a190aefbf44926",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "notice inventory scan"
+    },
+    {
+      "path": "jlens/fitting.py",
+      "bytes": 15078,
+      "sha256": "5be8959db8efc34cee41ed677beba84e21ba3c9e3ccb958bdbc1600c86b5e080",
+      "git_blob_sha1": "02deb43a74c4c51436655690bfed55b8c37cc6c8",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    },
+    {
+      "path": "jlens/hf.py",
+      "bytes": 8182,
+      "sha256": "228cf078e4586a7b7f61a6f5064403b8960de337afd19256efa56f04d53e3222",
+      "git_blob_sha1": "dc1542cfd3313932040d7490e665dbdc936d9080",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    },
+    {
+      "path": "jlens/hooks.py",
+      "bytes": 2735,
+      "sha256": "c781d6944fd23396d3fc65a04db1f1db807f6f12cd5912cdbd2fb67eb3508081",
+      "git_blob_sha1": "a0c382c58949828da45fb8586aa4496e86aeda81",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    },
+    {
+      "path": "jlens/lens.py",
+      "bytes": 8646,
+      "sha256": "e231e7d3a6c8e8f7791b53705a34342d0bba376a127a82376eaf6ec30ca11808",
+      "git_blob_sha1": "15ee648edd42816e0c70af15f03a1f20bca0e08b",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    },
+    {
+      "path": "jlens/protocol.py",
+      "bytes": 1774,
+      "sha256": "7217a3bc2c1cd01fed3e6b00c53effbd957effddc49fe073da89cb10d1b1a344",
+      "git_blob_sha1": "053701062fdbb28716ac77d13377f1d7ae114816",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    },
+    {
+      "path": "jlens/vis.py",
+      "bytes": 19984,
+      "sha256": "3d3b442c3d4686a632043cd8390c9923a243b3940726baeadd8e854e7dacc9b6",
+      "git_blob_sha1": "1ca8feb64c35306fe62b5ad865a17590f0089175",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 847,
+      "sha256": "b498f1977a64df5ebd0d990088e4956874f62ead1adba8d62f2acf36780a52b0",
+      "git_blob_sha1": "facb1859429522ce7a695a3a65970101cbdae4cb",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 69,
+      "sha256": "0121edc9cf69e843d460427ac8b8ebaafc1799a88edcaac94041bd0a9c99110b",
+      "git_blob_sha1": "0b966f6a09baf0543a4e3d1b2bdde29c0ccdf865",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "notice inventory scan"
+    },
+    {
+      "path": "tests/test_compute_slice.py",
+      "bytes": 3388,
+      "sha256": "a7f92c02214ad8309ea68fdeabbe7233c14b8e00e29ff195a8ba536abb0e770f",
+      "git_blob_sha1": "1ccbdc6a8cbf8064d6ba675fd7c77e5c4dc94813",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "notice inventory scan"
+    },
+    {
+      "path": "tests/test_fitting.py",
+      "bytes": 10803,
+      "sha256": "1ff5c03e33090d280b13c2e3cbf48b4b876d24e3a73257a4640db5481e39db6b",
+      "git_blob_sha1": "5c8707b70c4ea20ef5c75568442bf1c940ace7c9",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    },
+    {
+      "path": "tests/test_hf_layout.py",
+      "bytes": 2462,
+      "sha256": "373432eaad1e01ea885245acfdfb872669646b122fb3449104c0af5de50bd740",
+      "git_blob_sha1": "18a807d623ba99e24c60ad3969cdabf95d22edf4",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    },
+    {
+      "path": "tests/test_ranks_of.py",
+      "bytes": 1244,
+      "sha256": "744ca52517ddb51216cc8cc6b6e266b3db507af3ced79ea5ab7141975c81fff0",
+      "git_blob_sha1": "3333dc76a138178a37fbb53c579aebcd94a09fb4",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "notice inventory scan"
+    },
+    {
+      "path": "tests/test_vis_modes.py",
+      "bytes": 3791,
+      "sha256": "7f62810748a92ec26b41fdf924de8103c525c1e0682e2d98f370160b0a6eb028",
+      "git_blob_sha1": "322a13cbdfe8d8b644ff23fee4dd48c52bad0fe9",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "notice inventory scan"
+    },
+    {
+      "path": "tests/tiny.py",
+      "bytes": 2871,
+      "sha256": "af208b3d6a448f63c27de5667de22065cf9d2b3a184699bb9e66acd3c11b41ad",
+      "git_blob_sha1": "b7e28a6d3f76968ca9be0c69fd7a36774ef48ddf",
+      "git_blob_matches": true,
+      "byte_count_matches": true,
+      "review_scope": "behavior, interface, license, or mathematical validation review"
+    }
+  ],
+  "notice_headers": [
+    {
+      "text": "# Copyright 2026 Anthropic PBC\n# SPDX-License-Identifier: Apache-2.0\n",
+      "sha256": "0121edc9cf69e843d460427ac8b8ebaafc1799a88edcaac94041bd0a9c99110b",
+      "utf8_bytes": 69,
+      "paths": [
+        "jlens/__init__.py",
+        "jlens/_logging.py",
+        "jlens/examples.py",
+        "jlens/fitting.py",
+        "jlens/hf.py",
+        "jlens/hooks.py",
+        "jlens/lens.py",
+        "jlens/protocol.py",
+        "jlens/vis.py",
+        "tests/__init__.py",
+        "tests/test_compute_slice.py",
+        "tests/test_fitting.py",
+        "tests/test_hf_layout.py",
+        "tests/test_ranks_of.py",
+        "tests/test_vis_modes.py",
+        "tests/tiny.py"
+      ]
+    },
+    {
+      "text": "Copyright 2026 Anthropic PBC\nSPDX-License-Identifier: Apache-2.0\n",
+      "sha256": "0053ecf7b77686afcb2c5448d0091e887b3f23ee0ed18578650b47ce6bcc4302",
+      "utf8_bytes": 65,
+      "paths": [
+        "jlens/data/slice_vis.html"
+      ]
+    }
+  ]
+}

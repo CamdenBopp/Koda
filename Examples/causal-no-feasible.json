@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "geography-no-feasible-control-2",
+  "sites": [
+    {
+      "id": "mlp-0",
+      "kind": "linear",
+      "path": "model.layers.0.mlp.down_proj",
+      "invocation": 1
+    },
+    {
+      "id": "attention-0",
+      "kind": "attentionContext",
+      "layer": 0
+    },
+    {
+      "id": "mlp-1",
+      "kind": "linear",
+      "path": "model.layers.1.mlp.down_proj",
+      "invocation": 1
+    },
+    {
+      "id": "attention-1",
+      "kind": "attentionContext",
+      "layer": 1
+    },
+    {
+      "id": "mlp-5",
+      "kind": "linear",
+      "path": "model.layers.5.mlp.down_proj",
+      "invocation": 1
+    },
+    {
+      "id": "attention-5",
+      "kind": "attentionContext",
+      "layer": 5
+    }
+  ],
+  "pairs": [
+    {
+      "id": "france",
+      "split": "discovery",
+      "cleanPrompt": "The capital of France is",
+      "corruptedPrompt": "The capital of Germany is",
+      "continuation": " Paris is the capital.",
+      "alignment": [
+        {
+          "sourcePosition": 3,
+          "targetPosition": 3
+        }
+      ]
+    },
+    {
+      "id": "italy",
+      "split": "discovery",
+      "cleanPrompt": "The capital of Italy is",
+      "corruptedPrompt": "The capital of Spain is",
+      "continuation": " Rome is the capital.",
+      "alignment": [
+        {
+          "sourcePosition": 3,
+          "targetPosition": 3
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "split": "discovery",
+      "cleanPrompt": "The capital of Japan is",
+      "corruptedPrompt": "The capital of China is",
+      "continuation": " Tokyo is the capital.",
+      "alignment": [
+        {
+          "sourcePosition": 3,
+          "targetPosition": 3
+        }
+      ]
+    },
+    {
+      "id": "canada",
+      "split": "discovery",
+      "cleanPrompt": "The capital of Canada is",
+      "corruptedPrompt": "The capital of Mexico is",
+      "continuation": " Ottawa is the capital.",
+      "alignment": [
+        {
+          "sourcePosition": 3,
+          "targetPosition": 3
+        }
+      ]
+    },
+    {
+      "id": "austria",
+      "split": "audit",
+      "cleanPrompt": "The capital of Austria is",
+      "corruptedPrompt": "The capital of Sweden is",
+      "continuation": " Vienna is the capital.",
+      "alignment": [
+        {
+          "sourcePosition": 3,
+          "targetPosition": 3
+        }
+      ]
+    },
+    {
+      "id": "norway",
+      "split": "audit",
+      "cleanPrompt": "The capital of Norway is",
+      "corruptedPrompt": "The capital of Denmark is",
+      "continuation": " Oslo is the capital.",
+      "alignment": [
+        {
+          "sourcePosition": 3,
+          "targetPosition": 3
+        }
+      ]
+    },
+    {
+      "id": "finland",
+      "split": "audit",
+      "cleanPrompt": "The capital of Finland is",
+      "corruptedPrompt": "The capital of Poland is",
+      "continuation": " Helsinki is the capital.",
+      "alignment": [
+        {
+          "sourcePosition": 3,
+          "targetPosition": 3
+        }
+      ]
+    },
+    {
+      "id": "belgium",
+      "split": "audit",
+      "cleanPrompt": "The capital of Belgium is",
+      "corruptedPrompt": "The capital of Netherlands is",
+      "continuation": " Brussels is the capital.",
+      "alignment": [
+        {
+          "sourcePosition": 3,
+          "targetPosition": 3
+        }
+      ]
+    }
+  ],
+  "preservation": [
+    {
+      "sample": {
+        "id": "arithmetic",
+        "prefix": "The sum of two and three is",
+        "continuation": " five."
+      },
+      "alignment": [
+        {
+          "sourcePosition": 3,
+          "targetPosition": 3
+        }
+      ]
+    },
+    {
+      "sample": {
+        "id": "antonym",
+        "prefix": "The opposite of hot is",
+        "continuation": " cold."
+      },
+      "alignment": [
+        {
+          "sourcePosition": 3,
+          "targetPosition": 3
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "mode": "fullContinuation",
+    "maximumPrefixTokens": 64,
+    "maximumContinuationTokens": 32
+  },
+  "seed": 42,
+  "numerics": "batchedFloat32",
+  "selectionPolicy": {
+    "minimumDiscoveryMeanNLLGain": 0.01,
+    "maximumPreservationNLLIncrease": 0,
+    "maximumPreservationForwardKL": 0
+  }
+}

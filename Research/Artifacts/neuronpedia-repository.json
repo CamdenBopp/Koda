@@ -1,0 +1,283 @@
+{
+  "artifact_format_version": 1,
+  "repository": {
+    "canonical_url": "https://github.com/hijohnnylin/neuronpedia",
+    "full_name": "hijohnnylin/neuronpedia",
+    "visibility": "public",
+    "reviewed_commit": "a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593",
+    "commit_url": "https://github.com/hijohnnylin/neuronpedia/commit/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593",
+    "reviewed_ref": "main",
+    "commit_timestamp_utc": "2026-11-09T23:51:59Z",
+    "default_branch": "main"
+  },
+  "review": {
+    "local_date": "2026-11-09",
+    "local_timezone": "America/New_York",
+    "utc_date": "2026-11-10",
+    "completed_at_utc": "2026-11-10T01:20:50.868429+00:00",
+    "analyst_role": "isolated repository research analyst",
+    "specification_path": "Research/Specs/neuronpedia.md",
+    "method": "Static repository/documentation review; no hosted or local runtime execution",
+    "upstream_repositories_inspected": [
+      "https://github.com/hijohnnylin/neuronpedia"
+    ],
+    "other_upstream_repositories_inspected": false,
+    "checkout_path": null,
+    "upstream_content_copied_into_koda": false,
+    "implementation_changes": false,
+    "numerical_parity_tested": false
+  },
+  "access": {
+    "preferred_tool": "GitHub connector",
+    "connector_used_for": [
+      "repository metadata",
+      "pinned commit metadata",
+      "directory listings",
+      "targeted documentation, license and user-facing behavior inspection"
+    ],
+    "fallback_used": true,
+    "fallback": "Read-only GitHub REST recursive tree plus raw.githubusercontent.com pinned license byte requests",
+    "fallback_reason": "Connector directory enumeration is non-recursive and decoded file text does not establish exact raw-byte digests",
+    "fallback_wrote_upstream_content_to_disk": false
+  },
+  "license": {
+    "primary_spdx": "Apache-2.0",
+    "primary_path": "LICENSE",
+    "root_notice_path": "NOTICE",
+    "historical_mit_path": "LICENSE-MIT",
+    "scope_summary": "Current repository software is declared Apache-2.0; historical MIT governs copies distributed under the earlier license. Root and graph notices identify component-specific origins and additional terms. No code, assets or data were incorporated by this review.",
+    "historical_mit_is_current_blanket_alternative": false,
+    "component_notice_summary": [
+      {
+        "path": "NOTICE",
+        "reported_components": [
+          "Jacobian-lens Apache-2.0 material",
+          "d3-jetpack BSD-3-Clause material"
+        ],
+        "also_records": "Historical MIT contributions and prior distributions"
+      },
+      {
+        "path": "apps/graph/NOTICE",
+        "reported_components": [
+          "Llamascopium-derived graph adapter; MIT declaration with no upstream license file according to this notice",
+          "circuit-tracer MIT dependency according to this notice"
+        ],
+        "verified_other_repositories": false
+      }
+    ],
+    "files": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/LICENSE",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "git_blob_sha1": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "verified_against_pinned_tree": true
+      },
+      {
+        "path": "LICENSE-MIT",
+        "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/LICENSE-MIT",
+        "bytes": 1453,
+        "sha256": "d67f3609d2eac99d64e760b96181ad1a7fe5175aed5051da41a38e214c626048",
+        "git_blob_sha1": "45d1ac67bd674d7c79e5a055a4b27a07387c9b6e",
+        "verified_against_pinned_tree": true
+      },
+      {
+        "path": "NOTICE",
+        "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/NOTICE",
+        "bytes": 4475,
+        "sha256": "69c1762e84bbcdd932015d416c7b58df490471b877fa432dffc23c1e425b581d",
+        "git_blob_sha1": "52ed9df174f0d2e5ca45efb9df2b9f90fc51e74d",
+        "verified_against_pinned_tree": true
+      },
+      {
+        "path": "apps/graph/NOTICE",
+        "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/graph/NOTICE",
+        "bytes": 3207,
+        "sha256": "afdcc616ac9376e24f657e47a4a25f359bc291514d7a58284d0151910481ebe0",
+        "git_blob_sha1": "267ea070d878032adf6d5a4384e74bac7e29d310",
+        "verified_against_pinned_tree": true
+      },
+      {
+        "path": "utils/neuronpedia-utils/neuronpedia_utils/jlens/LICENSE",
+        "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/utils/neuronpedia-utils/neuronpedia_utils/jlens/LICENSE",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "git_blob_sha1": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "verified_against_pinned_tree": true
+      },
+      {
+        "path": "webapp-python-client/LICENSE",
+        "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/webapp-python-client/LICENSE",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "git_blob_sha1": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "verified_against_pinned_tree": true
+      }
+    ],
+    "discovery": {
+      "tree_api_url": "https://api.github.com/repos/hijohnnylin/neuronpedia/git/trees/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593?recursive=1",
+      "tree_entry_count": 1669,
+      "tree_truncated": false,
+      "filename_rule": "Blob basename contains license, notice, or copying (case insensitive)",
+      "complete_filename_inventory": true,
+      "complete_dependency_asset_and_header_audit": false
+    },
+    "adaptation_guidance": "Before any actual source/asset reuse or distribution, record the particular adaptation and upstream revision in ThirdPartyNotices and supply applicable license and notice text. Research alone does not imply source incorporation.",
+    "trademark_scope": "No general branding permission inferred."
+  },
+  "data_and_assets": {
+    "hosted_dataset_blanket_license_established": false,
+    "model_weight_or_sae_license_established": false,
+    "bundled_asset_blanket_license_established": false,
+    "downloaded_datasets": false,
+    "downloaded_models_or_saes": false,
+    "first_slice_data_policy": "New synthetic or user-owned local evidence only; retain explicit provenance and unknown license states.",
+    "repository_readme_external_data_statements": [
+      {
+        "source_name": "Neuron Lens",
+        "declared_license": "CC-BY-4.0"
+      },
+      {
+        "source_name": "Model Mapper",
+        "declared_license": "MIT"
+      },
+      {
+        "source_name": "Neuron Persona Library",
+        "declared_license": null,
+        "statement": "Used with authors permission; no general license established in reviewed README"
+      },
+      {
+        "source_name": "Persona Neurons",
+        "declared_license": "CC-BY-4.0"
+      },
+      {
+        "source_name": "Neuronary steering recipes",
+        "declared_license": "CC0-1.0"
+      }
+    ],
+    "statements_independently_verified_with_external_projects": false,
+    "caveats": [
+      "Code license does not prove rights to hosted activation text, external explanation datasets, screenshots, fonts, logos, model weights or SAE weights.",
+      "Per-explanation authorship, citation, source URL and license information can be relevant and should be preserved.",
+      "External permission statements do not establish permission for arbitrary downstream redistribution.",
+      "Model assets and inference providers may impose separate licenses, gating or credentials."
+    ]
+  },
+  "scope": {
+    "focus": [
+      "model/source/index feature identity",
+      "token-aligned signed activation observations",
+      "explanations and provenance",
+      "method-qualified explanation scores",
+      "search modes and requirements",
+      "named collections and membership notes",
+      "documented inference, steering, similarity and graph capability boundaries"
+    ],
+    "source_inspection": "Targeted user-facing behavior and data declarations; no source, translation, tests, fixtures, detailed internal structure or wire schema reproduced in the spec. Commit fetch also returned a diff, used only as static behavioral context.",
+    "tests_inspected": false,
+    "services_executed": false,
+    "service_requirements": [
+      "Existing imported feature evidence for offline browsing; fresh documented database starts empty",
+      "Semantic explanation search uses embedding-provider credentials and vector-search database support in the documented default",
+      "New activations and inference search require configured loaded model/source backend",
+      "Steering generation requires appropriate loaded model and feature/vector assets",
+      "Graph creation requires attribution engine, model and replacement-model assets; graph view alone does not provide generation capability",
+      "Online account edits and uploads may require Neuronpedia credentials"
+    ],
+    "numerical_encoder_decoder_contract_established": false,
+    "numerical_contract_limit": "No universal SAE equation or steering operation inferred across source kinds; external engine repositories not inspected.",
+    "recommended_first_slice": "Independent Swift local feature catalog with bounded validation, literal text filtering, signed token activation inspection and durable local collections; no network or credentials required.",
+    "legal_limit": "Information separation is not a legal clean-room guarantee."
+  },
+  "reviewed_evidence": [
+    {
+      "path": "README.md",
+      "git_blob_sha1": "42a15d84719f197afe3b47bf30287c9bd34f5617",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/README.md",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "webapp-python-client/README.md",
+      "git_blob_sha1": "4c57290910be09a8a1438ee542bbb616b9df7714",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/webapp-python-client/README.md",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/inference/README.md",
+      "git_blob_sha1": "9c918c21208e4b5214a01ce6cbd19efcd31d0c3c",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/inference/README.md",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/graph/README.md",
+      "git_blob_sha1": "e320ced6c9418d157c36a2090940c6395c1dc4b3",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/graph/README.md",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/webapp/prisma/schema.prisma",
+      "git_blob_sha1": "7ae5b51ae1582378d38ff62fd988561660ba2167",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/webapp/prisma/schema.prisma",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/webapp/components/activation-item.tsx",
+      "git_blob_sha1": "6a5fba4c7623e5a563f4d78872fb4da61fa2a229",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/webapp/components/activation-item.tsx",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/webapp/components/activations-list.tsx",
+      "git_blob_sha1": "c03718d2f869284bbaede49b68573f51582de4b4",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/webapp/components/activations-list.tsx",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/webapp/components/activation-item-token-tooltip.tsx",
+      "git_blob_sha1": "4326225dcf6587de6ee6e90329261625b53083e2",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/webapp/components/activation-item-token-tooltip.tsx",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/webapp/components/explanations-searcher.tsx",
+      "git_blob_sha1": "b9248af2d3c17e7ac240c5474688c5443f81853c",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/webapp/components/explanations-searcher.tsx",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/webapp/components/explanation-score-detail-dialog.tsx",
+      "git_blob_sha1": "17c9027673684576170bba2d4295404235cc5d6b",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/webapp/components/explanation-score-detail-dialog.tsx",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/webapp/components/explanation-source.tsx",
+      "git_blob_sha1": "ba9e00cbd3dfdb32f8cb186d2a4337015e40d824",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/webapp/components/explanation-source.tsx",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/webapp/components/panes/lists-pane.tsx",
+      "git_blob_sha1": "a14f59fc41a0e00307d0bbb4cb428db5bcc8b057",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/webapp/components/panes/lists-pane.tsx",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/webapp/components/panes/explanations-pane.tsx",
+      "git_blob_sha1": "896ff228c4c09bf005f543d597bcd2fd41c18528",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/webapp/components/panes/explanations-pane.tsx",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    },
+    {
+      "path": "apps/webapp/components/panes/cossim-pane.tsx",
+      "git_blob_sha1": "1a58b5c47e1fec246375147a5c8bd6e8922dea9d",
+      "url": "https://github.com/hijohnnylin/neuronpedia/blob/a4c9e57765afc7b72c6fab6a1e3f93e45cb8f593/apps/webapp/components/panes/cossim-pane.tsx",
+      "review_depth": "targeted static content inspection; not exhaustive audit"
+    }
+  ],
+  "specification": {
+    "path": "Research/Specs/neuronpedia.md",
+    "sha256": "561dee5bc4f39659eef3401942fdf6fdb4f0905e452b95b2856e481e47ee01de"
+  }
+}

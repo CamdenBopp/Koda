@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "small-read-only-jacobian-lens-1",
+  "sourceLayers": [0, 14],
+  "skipFirst": 16,
+  "maximumTokens": 48,
+  "calibration": [
+    {"id":"workshop", "text":"In a quiet workshop, a person placed a copper kettle beside a blue cup before opening the window to let the morning air inside."},
+    {"id":"garden", "text":"After the rain stopped, the gardener returned the tools to a wooden shelf and checked the young plants growing near the stone wall."}
+  ],
+  "inspection": [
+    {"id":"geography", "text":"The country shaped like a boot has a capital named", "positions":[-6,-5,-4,-3,-2,-1]},
+    {"id":"arithmetic", "text":"Compute three times four, then add two. The result is", "positions":[-6,-5,-4,-3,-2,-1]}
+  ],
+  "topK": 8,
+  "trackedTokenIDs": []
+}

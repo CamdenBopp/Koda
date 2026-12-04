@@ -1,0 +1,1363 @@
+{
+  "artifactSHA256" : {
+    "config.json" : "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+    "generation_config.json" : "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+    "model.safetensors" : "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+    "special_tokens_map.json" : "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+    "tokenizer.json" : "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "tokenizer_config.json" : "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+  },
+  "configuration" : {
+    "cases" : [
+      {
+        "continuation" : " seven days.",
+        "id" : "validation-00",
+        "prefix" : "A week has"
+      },
+      {
+        "continuation" : " zero degrees Celsius.",
+        "id" : "validation-01",
+        "prefix" : "Water freezes at"
+      },
+      {
+        "continuation" : " the Sun.",
+        "id" : "validation-02",
+        "prefix" : "The Earth revolves around"
+      },
+      {
+        "continuation" : " cold.",
+        "id" : "validation-03",
+        "prefix" : "The opposite of hot is"
+      },
+      {
+        "continuation" : " a year.",
+        "id" : "validation-04",
+        "prefix" : "There are twelve months in"
+      },
+      {
+        "continuation" : " three sides.",
+        "id" : "validation-05",
+        "prefix" : "A triangle has"
+      },
+      {
+        "continuation" : " Washington, D.C.",
+        "id" : "audit-00",
+        "prefix" : "The capital of the United States is"
+      },
+      {
+        "continuation" : " sixty-four squares.",
+        "id" : "audit-01",
+        "prefix" : "A standard chessboard has"
+      },
+      {
+        "continuation" : " H2O.",
+        "id" : "audit-02",
+        "prefix" : "The chemical formula for water is"
+      },
+      {
+        "continuation" : " twenty-four hours.",
+        "id" : "audit-03",
+        "prefix" : "A full day has"
+      },
+      {
+        "continuation" : " Seoul.",
+        "id" : "audit-04",
+        "prefix" : "The capital of South Korea is"
+      },
+      {
+        "continuation" : " one, two, three.",
+        "id" : "audit-05",
+        "prefix" : "The first three positive integers are"
+      }
+    ],
+    "id" : "koda-continuation-phrases",
+    "schemaVersion" : 1,
+    "scoring" : {
+      "maximumContinuationTokens" : 32,
+      "maximumPrefixTokens" : 64,
+      "mode" : "fullContinuation"
+    },
+    "version" : "1"
+  },
+  "corpus" : {
+    "baselineCaseMeanNLL" : 1.4494659857310597,
+    "baselineGreedyAccuracy" : 0.3333333333333333,
+    "baselinePerplexity" : 4.72614956711499,
+    "baselineTokenAccuracy" : 0.6521739130434783,
+    "baselineTokenMeanNLL" : 1.5531108259818789,
+    "baselineTotalNLL" : 71.44309799516643,
+    "candidateCaseMeanNLL" : 1.4494659857310597,
+    "candidateGreedyAccuracy" : 0.3333333333333333,
+    "candidatePerplexity" : 4.72614956711499,
+    "candidateTokenAccuracy" : 0.6521739130434783,
+    "candidateTokenMeanNLL" : 1.5531108259818789,
+    "candidateTotalNLL" : 71.44309799516643,
+    "caseCount" : 12,
+    "caseMeanForwardKL" : 0,
+    "tokenCount" : 46,
+    "tokenMeanForwardKL" : 0
+  },
+  "elapsedSeconds" : 2.9574790000915527,
+  "evaluation" : {
+    "elapsedSeconds" : 0.0009419918060302734,
+    "environment" : "Version 27.2 (Build 26B118)",
+    "metrics" : [
+      {
+        "aggregation" : "mean",
+        "direction" : "lowerIsBetter",
+        "id" : "caseMeanNLL",
+        "parameters" : {
+
+        },
+        "version" : "1"
+      },
+      {
+        "aggregation" : "weightedMean",
+        "direction" : "lowerIsBetter",
+        "id" : "tokenMeanNLL",
+        "parameters" : {
+
+        },
+        "version" : "1"
+      },
+      {
+        "aggregation" : "perplexity",
+        "direction" : "lowerIsBetter",
+        "id" : "perplexity",
+        "parameters" : {
+          "logBase" : "e",
+          "units" : "continuation tokens"
+        },
+        "version" : "1"
+      },
+      {
+        "aggregation" : "mean",
+        "direction" : "higherIsBetter",
+        "id" : "greedyMatch",
+        "parameters" : {
+
+        },
+        "version" : "1"
+      },
+      {
+        "aggregation" : "weightedMean",
+        "direction" : "higherIsBetter",
+        "id" : "tokenAccuracy",
+        "parameters" : {
+
+        },
+        "version" : "1"
+      }
+    ],
+    "results" : [
+      {
+        "id" : "validation-00",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 3.4442738641351043,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "fail",
+            "value" : 0,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 3.4442738641351043,
+            "weight" : 3
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 0.3333333333333333,
+            "weight" : 3
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 3.4442738641351043,
+            "weight" : 3
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            49,
+            2605,
+            553
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : false,
+            "baselineMeanNLL" : 3.4442738641351043,
+            "baselineTotalNLL" : 10.332821592405313,
+            "candidateGreedyMatch" : false,
+            "candidateMeanNLL" : 3.4442738641351043,
+            "candidateTotalNLL" : 10.332821592405313,
+            "meanForwardKL" : 0,
+            "tokenCount" : 3,
+            "tokens" : [
+              {
+                "baselineNLL" : 8.079867792877755,
+                "baselineTopToken" : 719,
+                "candidateNLL" : 8.079867792877755,
+                "candidateTopToken" : 719,
+                "forwardKL" : 0,
+                "targetID" : 4962
+              },
+              {
+                "baselineNLL" : 0.6466447117622625,
+                "baselineTopToken" : 2009,
+                "candidateNLL" : 0.6466447117622625,
+                "candidateTopToken" : 2009,
+                "forwardKL" : 0,
+                "targetID" : 2009
+              },
+              {
+                "baselineNLL" : 1.6063090877652966,
+                "baselineTopToken" : 282,
+                "candidateNLL" : 1.6063090877652966,
+                "candidateTopToken" : 282,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id" : "validation-01",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 1.8178515870291372,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "fail",
+            "value" : 0,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 1.8178515870291372,
+            "weight" : 4
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 0.75,
+            "weight" : 4
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 1.8178515870291372,
+            "weight" : 4
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            12615,
+            43145,
+            418
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : false,
+            "baselineMeanNLL" : 1.8178515870291372,
+            "baselineTotalNLL" : 7.271406348116549,
+            "candidateGreedyMatch" : false,
+            "candidateMeanNLL" : 1.8178515870291372,
+            "candidateTotalNLL" : 7.271406348116549,
+            "meanForwardKL" : 0,
+            "tokenCount" : 4,
+            "tokens" : [
+              {
+                "baselineNLL" : 4.342731944332906,
+                "baselineTopToken" : 3163,
+                "candidateNLL" : 4.342731944332906,
+                "candidateTopToken" : 3163,
+                "forwardKL" : 0,
+                "targetID" : 6708
+              },
+              {
+                "baselineNLL" : 1.34883103239708,
+                "baselineTopToken" : 5027,
+                "candidateNLL" : 1.34883103239708,
+                "candidateTopToken" : 5027,
+                "forwardKL" : 0,
+                "targetID" : 5027
+              },
+              {
+                "baselineNLL" : 0.4287592237188608,
+                "baselineTopToken" : 20590,
+                "candidateNLL" : 0.4287592237188608,
+                "candidateTopToken" : 20590,
+                "forwardKL" : 0,
+                "targetID" : 20590
+              },
+              {
+                "baselineNLL" : 1.151084147667702,
+                "baselineTopToken" : 30,
+                "candidateNLL" : 1.151084147667702,
+                "candidateTopToken" : 30,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id" : "validation-02",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.5236636631853869,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "pass",
+            "value" : 1,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 0.5236636631853869,
+            "weight" : 3
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 1,
+            "weight" : 3
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.5236636631853869,
+            "weight" : 3
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            504,
+            2591,
+            29899,
+            1130
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : true,
+            "baselineMeanNLL" : 0.5236636631853869,
+            "baselineTotalNLL" : 1.5709909895561607,
+            "candidateGreedyMatch" : true,
+            "candidateMeanNLL" : 0.5236636631853869,
+            "candidateTotalNLL" : 1.5709909895561607,
+            "meanForwardKL" : 0,
+            "tokenCount" : 3,
+            "tokens" : [
+              {
+                "baselineNLL" : 0.23118527857238905,
+                "baselineTopToken" : 260,
+                "candidateNLL" : 0.23118527857238905,
+                "candidateTopToken" : 260,
+                "forwardKL" : 0,
+                "targetID" : 260
+              },
+              {
+                "baselineNLL" : 0.00906093001715408,
+                "baselineTopToken" : 5430,
+                "candidateNLL" : 0.00906093001715408,
+                "candidateTopToken" : 5430,
+                "forwardKL" : 0,
+                "targetID" : 5430
+              },
+              {
+                "baselineNLL" : 1.3307447809666175,
+                "baselineTopToken" : 30,
+                "candidateNLL" : 1.3307447809666175,
+                "candidateTopToken" : 30,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id" : "validation-03",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.33096661162043955,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "pass",
+            "value" : 1,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 0.33096661162043955,
+            "weight" : 2
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 1,
+            "weight" : 2
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.33096661162043955,
+            "weight" : 2
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            504,
+            7011,
+            282,
+            3380,
+            314
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : true,
+            "baselineMeanNLL" : 0.33096661162043955,
+            "baselineTotalNLL" : 0.6619332232408791,
+            "candidateGreedyMatch" : true,
+            "candidateMeanNLL" : 0.33096661162043955,
+            "candidateTotalNLL" : 0.6619332232408791,
+            "meanForwardKL" : 0,
+            "tokenCount" : 2,
+            "tokens" : [
+              {
+                "baselineNLL" : 0.14142745717497388,
+                "baselineTopToken" : 4011,
+                "candidateNLL" : 0.14142745717497388,
+                "candidateTopToken" : 4011,
+                "forwardKL" : 0,
+                "targetID" : 4011
+              },
+              {
+                "baselineNLL" : 0.5205057660659053,
+                "baselineTopToken" : 30,
+                "candidateNLL" : 0.5205057660659053,
+                "candidateTopToken" : 30,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id" : "validation-04",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.5330753599211039,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "fail",
+            "value" : 0,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 0.5330753599211039,
+            "weight" : 3
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 0.6666666666666666,
+            "weight" : 3
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.5330753599211039,
+            "weight" : 3
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            2122,
+            359,
+            11314,
+            2704,
+            281
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : false,
+            "baselineMeanNLL" : 0.5330753599211039,
+            "baselineTotalNLL" : 1.5992260797633115,
+            "candidateGreedyMatch" : false,
+            "candidateMeanNLL" : 0.5330753599211039,
+            "candidateTotalNLL" : 1.5992260797633115,
+            "meanForwardKL" : 0,
+            "tokenCount" : 3,
+            "tokens" : [
+              {
+                "baselineNLL" : 0.36945270316341106,
+                "baselineTopToken" : 253,
+                "candidateNLL" : 0.36945270316341106,
+                "candidateTopToken" : 253,
+                "forwardKL" : 0,
+                "targetID" : 253
+              },
+              {
+                "baselineNLL" : 0.17559088640810766,
+                "baselineTopToken" : 713,
+                "candidateNLL" : 0.17559088640810766,
+                "candidateTopToken" : 713,
+                "forwardKL" : 0,
+                "targetID" : 713
+              },
+              {
+                "baselineNLL" : 1.0541824901917929,
+                "baselineTopToken" : 28,
+                "candidateNLL" : 1.0541824901917929,
+                "candidateTopToken" : 28,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id" : "validation-05",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 2.496107292457969,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "fail",
+            "value" : 0,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 2.496107292457969,
+            "weight" : 3
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 0,
+            "weight" : 3
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 2.496107292457969,
+            "weight" : 3
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            49,
+            14973,
+            553
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : false,
+            "baselineMeanNLL" : 2.496107292457969,
+            "baselineTotalNLL" : 7.488321877373906,
+            "candidateGreedyMatch" : false,
+            "candidateMeanNLL" : 2.496107292457969,
+            "candidateTotalNLL" : 7.488321877373906,
+            "meanForwardKL" : 0,
+            "tokenCount" : 3,
+            "tokens" : [
+              {
+                "baselineNLL" : 3.7099430324286478,
+                "baselineTopToken" : 253,
+                "candidateNLL" : 3.7099430324286478,
+                "candidateTopToken" : 253,
+                "forwardKL" : 0,
+                "targetID" : 1296
+              },
+              {
+                "baselineNLL" : 1.5280728200872402,
+                "baselineTopToken" : 11495,
+                "candidateNLL" : 1.5280728200872402,
+                "candidateTopToken" : 11495,
+                "forwardKL" : 0,
+                "targetID" : 5882
+              },
+              {
+                "baselineNLL" : 2.2503060248580176,
+                "baselineTopToken" : 282,
+                "candidateNLL" : 2.2503060248580176,
+                "candidateTopToken" : 282,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id" : "audit-00",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.37308693697694856,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "pass",
+            "value" : 1,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 0.37308693697694856,
+            "weight" : 6
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 1,
+            "weight" : 6
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.37308693697694856,
+            "weight" : 6
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            504,
+            3575,
+            282,
+            260,
+            1797,
+            1918,
+            314
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : true,
+            "baselineMeanNLL" : 0.37308693697694856,
+            "baselineTotalNLL" : 2.2385216218616915,
+            "candidateGreedyMatch" : true,
+            "candidateMeanNLL" : 0.37308693697694856,
+            "candidateTotalNLL" : 2.2385216218616915,
+            "meanForwardKL" : 0,
+            "tokenCount" : 6,
+            "tokens" : [
+              {
+                "baselineNLL" : 1.258884310707404,
+                "baselineTopToken" : 4438,
+                "candidateNLL" : 1.258884310707404,
+                "candidateTopToken" : 4438,
+                "forwardKL" : 0,
+                "targetID" : 4438
+              },
+              {
+                "baselineNLL" : 0.33751420835998264,
+                "baselineTopToken" : 28,
+                "candidateNLL" : 0.33751420835998264,
+                "candidateTopToken" : 28,
+                "forwardKL" : 0,
+                "targetID" : 28
+              },
+              {
+                "baselineNLL" : 0.02631227550385565,
+                "baselineTopToken" : 422,
+                "candidateNLL" : 0.02631227550385565,
+                "candidateTopToken" : 422,
+                "forwardKL" : 0,
+                "targetID" : 422
+              },
+              {
+                "baselineNLL" : 0.00019474828678280753,
+                "baselineTopToken" : 30,
+                "candidateNLL" : 0.00019474828678280753,
+                "candidateTopToken" : 30,
+                "forwardKL" : 0,
+                "targetID" : 30
+              },
+              {
+                "baselineNLL" : 0.011422877627521078,
+                "baselineTopToken" : 51,
+                "candidateNLL" : 0.011422877627521078,
+                "candidateTopToken" : 51,
+                "forwardKL" : 0,
+                "targetID" : 51
+              },
+              {
+                "baselineNLL" : 0.6041932013761454,
+                "baselineTopToken" : 30,
+                "candidateNLL" : 0.6041932013761454,
+                "candidateTopToken" : 30,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id" : "audit-01",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 2.42530245144516,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "fail",
+            "value" : 0,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 2.42530245144516,
+            "weight" : 5
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 0.6,
+            "weight" : 5
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 2.42530245144516,
+            "weight" : 5
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            49,
+            2920,
+            22628,
+            4265,
+            553
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : false,
+            "baselineMeanNLL" : 2.42530245144516,
+            "baselineTotalNLL" : 12.126512257225802,
+            "candidateGreedyMatch" : false,
+            "candidateMeanNLL" : 2.42530245144516,
+            "candidateTotalNLL" : 12.126512257225802,
+            "meanForwardKL" : 0,
+            "tokenCount" : 5,
+            "tokens" : [
+              {
+                "baselineNLL" : 7.747469766968514,
+                "baselineTopToken" : 216,
+                "candidateNLL" : 7.747469766968514,
+                "candidateTopToken" : 216,
+                "forwardKL" : 0,
+                "targetID" : 20992
+              },
+              {
+                "baselineNLL" : 1.1395515198087995,
+                "baselineTopToken" : 29,
+                "candidateNLL" : 1.1395515198087995,
+                "candidateTopToken" : 29,
+                "forwardKL" : 0,
+                "targetID" : 29
+              },
+              {
+                "baselineNLL" : 0.31974269839724945,
+                "baselineTopToken" : 13996,
+                "candidateNLL" : 0.31974269839724945,
+                "candidateTopToken" : 13996,
+                "forwardKL" : 0,
+                "targetID" : 13996
+              },
+              {
+                "baselineNLL" : 1.109017601334301,
+                "baselineTopToken" : 16207,
+                "candidateNLL" : 1.109017601334301,
+                "candidateTopToken" : 16207,
+                "forwardKL" : 0,
+                "targetID" : 16207
+              },
+              {
+                "baselineNLL" : 1.8107306707169368,
+                "baselineTopToken" : 28,
+                "candidateNLL" : 1.8107306707169368,
+                "candidateTopToken" : 28,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id" : "audit-02",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.12974828991389414,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "pass",
+            "value" : 1,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 0.12974828991389414,
+            "weight" : 4
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 1,
+            "weight" : 4
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.12974828991389414,
+            "weight" : 4
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            504,
+            2819,
+            7961,
+            327,
+            913,
+            314
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : true,
+            "baselineMeanNLL" : 0.12974828991389414,
+            "baselineTotalNLL" : 0.5189931596555766,
+            "candidateGreedyMatch" : true,
+            "candidateMeanNLL" : 0.12974828991389414,
+            "candidateTotalNLL" : 0.5189931596555766,
+            "meanForwardKL" : 0,
+            "tokenCount" : 4,
+            "tokens" : [
+              {
+                "baselineNLL" : 0.16633894995063916,
+                "baselineTopToken" : 407,
+                "candidateNLL" : 0.16633894995063916,
+                "candidateTopToken" : 407,
+                "forwardKL" : 0,
+                "targetID" : 407
+              },
+              {
+                "baselineNLL" : 0.042965786960775805,
+                "baselineTopToken" : 34,
+                "candidateNLL" : 0.042965786960775805,
+                "candidateTopToken" : 34,
+                "forwardKL" : 0,
+                "targetID" : 34
+              },
+              {
+                "baselineNLL" : 0.007706623971202706,
+                "baselineTopToken" : 63,
+                "candidateNLL" : 0.007706623971202706,
+                "candidateTopToken" : 63,
+                "forwardKL" : 0,
+                "targetID" : 63
+              },
+              {
+                "baselineNLL" : 0.30198179877295894,
+                "baselineTopToken" : 30,
+                "candidateNLL" : 0.30198179877295894,
+                "candidateTopToken" : 30,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id" : "audit-03",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 2.4479236455416555,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "fail",
+            "value" : 0,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 2.4479236455416555,
+            "weight" : 5
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 0.6,
+            "weight" : 5
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 2.4479236455416555,
+            "weight" : 5
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            49,
+            2073,
+            1194,
+            553
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : false,
+            "baselineMeanNLL" : 2.4479236455416555,
+            "baselineTotalNLL" : 12.239618227708277,
+            "candidateGreedyMatch" : false,
+            "candidateMeanNLL" : 2.4479236455416555,
+            "candidateTotalNLL" : 12.239618227708277,
+            "meanForwardKL" : 0,
+            "tokenCount" : 5,
+            "tokens" : [
+              {
+                "baselineNLL" : 8.426396918076225,
+                "baselineTopToken" : 719,
+                "candidateNLL" : 8.426396918076225,
+                "candidateTopToken" : 719,
+                "forwardKL" : 0,
+                "targetID" : 7522
+              },
+              {
+                "baselineNLL" : 0.8971696090114469,
+                "baselineTopToken" : 29,
+                "candidateNLL" : 0.8971696090114469,
+                "candidateTopToken" : 29,
+                "forwardKL" : 0,
+                "targetID" : 29
+              },
+              {
+                "baselineNLL" : 0.8239973420584813,
+                "baselineTopToken" : 13996,
+                "candidateNLL" : 0.8239973420584813,
+                "candidateTopToken" : 13996,
+                "forwardKL" : 0,
+                "targetID" : 13996
+              },
+              {
+                "baselineNLL" : 0.14572001909903096,
+                "baselineTopToken" : 2737,
+                "candidateNLL" : 0.14572001909903096,
+                "candidateTopToken" : 2737,
+                "forwardKL" : 0,
+                "targetID" : 2737
+              },
+              {
+                "baselineNLL" : 1.946334339463093,
+                "baselineTopToken" : 282,
+                "candidateNLL" : 1.946334339463093,
+                "candidateTopToken" : 282,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id" : "audit-04",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.458700035254142,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "fail",
+            "value" : 0,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 0.458700035254142,
+            "weight" : 2
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 0.5,
+            "weight" : 2
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 0.458700035254142,
+            "weight" : 2
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            504,
+            3575,
+            282,
+            2582,
+            9096,
+            314
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : false,
+            "baselineMeanNLL" : 0.458700035254142,
+            "baselineTotalNLL" : 0.917400070508284,
+            "candidateGreedyMatch" : false,
+            "candidateMeanNLL" : 0.458700035254142,
+            "candidateTotalNLL" : 0.917400070508284,
+            "meanForwardKL" : 0,
+            "tokenCount" : 2,
+            "tokens" : [
+              {
+                "baselineNLL" : 0.16708016712646237,
+                "baselineTopToken" : 39903,
+                "candidateNLL" : 0.16708016712646237,
+                "candidateTopToken" : 39903,
+                "forwardKL" : 0,
+                "targetID" : 39903
+              },
+              {
+                "baselineNLL" : 0.7503199033818216,
+                "baselineTopToken" : 28,
+                "candidateNLL" : 0.7503199033818216,
+                "candidateTopToken" : 28,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id" : "audit-05",
+        "metrics" : {
+          "caseMeanNLL" : {
+            "outcome" : "score",
+            "value" : 2.4128920912917775,
+            "weight" : 1
+          },
+          "greedyMatch" : {
+            "outcome" : "fail",
+            "value" : 0,
+            "weight" : 1
+          },
+          "perplexity" : {
+            "outcome" : "score",
+            "value" : 2.4128920912917775,
+            "weight" : 6
+          },
+          "tokenAccuracy" : {
+            "outcome" : "score",
+            "value" : 0.3333333333333333,
+            "weight" : 6
+          },
+          "tokenMeanNLL" : {
+            "outcome" : "score",
+            "value" : 2.4128920912917775,
+            "weight" : 6
+          }
+        },
+        "output" : {
+          "prefixTokenIDs" : [
+            504,
+            808,
+            1296,
+            2731,
+            23313,
+            359
+          ],
+          "scores" : {
+            "baselineGreedyMatch" : false,
+            "baselineMeanNLL" : 2.4128920912917775,
+            "baselineTotalNLL" : 14.477352547750664,
+            "candidateGreedyMatch" : false,
+            "candidateMeanNLL" : 2.4128920912917775,
+            "candidateTotalNLL" : 14.477352547750664,
+            "meanForwardKL" : 0,
+            "tokenCount" : 6,
+            "tokens" : [
+              {
+                "baselineNLL" : 7.701547018026208,
+                "baselineTopToken" : 216,
+                "candidateNLL" : 7.701547018026208,
+                "candidateTopToken" : 216,
+                "forwardKL" : 0,
+                "targetID" : 582
+              },
+              {
+                "baselineNLL" : 1.2842594562658818,
+                "baselineTopToken" : 284,
+                "candidateNLL" : 1.2842594562658818,
+                "candidateTopToken" : 284,
+                "forwardKL" : 0,
+                "targetID" : 28
+              },
+              {
+                "baselineNLL" : 0.535061742864939,
+                "baselineTopToken" : 827,
+                "candidateNLL" : 0.535061742864939,
+                "candidateTopToken" : 827,
+                "forwardKL" : 0,
+                "targetID" : 827
+              },
+              {
+                "baselineNLL" : 0.040429644283356714,
+                "baselineTopToken" : 28,
+                "candidateNLL" : 0.040429644283356714,
+                "candidateTopToken" : 28,
+                "forwardKL" : 0,
+                "targetID" : 28
+              },
+              {
+                "baselineNLL" : 1.4677252542288415,
+                "baselineTopToken" : 284,
+                "candidateNLL" : 1.4677252542288415,
+                "candidateTopToken" : 284,
+                "forwardKL" : 0,
+                "targetID" : 1296
+              },
+              {
+                "baselineNLL" : 3.448329432081436,
+                "baselineTopToken" : 28,
+                "candidateNLL" : 3.448329432081436,
+                "candidateTopToken" : 28,
+                "forwardKL" : 0,
+                "targetID" : 30
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "schemaVersion" : 1,
+    "specificationSHA256" : "89665a611a546cd8865623393c9c7f8ea22d61a1d9d25204d4fd16b5744a77ae",
+    "subject" : {
+      "id" : "koda-native-conditional-likelihood",
+      "metadata" : {
+        "adapter" : "koda-native-conditional-likelihood-1",
+        "backend" : "koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "numericPolicy" : "model logits through Float32; natural-log probabilities in Double",
+        "parameterDTypes" : "bfloat16"
+      },
+      "revision" : "60e0a536417e6fbb2bb7a0b699268852856b0adba69e26d73d6ae8a722328fc0"
+    },
+    "suite" : {
+      "id" : "koda-continuation-phrases",
+      "metadata" : {
+        "inputPolicy" : "raw text; addSpecialTokens=true; joint-boundary check; no truncation; fresh nil cache",
+        "maximumContinuationTokens" : "32",
+        "maximumPrefixTokens" : "64",
+        "scoringMode" : "fullContinuation"
+      },
+      "samples" : [
+        {
+          "id" : "validation-00",
+          "input" : {
+            "continuation" : " seven days.",
+            "id" : "validation-00",
+            "prefix" : "A week has"
+          }
+        },
+        {
+          "id" : "validation-01",
+          "input" : {
+            "continuation" : " zero degrees Celsius.",
+            "id" : "validation-01",
+            "prefix" : "Water freezes at"
+          }
+        },
+        {
+          "id" : "validation-02",
+          "input" : {
+            "continuation" : " the Sun.",
+            "id" : "validation-02",
+            "prefix" : "The Earth revolves around"
+          }
+        },
+        {
+          "id" : "validation-03",
+          "input" : {
+            "continuation" : " cold.",
+            "id" : "validation-03",
+            "prefix" : "The opposite of hot is"
+          }
+        },
+        {
+          "id" : "validation-04",
+          "input" : {
+            "continuation" : " a year.",
+            "id" : "validation-04",
+            "prefix" : "There are twelve months in"
+          }
+        },
+        {
+          "id" : "validation-05",
+          "input" : {
+            "continuation" : " three sides.",
+            "id" : "validation-05",
+            "prefix" : "A triangle has"
+          }
+        },
+        {
+          "id" : "audit-00",
+          "input" : {
+            "continuation" : " Washington, D.C.",
+            "id" : "audit-00",
+            "prefix" : "The capital of the United States is"
+          }
+        },
+        {
+          "id" : "audit-01",
+          "input" : {
+            "continuation" : " sixty-four squares.",
+            "id" : "audit-01",
+            "prefix" : "A standard chessboard has"
+          }
+        },
+        {
+          "id" : "audit-02",
+          "input" : {
+            "continuation" : " H2O.",
+            "id" : "audit-02",
+            "prefix" : "The chemical formula for water is"
+          }
+        },
+        {
+          "id" : "audit-03",
+          "input" : {
+            "continuation" : " twenty-four hours.",
+            "id" : "audit-03",
+            "prefix" : "A full day has"
+          }
+        },
+        {
+          "id" : "audit-04",
+          "input" : {
+            "continuation" : " Seoul.",
+            "id" : "audit-04",
+            "prefix" : "The capital of South Korea is"
+          }
+        },
+        {
+          "id" : "audit-05",
+          "input" : {
+            "continuation" : " one, two, three.",
+            "id" : "audit-05",
+            "prefix" : "The first three positive integers are"
+          }
+        }
+      ],
+      "schemaVersion" : 1,
+      "version" : "1"
+    },
+    "summaries" : [
+      {
+        "definition" : {
+          "aggregation" : "mean",
+          "direction" : "lowerIsBetter",
+          "id" : "caseMeanNLL",
+          "parameters" : {
+
+          },
+          "version" : "1"
+        },
+        "eligibleCount" : 12,
+        "errorCount" : 0,
+        "failCount" : 0,
+        "ignoredCount" : 0,
+        "mean" : 1.44946598573106,
+        "passCount" : 0,
+        "scoreCount" : 12,
+        "totalWeight" : 12,
+        "value" : 1.44946598573106
+      },
+      {
+        "definition" : {
+          "aggregation" : "weightedMean",
+          "direction" : "lowerIsBetter",
+          "id" : "tokenMeanNLL",
+          "parameters" : {
+
+          },
+          "version" : "1"
+        },
+        "eligibleCount" : 12,
+        "errorCount" : 0,
+        "failCount" : 0,
+        "ignoredCount" : 0,
+        "mean" : 1.5531108259818787,
+        "passCount" : 0,
+        "scoreCount" : 12,
+        "totalWeight" : 46,
+        "value" : 1.5531108259818787
+      },
+      {
+        "definition" : {
+          "aggregation" : "perplexity",
+          "direction" : "lowerIsBetter",
+          "id" : "perplexity",
+          "parameters" : {
+            "logBase" : "e",
+            "units" : "continuation tokens"
+          },
+          "version" : "1"
+        },
+        "eligibleCount" : 12,
+        "errorCount" : 0,
+        "failCount" : 0,
+        "ignoredCount" : 0,
+        "mean" : 1.5531108259818787,
+        "passCount" : 0,
+        "scoreCount" : 12,
+        "totalWeight" : 46,
+        "value" : 4.726149567114989
+      },
+      {
+        "definition" : {
+          "aggregation" : "mean",
+          "direction" : "higherIsBetter",
+          "id" : "greedyMatch",
+          "parameters" : {
+
+          },
+          "version" : "1"
+        },
+        "eligibleCount" : 12,
+        "errorCount" : 0,
+        "failCount" : 8,
+        "ignoredCount" : 0,
+        "mean" : 0.3333333333333333,
+        "passCount" : 4,
+        "scoreCount" : 0,
+        "totalWeight" : 12,
+        "value" : 0.3333333333333333
+      },
+      {
+        "definition" : {
+          "aggregation" : "weightedMean",
+          "direction" : "higherIsBetter",
+          "id" : "tokenAccuracy",
+          "parameters" : {
+
+          },
+          "version" : "1"
+        },
+        "eligibleCount" : 12,
+        "errorCount" : 0,
+        "failCount" : 0,
+        "ignoredCount" : 0,
+        "mean" : 0.6521739130434782,
+        "passCount" : 0,
+        "scoreCount" : 12,
+        "totalWeight" : 46,
+        "value" : 0.6521739130434782
+      }
+    ]
+  },
+  "parameterDTypes" : [
+    "bfloat16"
+  ],
+  "peakMLXBytes" : 288726000,
+  "peakProcessResidentBytes" : 354271232,
+  "schemaVersion" : 1,
+  "scoringSemantics" : "fullContinuation; raw text with addSpecialTokens=true; prefix boundary preserved; no truncation; gold-prefix teacher forcing; no shared cache. Every scored target and prefix token ID is retained. Baseline/candidate fields of each read-only output are identical. Corpus perplexity weights tokens; case mean NLL weights cases. Metric definitions record direction, version, parameters and aggregation. Supplied custom Swift metrics are not serialized code."
+}

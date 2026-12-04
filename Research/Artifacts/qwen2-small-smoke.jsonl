@@ -1,0 +1,16 @@
+{"id":"qwen-smoke-01","text":"The brass key rested beside the blue cup."}
+{"id":"qwen-smoke-02","text":"At dawn, Mira opened the window and heard a sparrow."}
+{"id":"qwen-smoke-03","text":"List: apple, pear, plum. Count: three."}
+{"id":"qwen-smoke-04","text":"A small boat crossed the quiet lake before sunset."}
+{"id":"qwen-smoke-05","text":"The recipe uses two eggs, flour, and a pinch of salt."}
+{"id":"qwen-smoke-06","text":"Question: What comes after Tuesday? Answer: Wednesday."}
+{"id":"qwen-smoke-07","text":"Seven plus five equals twelve; twelve minus five equals seven."}
+{"id":"qwen-smoke-08","text":"The label reads \"Handle with care.\" Keep the package dry."}
+{"id":"qwen-smoke-09","text":"First line.\nSecond line.\n\nA new paragraph begins here."}
+{"id":"qwen-smoke-10","text":"  Leading spaces, a\ttab, and trailing spaces.  "}
+{"id":"qwen-smoke-11","text":"A café serves tea, crème caramel, and fresh bread."}
+{"id":"qwen-smoke-12","text":"今天的天空很蓝，窗边有一盆小花。"}
+{"id":"qwen-smoke-13","text":"La petite lampe éclaire le bureau pendant la soirée."}
+{"id":"qwen-smoke-14","text":"The status is ready ✅, and the next stop is the garden 🌿."}
+{"id":"qwen-smoke-15","text":"{\"name\":\"cedar\",\"count\":3,\"ready\":true}"}
+{"id":"qwen-smoke-16","text":"if score > 4:\n    result = score + 1\nReturn the result."}

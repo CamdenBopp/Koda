@@ -1,0 +1,260 @@
+{
+  "manifest_version": 1,
+  "dataset": "allenai/ai2_arc",
+  "config": "ARC-Challenge",
+  "revision": "210d026faf9955653af8916fad021475a3f00453",
+  "inspected_at": "2026-11-09",
+  "repository": "https://huggingface.co/datasets/allenai/ai2_arc",
+  "card": "https://huggingface.co/datasets/allenai/ai2_arc/blob/210d026faf9955653af8916fad021475a3f00453/README.md",
+  "license": {
+    "declared_spdx": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "basis": "Pinned README YAML license field; Licensing Information prose is incomplete; no LICENSE file in pinned repository tree. Underlying question ownership was not independently verified.",
+    "applies_to": "Dataset data and adaptations; do not relabel dataset as MIT."
+  },
+  "artifacts": [
+    {
+      "split": "validation",
+      "config": "ARC-Challenge",
+      "rows": 299,
+      "upstream": {
+        "path": "ARC-Challenge/validation-00000-of-00001.parquet",
+        "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/validation-00000-of-00001.parquet",
+        "bytes": 55743,
+        "sha256": "395a5c88d1580d69855fbaee9450270578df1ad5af6259771cd0a42c20e99f05",
+        "format": "parquet",
+        "git_blob_oid": "108b2f1e32ff87935ae766487409bbdf5c169964",
+        "data_commit": "16644173ab25fa007c815e3204a8b59a4034ba1b"
+      },
+      "jsonl": {
+        "path": "/Users/camden/Library/Caches/KodaResearch/arc-dataset/ARC-Challenge-validation.jsonl",
+        "bytes": 109232,
+        "sha256": "3942ac33409d6a3867ee8bf063835211b7d2c05e4caa7ee6022001d14c21655f",
+        "format": "jsonl-utf8-lf"
+      },
+      "identity": {
+        "first_id": "Mercury_SC_407695",
+        "last_id": "Mercury_7082145",
+        "ordered_ids_sha256": "cfcc765f49144eb2546838427b5c584a10d097b3eede606ddd87d7a4e55a23e5",
+        "ordered_ids_encoding": "UTF-8 concatenation of every id followed by LF, in original row order",
+        "index_base": 0
+      },
+      "choice_counts": {
+        "3": 3,
+        "4": 295,
+        "5": 1
+      },
+      "label_sequences": [
+        {
+          "labels": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "rows": 291
+        },
+        {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "rows": 3
+        },
+        {
+          "labels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "rows": 4
+        },
+        {
+          "labels": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "rows": 1
+        }
+      ],
+      "answer_keys": {
+        "1": 2,
+        "2": 1,
+        "4": 1,
+        "A": 62,
+        "B": 72,
+        "C": 78,
+        "D": 82,
+        "E": 1
+      }
+    },
+    {
+      "split": "test",
+      "config": "ARC-Challenge",
+      "rows": 1172,
+      "upstream": {
+        "path": "ARC-Challenge/test-00000-of-00001.parquet",
+        "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/test-00000-of-00001.parquet",
+        "bytes": 203808,
+        "sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9",
+        "format": "parquet",
+        "git_blob_oid": "dccb239c736b6aa3f70117b44820ab50fba7fb53",
+        "data_commit": "16644173ab25fa007c815e3204a8b59a4034ba1b"
+      },
+      "jsonl": {
+        "path": "/Users/camden/Library/Caches/KodaResearch/arc-dataset/ARC-Challenge-test.jsonl",
+        "bytes": 424767,
+        "sha256": "a00c3127fa2437025957049bb97760ce0e7e974bcf5a918b7621f36ab9c3fed8",
+        "format": "jsonl-utf8-lf"
+      },
+      "identity": {
+        "first_id": "Mercury_7175875",
+        "last_id": "MEA_2013_8_15",
+        "ordered_ids_sha256": "9153df8978906ea972d817cb0c1998fd3184ef121ab786629fcc52acda99a9e7",
+        "ordered_ids_encoding": "UTF-8 concatenation of every id followed by LF, in original row order",
+        "index_base": 0
+      },
+      "choice_counts": {
+        "3": 4,
+        "4": 1165,
+        "5": 3
+      },
+      "label_sequences": [
+        {
+          "labels": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "rows": 1144
+        },
+        {
+          "labels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "rows": 21
+        },
+        {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "rows": 3
+        },
+        {
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "rows": 1
+        },
+        {
+          "labels": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "rows": 3
+        }
+      ],
+      "answer_keys": {
+        "1": 3,
+        "2": 10,
+        "3": 7,
+        "4": 2,
+        "A": 263,
+        "B": 301,
+        "C": 303,
+        "D": 283
+      }
+    }
+  ],
+  "totals": {
+    "rows": 1471,
+    "upstream_bytes": 259551,
+    "jsonl_bytes": 533999
+  },
+  "schema": {
+    "id": "string",
+    "question": "string",
+    "choices": {
+      "text": "array<string>",
+      "label": "array<string>"
+    },
+    "answerKey": "string"
+  },
+  "conversion": {
+    "python": "3.11.18",
+    "pyarrow": "14.0.2",
+    "script_path": "/Users/camden/Library/Caches/KodaResearch/arc-dataset/convert_parquet_to_jsonl.py",
+    "script_sha256": "4937c988374ca194ffa4c33c38278eb0c139b8acc34c719e7d12996b97f3a602",
+    "command": "/opt/homebrew/bin/python3.11 /Users/camden/Library/Caches/KodaResearch/arc-dataset/convert_parquet_to_jsonl.py",
+    "rule": "pyarrow.parquet.read_table(path).to_pylist(); each row json.dumps(row,ensure_ascii=False,sort_keys=True,separators=(\",\",\":\"),allow_nan=False) + LF; encode UTF-8; preserve physical row-group/row order and all values/choice-array orders; no filtering/deduplication/shuffling",
+    "upstream_code_used": false
+  },
+  "duplicates": {
+    "duplicate_ids_within_splits": 0,
+    "ids_shared_between_validation_test": 0,
+    "test_duplicate_question_text_pairs": [
+      [
+        {
+          "index": 426,
+          "id": "TIMSS_2003_8_pg47"
+        },
+        {
+          "index": 582,
+          "id": "Mercury_SC_LBS10597"
+        }
+      ],
+      [
+        {
+          "index": 783,
+          "id": "Mercury_7116183"
+        },
+        {
+          "index": 1101,
+          "id": "Mercury_406639"
+        }
+      ]
+    ],
+    "cross_split_same_question_text_pairs": [
+      [
+        {
+          "split": "validation",
+          "index": 23,
+          "id": "MCAS_2000_8_10"
+        },
+        {
+          "split": "test",
+          "index": 719,
+          "id": "Mercury_7075023"
+        }
+      ],
+      [
+        {
+          "split": "validation",
+          "index": 171,
+          "id": "Mercury_7175455"
+        },
+        {
+          "split": "test",
+          "index": 634,
+          "id": "Mercury_410026"
+        }
+      ]
+    ]
+  }
+}

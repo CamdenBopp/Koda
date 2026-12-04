@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "small-calibrated-additive-1",
+  "sites": [
+    {
+      "path": "model.layers.0.mlp.down_proj",
+      "layer": 0,
+      "residualQuantity": "residual.post-mlp"
+    },
+    {
+      "path": "model.layers.1.mlp.down_proj",
+      "layer": 1,
+      "residualQuantity": "residual.post-mlp"
+    }
+  ],
+  "calibration": [
+    {
+      "id": "geo-italy",
+      "prompt": "The capital of Italy is",
+      "group": "positive"
+    },
+    {
+      "id": "geo-japan",
+      "prompt": "The capital of Japan is",
+      "group": "positive"
+    },
+    {
+      "id": "math-sum",
+      "prompt": "The sum of one and two is",
+      "group": "negative"
+    },
+    {
+      "id": "math-product",
+      "prompt": "The product of two and four is",
+      "group": "negative"
+    }
+  ],
+  "validation": [
+    {
+      "id": "heldout-geography",
+      "prefix": "The capital of Germany is",
+      "continuation": " Berlin is a city."
+    },
+    {
+      "id": "heldout-arithmetic",
+      "prefix": "The sum of three and four is",
+      "continuation": " seven."
+    }
+  ],
+  "scoring": {
+    "mode": "fullContinuation",
+    "maximumPrefixTokens": 64,
+    "maximumContinuationTokens": 32
+  },
+  "generationProblems": [
+    {
+      "id": "sentence",
+      "prompt": "Complete the sentence: The capital of France is",
+      "expectedAnswer": "Paris",
+      "grading": "trimmedPrefix"
+    },
+    {
+      "id": "equation",
+      "prompt": "Complete the equation: 2 + 3 =",
+      "expectedAnswer": "5",
+      "grading": "trimmedPrefix"
+    }
+  ],
+  "generation": {
+    "maximumNewTokens": 12,
+    "maximumPrefixTokens": 64,
+    "temperature": 0.8,
+    "seeds": [
+      1001,
+      1002
+    ]
+  },
+  "strength": 0.02,
+  "controlSeeds": [
+    11,
+    22
+  ],
+  "runtimeBakedTolerance": 0.25,
+  "controlNormRelativeTolerance": 0.02
+}

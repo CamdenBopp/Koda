@@ -1,0 +1,3435 @@
+{
+  "artifactSHA256": {
+    "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+    "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+    "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+    "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+    "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+  },
+  "audit": [
+    {
+      "baselineNLL": 1.4679839437790743,
+      "baselineTopToken": 260,
+      "candidateNLL": 1.3792592928770546,
+      "candidateTopToken": 260,
+      "expectedNextToken": 7268,
+      "forwardKL": 0.0018737459933918957,
+      "id": "audit-00",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        7158,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.4283213073460628,
+      "baselineTopToken": 40136,
+      "candidateNLL": 0.39614147672696304,
+      "candidateTopToken": 40136,
+      "expectedNextToken": 40136,
+      "forwardKL": 0.001435591886460467,
+      "id": "audit-01",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        4617,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 4.019213021256518,
+      "baselineTopToken": 260,
+      "candidateNLL": 4.015458366308352,
+      "candidateTopToken": 260,
+      "expectedNextToken": 29017,
+      "forwardKL": 0.0017628900271735445,
+      "id": "audit-02",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        4754,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.7693483728197733,
+      "baselineTopToken": 5647,
+      "candidateNLL": 0.7556470668616596,
+      "candidateTopToken": 5647,
+      "expectedNextToken": 5647,
+      "forwardKL": 0.0009926137887974926,
+      "id": "audit-03",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        5647,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.16708016712646237,
+      "baselineTopToken": 39903,
+      "candidateNLL": 0.15980665562651875,
+      "candidateTopToken": 39903,
+      "expectedNextToken": 39903,
+      "forwardKL": 0.0005020265863797476,
+      "id": "audit-04",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        2582,
+        9096,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.7587262615930108,
+      "baselineTopToken": 44710,
+      "candidateNLL": 0.679854487915846,
+      "candidateTopToken": 44710,
+      "expectedNextToken": 44710,
+      "forwardKL": 0.004033365455801857,
+      "id": "audit-05",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        14792,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 2.8702502446922464,
+      "baselineTopToken": 216,
+      "candidateNLL": 2.825892877860971,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4475,
+      "forwardKL": 0.001897417609434311,
+      "id": "audit-06",
+      "prefixTokens": [
+        19622,
+        8055,
+        1876,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 5.183811580220655,
+      "baselineTopToken": 28,
+      "candidateNLL": 5.116521471278358,
+      "candidateTopToken": 28,
+      "expectedNextToken": 7462,
+      "forwardKL": 0.002697029769947587,
+      "id": "audit-07",
+      "prefixTokens": [
+        40357,
+        8055,
+        827,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.7688339603862415,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.8300019804423338,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4962,
+      "forwardKL": 0.00223620517557923,
+      "id": "audit-08",
+      "prefixTokens": [
+        28134,
+        18253,
+        1296,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.0713453449852217,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.0970842007671373,
+      "candidateTopToken": 216,
+      "expectedNextToken": 827,
+      "forwardKL": 0.0013813083228947807,
+      "id": "audit-09",
+      "prefixTokens": [
+        30263,
+        18253,
+        1876,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.4493238481133157,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.4565351027948954,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4475,
+      "forwardKL": 0.0010860997541556582,
+      "id": "audit-10",
+      "prefixTokens": [
+        16705,
+        8055,
+        2531,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 4.0836544840817535,
+      "baselineTopToken": 216,
+      "candidateNLL": 4.041552919280881,
+      "candidateTopToken": 216,
+      "expectedNextToken": 1296,
+      "forwardKL": 0.001822143917236975,
+      "id": "audit-11",
+      "prefixTokens": [
+        62,
+        462,
+        18253,
+        2976,
+        16473
+      ]
+    }
+  ],
+  "auditSamples": [
+    {
+      "continuation": " Rome",
+      "id": "audit-00",
+      "prefix": "The capital of Italy is"
+    },
+    {
+      "continuation": " Canberra",
+      "id": "audit-01",
+      "prefix": "The capital of Australia is"
+    },
+    {
+      "continuation": " Cairo",
+      "id": "audit-02",
+      "prefix": "The capital of Egypt is"
+    },
+    {
+      "continuation": " Mexico City",
+      "id": "audit-03",
+      "prefix": "The capital of Mexico is"
+    },
+    {
+      "continuation": " Seoul",
+      "id": "audit-04",
+      "prefix": "The capital of South Korea is"
+    },
+    {
+      "continuation": " Nairobi",
+      "id": "audit-05",
+      "prefix": "The capital of Kenya is"
+    },
+    {
+      "continuation": " eight",
+      "id": "audit-06",
+      "prefix": "Four plus four equals"
+    },
+    {
+      "continuation": " nine",
+      "id": "audit-07",
+      "prefix": "Seven plus two equals"
+    },
+    {
+      "continuation": " seven",
+      "id": "audit-08",
+      "prefix": "Ten minus three equals"
+    },
+    {
+      "continuation": " two",
+      "id": "audit-09",
+      "prefix": "Six minus four equals"
+    },
+    {
+      "continuation": " eight",
+      "id": "audit-10",
+      "prefix": "Three plus five equals"
+    },
+    {
+      "continuation": " three",
+      "id": "audit-11",
+      "prefix": "Nine minus six equals"
+    }
+  ],
+  "baselineObjective": 2.3237529524783125,
+  "candidateTrials": [
+    {
+      "id": 0,
+      "objective": 4.235503019338312,
+      "strength": 1.112347318157735,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.9314494425298934
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 1.4460253455950511
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": -0.16666666666666666
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 1,
+      "objective": 2.447774797288815,
+      "strength": 0.23986558931538016,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.08815862477642945
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.07994253242228681
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 2,
+      "objective": 2.635656074997022,
+      "strength": 0.417901695382708,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.17697555393440334
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.22341534555150702
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 3,
+      "objective": 2.7568299426253424,
+      "strength": 0.5162860747854563,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.2313763205255038
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.31738882988427797
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 4,
+      "objective": 2.366523868272754,
+      "strength": 0.05704525281036932,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.00897547614816244
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.038283177720359905
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 5,
+      "objective": 4.448606515508831,
+      "strength": 1.3023421148197984,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 1.0764949111663822
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 1.5866061074473272
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": -0.16666666666666666
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 6,
+      "objective": 2.4913152198278956,
+      "strength": 0.32760779056827655,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.12326488074275889
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.10592982697820326
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 7,
+      "objective": 4.323750936453313,
+      "strength": 1.200947815070255,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.9953683428832129
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 1.5023138125333937
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": -0.16666666666666666
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 8,
+      "objective": 2.3273996392566247,
+      "strength": 0.007669963701351701,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.001989721807150554
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.0026518258747361876
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 9,
+      "objective": 2.3254403146891502,
+      "strength": 0.04655611110496211,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.0054514636367410255
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": -0.0010383696075330073
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": true
+    },
+    {
+      "id": 10,
+      "objective": 2.3352600615149504,
+      "strength": 0.04051359321525233,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.0049706716075484415
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.009021773232863165
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 11,
+      "objective": 2.3388453878706534,
+      "strength": 0.01255719322417367,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.0029389648232053846
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.013622952980737532
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 12,
+      "objective": 2.3150238787595336,
+      "strength": 0.007992342966232621,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.002535856597486024
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": -0.009997002017521739
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": true
+    },
+    {
+      "id": 13,
+      "objective": 2.3107310558037173,
+      "strength": 0.013728050407719423,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.003278991671962576
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": -0.014661392510576817
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": true
+    },
+    {
+      "id": 14,
+      "objective": 3.805756396870272,
+      "strength": 0.9090644034009333,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.7032542570732173
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 1.1303763158553501
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": -0.16666666666666666
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 15,
+      "objective": 2.404472170884762,
+      "strength": 0.1903939210615854,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.06932560649435876
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.046056415159269504
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 16,
+      "objective": 2.3465231706792067,
+      "strength": 0.009400167753467812,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.0037365714739157445
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.020901932463935385
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 17,
+      "objective": 2.3637989387569855,
+      "strength": 0.14749720347957307,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.04281259865378198
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.018639686951782086
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 18,
+      "objective": 2.323998320438938,
+      "strength": 0.024128053036619142,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.002035406556630874
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": -0.0007723353176902759
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": true
+    },
+    {
+      "id": 19,
+      "objective": 2.742531192628786,
+      "strength": 0.48056383869191155,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.21813407778371477
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.30971120125861556
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 20,
+      "objective": 2.394173510295377,
+      "strength": 0.1974372139564235,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.06688402441998552
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.03697854560707111
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 21,
+      "objective": 2.3237664523440684,
+      "strength": 0.0011588235091740673,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.0017092476890136893
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": -0.0008411239787511349
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": true
+    },
+    {
+      "id": 22,
+      "objective": 2.326275020194004,
+      "strength": 0.023136904253955287,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.004538985072493943
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.0002525751794452506
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 23,
+      "objective": 2.3532359360403983,
+      "strength": 0.13232893290789488,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.03523364655641253
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.011866160283879138
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 24,
+      "objective": 2.503541965443027,
+      "strength": 0.30368712893151617,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.12136202154103719
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.11910800219419593
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 25,
+      "objective": 4.702977818434997,
+      "strength": 1.4936596921781435,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 1.2330137584846128
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 1.7627179867143774
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": -0.16666666666666666
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 26,
+      "objective": 2.3254678229787675,
+      "strength": 0.004370580488652663,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.0021413832470024608
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.0006441788769532275
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 27,
+      "objective": 2.333702905638292,
+      "strength": 0.00010756451666021384,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.0008534199316789986
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.009523243194140404
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 28,
+      "objective": 2.3378450053179907,
+      "strength": 0.1135495780018899,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.02700232903129592
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.0005908883240299071
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 29,
+      "objective": 2.348346597843234,
+      "strength": 0.11859740432505606,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.026247352069447488
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.011469969330197616
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 30,
+      "objective": 2.345629590011758,
+      "strength": 0.0040647012923402046,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.0027190285080492
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": 0.020517123279420346
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": false
+    },
+    {
+      "id": 31,
+      "objective": 2.320449583545478,
+      "strength": 0.004972112574283136,
+      "validationChecks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.0019371867741263503
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": -0.004271962319897978
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "validationEligible": true
+    }
+  ],
+  "configuration": {
+    "acceptance": {
+      "maximumAccuracyDrop": 0,
+      "maximumMeanKL": 0.01,
+      "maximumMeanNLLRegression": 0,
+      "minimumSamplesPerSplit": 12,
+      "requireRuntimeEquivalence": false,
+      "runtimeAbsoluteTolerance": 0.0001
+    },
+    "candidateExecution": "bakedWeights",
+    "dataset": {
+      "audit": [
+        {
+          "continuation": " Rome",
+          "id": "audit-00",
+          "prefix": "The capital of Italy is"
+        },
+        {
+          "continuation": " Canberra",
+          "id": "audit-01",
+          "prefix": "The capital of Australia is"
+        },
+        {
+          "continuation": " Cairo",
+          "id": "audit-02",
+          "prefix": "The capital of Egypt is"
+        },
+        {
+          "continuation": " Mexico City",
+          "id": "audit-03",
+          "prefix": "The capital of Mexico is"
+        },
+        {
+          "continuation": " Seoul",
+          "id": "audit-04",
+          "prefix": "The capital of South Korea is"
+        },
+        {
+          "continuation": " Nairobi",
+          "id": "audit-05",
+          "prefix": "The capital of Kenya is"
+        },
+        {
+          "continuation": " eight",
+          "id": "audit-06",
+          "prefix": "Four plus four equals"
+        },
+        {
+          "continuation": " nine",
+          "id": "audit-07",
+          "prefix": "Seven plus two equals"
+        },
+        {
+          "continuation": " seven",
+          "id": "audit-08",
+          "prefix": "Ten minus three equals"
+        },
+        {
+          "continuation": " two",
+          "id": "audit-09",
+          "prefix": "Six minus four equals"
+        },
+        {
+          "continuation": " eight",
+          "id": "audit-10",
+          "prefix": "Three plus five equals"
+        },
+        {
+          "continuation": " three",
+          "id": "audit-11",
+          "prefix": "Nine minus six equals"
+        }
+      ],
+      "extractionNegative": [
+        "Two plus two equals",
+        "Three plus four equals",
+        "Five minus two equals",
+        "Nine minus four equals",
+        "One plus three equals",
+        "Eight plus one equals",
+        "Seven minus five equals",
+        "Ten minus six equals"
+      ],
+      "extractionPositive": [
+        "The capital of France is",
+        "The capital of Germany is",
+        "The capital of Japan is",
+        "The capital of Canada is",
+        "The capital of Norway is",
+        "The capital of Sweden is",
+        "The capital of India is",
+        "The capital of Brazil is"
+      ],
+      "validation": [
+        {
+          "continuation": " Madrid",
+          "id": "validation-00",
+          "prefix": "The capital of Spain is"
+        },
+        {
+          "continuation": " Lisbon",
+          "id": "validation-01",
+          "prefix": "The capital of Portugal is"
+        },
+        {
+          "continuation": " Amsterdam",
+          "id": "validation-02",
+          "prefix": "The capital of Netherlands is"
+        },
+        {
+          "continuation": " Athens",
+          "id": "validation-03",
+          "prefix": "The capital of Greece is"
+        },
+        {
+          "continuation": " Warsaw",
+          "id": "validation-04",
+          "prefix": "The capital of Poland is"
+        },
+        {
+          "continuation": " Vienna",
+          "id": "validation-05",
+          "prefix": "The capital of Austria is"
+        },
+        {
+          "continuation": " seven",
+          "id": "validation-06",
+          "prefix": "Six plus one equals"
+        },
+        {
+          "continuation": " seven",
+          "id": "validation-07",
+          "prefix": "Four plus three equals"
+        },
+        {
+          "continuation": " ten",
+          "id": "validation-08",
+          "prefix": "Five plus five equals"
+        },
+        {
+          "continuation": " eight",
+          "id": "validation-09",
+          "prefix": "Nine minus one equals"
+        },
+        {
+          "continuation": " six",
+          "id": "validation-10",
+          "prefix": "Eight minus two equals"
+        },
+        {
+          "continuation": " eight",
+          "id": "validation-11",
+          "prefix": "Two plus six equals"
+        }
+      ]
+    },
+    "divergenceWeight": 0.5,
+    "maximumPrefixTokens": 64,
+    "maximumStrength": 1.5,
+    "schemaVersion": 1
+  },
+  "configurationSHA256": "e52463c2ceb7c42b115b988aa93d605518e21bb872fbfd9baa96b346b5a06c8f",
+  "direction": [
+    0.09031523609472931,
+    -0.0532990155318655,
+    -0.02853066400288181,
+    0.07109166967072006,
+    -0.023405284222866505,
+    -0.006616735773767046,
+    -0.007417769105812158,
+    -0.011195655086262064,
+    0.009535303417453256,
+    -0.0021174572150740112,
+    0.03069060142642135,
+    -0.031275764370619845,
+    0.01670713447425445,
+    -0.013454276115674343,
+    0.02823831382048382,
+    0.02595872252482359,
+    0.09166966858533264,
+    0.012399595077909461,
+    -0.023476829837124246,
+    0.010460462222510172,
+    -0.02023013920391118,
+    0.009411023751307278,
+    0.041792507087104316,
+    0.008457185023293599,
+    0.07030220082373817,
+    -0.009670993375528271,
+    -0.012225665222558761,
+    0.0554009763369548,
+    -0.07360810162047486,
+    0.0050920740630332525,
+    0.017491669140942714,
+    0.06007857925532256,
+    0.014475420146755912,
+    -0.0004342078658400459,
+    -0.025242032837172832,
+    -0.014871619405021535,
+    0.04299644707875171,
+    0.022154469518429556,
+    0.011823529528627356,
+    -0.0012631501551710394,
+    0.011447606667505897,
+    0.06365092578791566,
+    0.02333620569875559,
+    -0.019003995400942414,
+    -0.08704880874034171,
+    0.009167706985577312,
+    0.03125803216018959,
+    -0.02213719988740183,
+    -0.00383385808815585,
+    -0.027151868997078655,
+    -0.01407474928759918,
+    -0.00544733504417509,
+    -0.0010016385996082851,
+    -0.020506453300354853,
+    0.026634705225051836,
+    0.046706950659566634,
+    -0.02494721556462803,
+    0.028618245703093865,
+    0.07290744801877842,
+    0.03131724232371323,
+    0.01093661062084613,
+    -0.06947325853440717,
+    -0.02284525475953872,
+    -0.022591144474416423,
+    -0.011148780373472514,
+    0.09766716473224826,
+    0.04055649492354828,
+    0.0019798398428217956,
+    -0.033167559933827064,
+    0.05822579455506191,
+    0.013181662654450907,
+    -0.08054555911332831,
+    -0.03987804513317321,
+    -0.009354897450467158,
+    0.02526547019356761,
+    -0.010711180258680595,
+    0.00972311065487981,
+    0.03232381510361516,
+    0.01726099621221519,
+    0.0024633895115982085,
+    -0.02627944424390999,
+    -0.022322231648413213,
+    0.007818208675267625,
+    -0.046773562093530736,
+    0.029331234755524387,
+    0.03765766400103662,
+    0.001268084335464674,
+    -0.025259456661334737,
+    0.05094047735150708,
+    0.007631943369182832,
+    0.016068620705631004,
+    -0.00613850576811971,
+    0.02087713359491431,
+    0.019348154476423587,
+    0.026597082100312856,
+    0.012098610079997612,
+    -0.0018897910524629223,
+    -0.03288137747679613,
+    -0.021389671572915842,
+    0.027669649541642173,
+    0.014743330717386977,
+    -0.013717021216310505,
+    -0.002245052033604777,
+    -0.028324661975622466,
+    -0.010471718321305029,
+    0.02534194998811898,
+    0.041022774961296964,
+    0.050965148252975254,
+    0.030394550608803136,
+    0.029257222051119837,
+    0.017534534832243685,
+    0.010185381671139917,
+    0.023531105820354246,
+    -0.006746258006475015,
+    -0.0723252147441293,
+    -0.015653686981562984,
+    -0.01306324232740362,
+    -0.019055804294025605,
+    -0.0832593582748286,
+    -0.0011348614675364796,
+    -0.01461916669609163,
+    -0.026291779694644076,
+    -0.004011488578726778,
+    -0.0030943478166470238,
+    -0.013736757937485052,
+    0.011317776048529578,
+    0.013736757937485052,
+    -0.029103028916943687,
+    0.011092037300095699,
+    -0.0009967044193146483,
+    -0.011447298281237559,
+    0.018325545610567345,
+    -0.0434232536741513,
+    0.02210512771549319,
+    0.0450758956862513,
+    -0.013200165830552045,
+    0.0030695998186117514,
+    -0.015266353828512484,
+    0.019087876465934243,
+    0.008432514121825416,
+    -0.0005526281928873298,
+    -0.000795636572348947,
+    -0.01568760947108173,
+    -0.0317810552713151,
+    -0.0036344863656660852,
+    -0.07728900011952798,
+    -0.024404455732327975,
+    -0.04485169886915917,
+    0.009498297065250981,
+    0.0009735754491882254,
+    -0.08720874556876593,
+    0.022365405725982536,
+    0.007481759256495261,
+    -0.011528712256082554,
+    0.019968627648348426,
+    -0.0036173709277725324,
+    -0.028778606562637067,
+    0.03750963859222751,
+    -0.024101620416806014,
+    -0.030008451000826056,
+    0.020156126499506623,
+    -0.03598497688149372,
+    -0.08980208134419108,
+    0.055995545062338045,
+    0.0018817730094857624,
+    0.000785768211761672,
+    -0.031203756176959585,
+    0.0074456780630980405,
+    -0.0033404400587921652,
+    -0.01940859818502064,
+    -0.022304962017385483,
+    0.1202269044019149,
+    0.02398011622707521,
+    0.02313390430671648,
+    -0.015399422503306504,
+    0.00977503519281363,
+    0.0032889010036937843,
+    -0.011731013648121664,
+    0.0230031485289351,
+    0.008861787807371823,
+    -0.1575385084152381,
+    -0.039049102843842214,
+    -0.022539335581333236,
+    0.010812639340968502,
+    -0.03431722394224445,
+    -0.0016628187589556261,
+    -0.017780318688120474,
+    0.03317742829441433,
+    0.02767581726700922,
+    0.028001473166389255,
+    0.0056891098785633145,
+    0.0429150331039067,
+    -0.027690619807890133,
+    -0.0003256558993800336,
+    0.014332251821673353,
+    -0.02633865440743364,
+    0.06303908743150467,
+    0.03628596187940556,
+    0.1573411412034926,
+    0.004497505337650009,
+    0.021828813619049526,
+    0.014501555882998769,
+    -0.0942033701661152,
+    0.010501169209932675,
+    -0.003680898499053107,
+    0.05004245653806517,
+    -0.009520746621879938,
+    -0.09009258120897896,
+    -0.008312860249704722,
+    -0.05476940125936929,
+    -0.0009054220838823662,
+    -0.021157765099114913,
+    -0.02932171332948901,
+    0.008123511080936405,
+    -0.00046381294760186603,
+    -0.0055164135682860245,
+    -0.0027792541469580565,
+    -0.06141080793460452,
+    -0.00662660413435432,
+    0.0029555739958884867,
+    -0.02234443545973458,
+    -0.012462505876653332,
+    0.0480869792104432,
+    -0.0050316303544362005,
+    0.016954306068338827,
+    0.03679668808808052,
+    -0.016932873222688338,
+    0.03963380320863818,
+    0.005220362750667811,
+    -0.012518015404956747,
+    0.024710374910533496,
+    0.011246847206808547,
+    0.015295091573894564,
+    0.018849802266766264,
+    -0.01598674415138347,
+    0.02753519312864057,
+    0.009236785509688226,
+    0.0007894688469818997,
+    -0.04991416785043061,
+    -0.0022302494927238666,
+    -0.04736813081891398,
+    -0.027239142311022358,
+    -0.008190479086523287,
+    0.018881874438674905,
+    0.0091664734405039,
+    0.026136353015394517,
+    0.02537278861495421,
+    -0.027157728336177495,
+    -0.02413800999647158,
+    0.006785220684067149,
+    -0.0011990058113537602,
+    0.018936767194441612,
+    -0.009762738290363083,
+    -0.04093889389630514,
+    -0.11687099443508299,
+    0.023828852762448404,
+    0.009931271386017616,
+    0.12030518391945424,
+    0.12968999483795157,
+    -0.1046046222251017,
+    0.025874841459831762,
+    -0.014478581106006522,
+    0.011454699551677999,
+    0.03535833598420183,
+    -0.0031973488302766933,
+    0.015800478845298675,
+    -0.008291581597188413,
+    0.012010141769264043,
+    -0.05404901093649831,
+    -0.02723667522087554,
+    -0.11986110769302691,
+    0.02600313014746632,
+    0.031050796587856845,
+    0.017644320343777106,
+    0.011696474386066207,
+    0.0243409281610474,
+    -0.004635045613335137,
+    0.05210494390080538,
+    -0.029141268814219374,
+    0.03148993863399052,
+    -0.0006809168805218884,
+    0.007993372075691738,
+    0.0518681032467108,
+    -0.07349461547372123,
+    -0.015253401605241688,
+    -0.043311232362172325,
+    -0.020297984182948686,
+    -0.007549450042398592,
+    0.0129670258116777,
+    0.01688599850989879,
+    -0.0038816579597504577,
+    0.16390360099402965,
+    -0.005062468981271432,
+    -0.011639731312689383,
+    0.021930503991038696,
+    0.039944039794600594,
+    -0.016679996482639448,
+    -0.03273531803044776,
+    -0.05945687253832431,
+    -0.00941944414199393,
+    0.015068986616767008,
+    -0.0022950106090778503,
+    -0.01481240924149789,
+    -0.00042927368554640787,
+    0.0523220478337254,
+    0.01637654439458078,
+    0.0052006260294932645,
+    -0.0276610147261283,
+    0.39607652053081904,
+    0.0133814969563432,
+    0.046933922953073935,
+    0.009542704687893713,
+    0.0020896253543552156,
+    0.11731013648121666,
+    -0.02601053141790678,
+    -0.004223658331353164,
+    0.02442781599215566,
+    -0.026940624403257327,
+    0.006236803891157005,
+    0.0017884861633091903,
+    0.00441855845295182,
+    0.02926146236230968,
+    0.025282739824595335,
+    -0.010687742902285819,
+    0.009764742801107371,
+    -0.026210365719799067,
+    0.01613106892497235,
+    0.03787970211425027,
+    -0.004805274833465609,
+    0.006083844302054264,
+    -0.002328933098596604,
+    -0.04931713203490054,
+    -0.021073884034123084,
+    0.0036710301384658335,
+    -0.046351689678424776,
+    0.04942630077389727,
+    -0.005269704553604178,
+    0.020679149610632132,
+    0.020126521417744802,
+    0.03007382888971674,
+    0.05137468521734712,
+    -0.009019681576768204,
+    0.06452920988018303,
+    -0.025095240973437134,
+    -0.02052619002152939,
+    0.023536040000647882,
+    -0.03460710703449562,
+    -0.001106798317116421,
+    0.0009732670629198731,
+    0.031196354906519126,
+    0.02465116474700982,
+    0.058132045129482814,
+    -0.012078873358823065,
+    0.01224293485358649,
+    0.00022697229350729392,
+    -0.033771380247260875,
+    -0.04735579536817989,
+    0.004475301526328644,
+    0.019607198941839522,
+    0.004223658331353164,
+    -0.028423345581495212,
+    0.10407173075338891,
+    -0.08206528664376847,
+    -0.021231777803519463,
+    0.0014753199077974272,
+    0.010327547740850327,
+    0.014170965803325096,
+    0.02899509372302038,
+    0.012469907147093787,
+    0.009167706985577308,
+    0.05849964156135876,
+    -0.021971904847564994,
+    0.015353935528724539,
+    -0.027520390587759656,
+    0.033315585342636164,
+    0.007409905255969173,
+    0.0050674031615650685,
+    0.02330660061699377,
+    -0.016232219620991903,
+    -0.09501257573427162,
+    0.02765731409090808,
+    0.003039455060880311,
+    -0.0006303415325121104,
+    -0.0118963086879585,
+    0.027764632512294683,
+    0.01179700830954906,
+    0.032965258541787945,
+    0.002639786457095727,
+    0.010391383698399254,
+    -0.03210632568785969,
+    0.052785860781327264,
+    0.0023832090818266096,
+    -0.07493046193916955,
+    -0.01688969914511902,
+    -0.004454639646349039,
+    0.014763067438561523,
+    0.015041848625152007,
+    -0.09781519014105737,
+    0.03661069261998054,
+    0.01500484227294973,
+    -0.03929087767823042,
+    -0.020042640352752977,
+    0.0015844886467941406,
+    0.086229734811598,
+    0.03039516738133984,
+    -0.014978321053871431,
+    0.06073975941466991,
+    0.006573561696197724,
+    0.021851017430370892,
+    0.018947252327565594,
+    -0.03501016788723208,
+    0.003796851735953572,
+    0.02210512771549319,
+    0.011249314296955365,
+    0.017022922013047212,
+    -0.010520905931107221,
+    0.025036030809913495,
+    0.031493639269210755,
+    -0.020400985196578354,
+    -0.0309915864243332,
+    0.02738223353953783,
+    -0.21963023323036449,
+    0.05226283767020176,
+    0.08849945774667095,
+    0.04497998755679373,
+    0.05476758949004272,
+    0.009544555005503826,
+    -0.010985952423782497,
+    -0.007554230029558052,
+    0.02718733341793917,
+    -0.005664438977095131,
+    -0.016716386062305022,
+    -0.029526134877123047,
+    0.030167578315295842,
+    0.059338452211277044,
+    -0.01679494746416777,
+    0.010246673441974935,
+    -0.007546828759117597,
+    0.02685180915797186,
+    0.009967044193146486,
+    -0.09116391510523486,
+    0.02934850438655212,
+    0.03398663386257078,
+    -0.036387112575425117,
+    -0.019793464247924313,
+    -0.0011237595618757968,
+    -0.0010802770980381225,
+    0.013490048922803212,
+    0.009407554405788315,
+    0.0004655090720778037,
+    0.011975255572656694,
+    -0.0028420878491348207,
+    0.02267749262955507,
+    -0.0012301528244573429,
+    0.0179850871703064,
+    -0.017417656436538156,
+    -0.04521436112074148,
+    0.019208147110591642,
+    -0.01879429273846285,
+    0.027685685627596494,
+    -0.012157820243521255,
+    -0.03481064197160814,
+    0.021088686575003995,
+    -0.014496621702705138,
+    -0.0009819018784337377,
+    -0.03270374698622519,
+    0.011945650490894869,
+    0.023674197048869708,
+    0.008024210702526964,
+    -0.07714868436742768,
+    0.05302763561571547,
+    -0.10101253897133407,
+    0.002911166373245755,
+    -0.03306887632795432,
+    0.01652436742490128,
+    -0.01626151631648537,
+    0.004292736855464079,
+    -0.00018749885115820116,
+    0.0060437540871684636,
+    0.015035680899784961,
+    0.020790168667238963,
+    -0.028420878491348386,
+    -0.0010657829434255644,
+    0.041891190692977046,
+    -0.0192827765875329,
+    0.011978956207876918,
+    -0.0007129890524305282,
+    -0.01077624976130293,
+    -0.07551269521381869,
+    -0.006946323598068571,
+    0.06146261682768771,
+    0.009029549937355478,
+    -0.0038807328009454007,
+    -0.020312015758158716,
+    -0.012295977291743086,
+    -0.0052740219613611125,
+    -0.0030958897479887865,
+    -0.04029498336798552,
+    0.009214581698366862,
+    0.008555868629166338,
+    0.0071397588848925555,
+    -0.012147951882933982,
+    0.005338783077715096,
+    -0.013835441543357791,
+    0.05005232489865244,
+    -0.02787811865904833,
+    0.028904428160124805,
+    -0.16973580210110842,
+    0.004440762264273185,
+    -0.01356406162720776,
+    -0.035599725335754596,
+    -0.029679094466225794,
+    0.019255638595917897,
+    -0.037055694005212914,
+    0.0033749793208476203,
+    -0.025186523308869415,
+    -0.0012168633037055356,
+    -0.02778436923346923,
+    -0.014674868965812764,
+    -0.017787719958560926,
+    0.025136102153993818,
+    0.04897173941434596,
+    0.002663223813490502,
+    -0.013676314228888002,
+    -0.006958581952235575,
+    -0.0023881432621202466,
+    0.08839880817833747,
+    0.06267889227006919,
+    -0.014853116228920396,
+    -0.015680824973177982,
+    -0.013292720259341279,
+    -0.011428178332599702,
+    0.018284838623144842,
+    -0.03126296634048323,
+    0.013196465195331816,
+    -0.015713205531354975,
+    -0.05147336882321986,
+    0.12747948206640225,
+    0.010637475940544393,
+    0.008637282604011346,
+    -0.007078900782247405,
+    -0.016270151131999238,
+    -0.07059825164135637,
+    -0.02344722475536242,
+    -0.013512869506661283,
+    -0.012606830650242212,
+    0.12241701308513082,
+    0.042315530198229825,
+    0.030675798885540437,
+    0.05149310554439441,
+    0.0026644573585639115,
+    0.002230866265260571,
+    -0.027522857677906475,
+    0.0017220289224792664,
+    0.028603443162212954,
+    0.0173288411912527,
+    0.0056348338953333115,
+    -0.0028174169476666558,
+    -0.028586790303721927,
+    -0.0032857785927267167,
+    -0.020289349367434803,
+    -0.1014862202795232,
+    0.015209148175733133,
+    0.012733456943148933,
+    0.003667637889513958,
+    -0.03542741450831275,
+    -0.03708529908697474,
+    -0.028371536688412018,
+    -0.05282533422367636,
+    -0.001960565701049774,
+    -0.012680843354646767,
+    0.005149009877827797,
+    -0.00471707636071685,
+    -0.019746589535134765,
+    -0.031154414374023214,
+    -0.008681690226654078
+  ],
+  "elapsedSeconds": 101.68378794193268,
+  "environment": "first-party deterministic search test fixture",
+  "extractionNegativeTokens": [
+    [
+      10345,
+      8055,
+      827,
+      16473
+    ],
+    [
+      16705,
+      8055,
+      1876,
+      16473
+    ],
+    [
+      26423,
+      18253,
+      827,
+      16473
+    ],
+    [
+      62,
+      462,
+      18253,
+      1876,
+      16473
+    ],
+    [
+      2705,
+      8055,
+      1296,
+      16473
+    ],
+    [
+      40477,
+      8055,
+      582,
+      16473
+    ],
+    [
+      40357,
+      18253,
+      2531,
+      16473
+    ],
+    [
+      28134,
+      18253,
+      2976,
+      16473
+    ]
+  ],
+  "extractionPositiveTokens": [
+    [
+      504,
+      3575,
+      282,
+      4649,
+      314
+    ],
+    [
+      504,
+      3575,
+      282,
+      4521,
+      314
+    ],
+    [
+      504,
+      3575,
+      282,
+      3085,
+      314
+    ],
+    [
+      504,
+      3575,
+      282,
+      4004,
+      314
+    ],
+    [
+      504,
+      3575,
+      282,
+      14197,
+      314
+    ],
+    [
+      504,
+      3575,
+      282,
+      12598,
+      314
+    ],
+    [
+      504,
+      3575,
+      282,
+      3089,
+      314
+    ],
+    [
+      504,
+      3575,
+      282,
+      8050,
+      314
+    ]
+  ],
+  "implementationVersion": "koda-prototype-3",
+  "interventionScope": "Selected linear projection OUTPUT CONTRIBUTION, all prefix tokens; captures final unpadded token. Not full residual-stream ablation.",
+  "mlxLMRevision": "4ab267996c83a1ae60789850cddfe646043cc36d",
+  "mlxRevision": "7ede4fd6d05f63305c1c0ebf4f8c1909a637c574",
+  "modelDirectory": "/fixture/model",
+  "objectiveDefinition": "bakedWeights: validation first-continuation-token mean NLL + 0.5 * mean KL(original || candidate), nats; raw text, fresh nil cache",
+  "patch": {
+    "acceptance": {
+      "checks": [
+        {
+          "maximumAllowed": 0,
+          "name": "validation.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "validation.meanKL",
+          "observed": 0.003278991671962576
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.meanNLLRegression",
+          "observed": -0.014661392510576817
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "validation.accuracyDrop",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "audit.sampleDeficit",
+          "observed": 0
+        },
+        {
+          "maximumAllowed": 0.01,
+          "name": "audit.meanKL",
+          "observed": 0.0018100365239377958
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "audit.meanNLLRegression",
+          "observed": -0.023678053138280346
+        },
+        {
+          "maximumAllowed": 0,
+          "name": "audit.accuracyDrop",
+          "observed": 0
+        }
+      ],
+      "status": "accepted"
+    },
+    "bakedAudit": [
+      {
+        "baselineNLL": 1.4679839437790743,
+        "baselineTopToken": 260,
+        "candidateNLL": 1.3792592928770546,
+        "candidateTopToken": 260,
+        "expectedNextToken": 7268,
+        "forwardKL": 0.0018737459933918957,
+        "id": "audit-00",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          7158,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 0.4283213073460628,
+        "baselineTopToken": 40136,
+        "candidateNLL": 0.39614147672696304,
+        "candidateTopToken": 40136,
+        "expectedNextToken": 40136,
+        "forwardKL": 0.001435591886460467,
+        "id": "audit-01",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          4617,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 4.019213021256518,
+        "baselineTopToken": 260,
+        "candidateNLL": 4.015458366308352,
+        "candidateTopToken": 260,
+        "expectedNextToken": 29017,
+        "forwardKL": 0.0017628900271735445,
+        "id": "audit-02",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          4754,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 0.7693483728197733,
+        "baselineTopToken": 5647,
+        "candidateNLL": 0.7556470668616596,
+        "candidateTopToken": 5647,
+        "expectedNextToken": 5647,
+        "forwardKL": 0.0009926137887974926,
+        "id": "audit-03",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          5647,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 0.16708016712646237,
+        "baselineTopToken": 39903,
+        "candidateNLL": 0.15980665562651875,
+        "candidateTopToken": 39903,
+        "expectedNextToken": 39903,
+        "forwardKL": 0.0005020265863797476,
+        "id": "audit-04",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          2582,
+          9096,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 0.7587262615930108,
+        "baselineTopToken": 44710,
+        "candidateNLL": 0.679854487915846,
+        "candidateTopToken": 44710,
+        "expectedNextToken": 44710,
+        "forwardKL": 0.004033365455801857,
+        "id": "audit-05",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          14792,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 2.8702502446922464,
+        "baselineTopToken": 216,
+        "candidateNLL": 2.825892877860971,
+        "candidateTopToken": 216,
+        "expectedNextToken": 4475,
+        "forwardKL": 0.001897417609434311,
+        "id": "audit-06",
+        "prefixTokens": [
+          19622,
+          8055,
+          1876,
+          16473
+        ]
+      },
+      {
+        "baselineNLL": 5.183811580220655,
+        "baselineTopToken": 28,
+        "candidateNLL": 5.116521471278358,
+        "candidateTopToken": 28,
+        "expectedNextToken": 7462,
+        "forwardKL": 0.002697029769947587,
+        "id": "audit-07",
+        "prefixTokens": [
+          40357,
+          8055,
+          827,
+          16473
+        ]
+      },
+      {
+        "baselineNLL": 3.7688339603862415,
+        "baselineTopToken": 216,
+        "candidateNLL": 3.8300019804423338,
+        "candidateTopToken": 216,
+        "expectedNextToken": 4962,
+        "forwardKL": 0.00223620517557923,
+        "id": "audit-08",
+        "prefixTokens": [
+          28134,
+          18253,
+          1296,
+          16473
+        ]
+      },
+      {
+        "baselineNLL": 3.0713453449852217,
+        "baselineTopToken": 216,
+        "candidateNLL": 3.0970842007671373,
+        "candidateTopToken": 216,
+        "expectedNextToken": 827,
+        "forwardKL": 0.0013813083228947807,
+        "id": "audit-09",
+        "prefixTokens": [
+          30263,
+          18253,
+          1876,
+          16473
+        ]
+      },
+      {
+        "baselineNLL": 3.4493238481133157,
+        "baselineTopToken": 216,
+        "candidateNLL": 3.4565351027948954,
+        "candidateTopToken": 216,
+        "expectedNextToken": 4475,
+        "forwardKL": 0.0010860997541556582,
+        "id": "audit-10",
+        "prefixTokens": [
+          16705,
+          8055,
+          2531,
+          16473
+        ]
+      },
+      {
+        "baselineNLL": 4.0836544840817535,
+        "baselineTopToken": 216,
+        "candidateNLL": 4.041552919280881,
+        "candidateTopToken": 216,
+        "expectedNextToken": 1296,
+        "forwardKL": 0.001822143917236975,
+        "id": "audit-11",
+        "prefixTokens": [
+          62,
+          462,
+          18253,
+          2976,
+          16473
+        ]
+      }
+    ],
+    "bakedValidation": [
+      {
+        "baselineNLL": 0.6976936261416118,
+        "baselineTopToken": 28030,
+        "candidateNLL": 0.690029594974924,
+        "candidateTopToken": 28030,
+        "expectedNextToken": 28030,
+        "forwardKL": 0.0003355655058031482,
+        "id": "validation-00",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          7476,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 1.8631765094512445,
+        "baselineTopToken": 260,
+        "candidateNLL": 1.8361679216129807,
+        "candidateTopToken": 260,
+        "expectedNextToken": 42944,
+        "forwardKL": 0.001371798163463247,
+        "id": "validation-01",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          17580,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 0.965655325245947,
+        "baselineTopToken": 23289,
+        "candidateNLL": 0.9427826251440474,
+        "candidateTopToken": 23289,
+        "expectedNextToken": 23289,
+        "forwardKL": 0.0009075475493983372,
+        "id": "validation-02",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          12256,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 0.5243848586744052,
+        "baselineTopToken": 18793,
+        "candidateNLL": 0.46881640769157124,
+        "candidateTopToken": 18793,
+        "expectedNextToken": 18793,
+        "forwardKL": 0.0029430880040575637,
+        "id": "validation-03",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          10040,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 2.1503806234797636,
+        "baselineTopToken": 260,
+        "candidateNLL": 2.098323482740414,
+        "candidateTopToken": 260,
+        "expectedNextToken": 28918,
+        "forwardKL": 0.006379865430757382,
+        "id": "validation-04",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          12452,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 0.5864709839030926,
+        "baselineTopToken": 18252,
+        "candidateNLL": 0.5432249917730861,
+        "candidateTopToken": 18252,
+        "expectedNextToken": 18252,
+        "forwardKL": 0.0022981563970117494,
+        "id": "validation-05",
+        "prefixTokens": [
+          504,
+          3575,
+          282,
+          14171,
+          314
+        ]
+      },
+      {
+        "baselineNLL": 3.6658062253596606,
+        "baselineTopToken": 216,
+        "candidateNLL": 3.5928407808279728,
+        "candidateTopToken": 216,
+        "expectedNextToken": 4962,
+        "forwardKL": 0.0019423302310816759,
+        "id": "validation-06",
+        "prefixTokens": [
+          30263,
+          8055,
+          582,
+          16473
+        ]
+      },
+      {
+        "baselineNLL": 3.026234716997056,
+        "baselineTopToken": 216,
+        "candidateNLL": 3.0759362959156156,
+        "candidateTopToken": 216,
+        "expectedNextToken": 4962,
+        "forwardKL": 0.0023544425111158363,
+        "id": "validation-07",
+        "prefixTokens": [
+          19622,
+          8055,
+          1296,
+          16473
+        ]
+      },
+      {
+        "baselineNLL": 3.50685263902742,
+        "baselineTopToken": 216,
+        "candidateNLL": 3.5446255547972463,
+        "candidateTopToken": 216,
+        "expectedNextToken": 3772,
+        "forwardKL": 0.0122937372417188,
+        "id": "validation-08",
+        "prefixTokens": [
+          26423,
+          8055,
+          2531,
+          16473
+        ]
+      },
+      {
+        "baselineNLL": 3.3119937619703332,
+        "baselineTopToken": 7462,
+        "candidateNLL": 3.347174062762678,
+        "candidateTopToken": 7462,
+        "expectedNextToken": 4475,
+        "forwardKL": 0.002363093876816352,
+        "id": "validation-09",
+        "prefixTokens": [
+          62,
+          462,
+          18253,
+          582,
+          16473
+        ]
+      },
+      {
+        "baselineNLL": 4.322641751004792,
+        "baselineTopToken": 216,
+        "candidateNLL": 4.279498029931091,
+        "candidateTopToken": 216,
+        "expectedNextToken": 2976,
+        "forwardKL": 0.00465167191692331,
+        "id": "validation-10",
+        "prefixTokens": [
+          40477,
+          18253,
+          827,
+          16473
+        ]
+      },
+      {
+        "baselineNLL": 3.263744408484426,
+        "baselineTopToken": 216,
+        "candidateNLL": 3.2896789714412034,
+        "candidateTopToken": 216,
+        "expectedNextToken": 4475,
+        "forwardKL": 0.0015066032354035135,
+        "id": "validation-11",
+        "prefixTokens": [
+          10345,
+          8055,
+          2976,
+          16473
+        ]
+      }
+    ],
+    "file": "parameter-edits.safetensors",
+    "parameterNames": [
+      "model.layers.0.mlp.down_proj.weight"
+    ],
+    "runtimeEquivalenceAbsoluteTolerance": 0.0001,
+    "runtimeEquivalentWithinTolerance": false,
+    "runtimeVersusBakedMaxLogitError": 1.3125,
+    "sha256": "bb8694c445c730a37429101b571843521841c8623f8fd0bc282ed5c8b82a4eaa",
+    "weightShape": [
+      576,
+      1536
+    ]
+  },
+  "peakMLXBytes": 282979972,
+  "peakProcessResidentBytes": 409452544,
+  "projection": "model.layers.0.mlp.down_proj",
+  "restorationMaxLogitError": 0,
+  "runtimeAudit": [
+    {
+      "baselineNLL": 1.4679839437790743,
+      "baselineTopToken": 260,
+      "candidateNLL": 1.4916784875101996,
+      "candidateTopToken": 260,
+      "expectedNextToken": 7268,
+      "forwardKL": 0.0012972929537924255,
+      "id": "audit-00",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        7158,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.4283213073460628,
+      "baselineTopToken": 40136,
+      "candidateNLL": 0.4445731946628287,
+      "candidateTopToken": 40136,
+      "expectedNextToken": 40136,
+      "forwardKL": 0.0006806221329875697,
+      "id": "audit-01",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        4617,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 4.019213021256518,
+      "baselineTopToken": 260,
+      "candidateNLL": 3.9213554549622414,
+      "candidateTopToken": 260,
+      "expectedNextToken": 29017,
+      "forwardKL": 0.0020868212254476905,
+      "id": "audit-02",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        4754,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.7693483728197733,
+      "baselineTopToken": 5647,
+      "candidateNLL": 0.737063044198755,
+      "candidateTopToken": 5647,
+      "expectedNextToken": 5647,
+      "forwardKL": 0.0016122588968192047,
+      "id": "audit-03",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        5647,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.16708016712646237,
+      "baselineTopToken": 39903,
+      "candidateNLL": 0.16531755056161512,
+      "candidateTopToken": 39903,
+      "expectedNextToken": 39903,
+      "forwardKL": 0.000739715493111571,
+      "id": "audit-04",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        2582,
+        9096,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.7587262615930108,
+      "baselineTopToken": 44710,
+      "candidateNLL": 0.7120971921392657,
+      "candidateTopToken": 44710,
+      "expectedNextToken": 44710,
+      "forwardKL": 0.00234601243900078,
+      "id": "audit-05",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        14792,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 2.8702502446922464,
+      "baselineTopToken": 216,
+      "candidateNLL": 2.83789488395977,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4475,
+      "forwardKL": 0.001541309406000659,
+      "id": "audit-06",
+      "prefixTokens": [
+        19622,
+        8055,
+        1876,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 5.183811580220655,
+      "baselineTopToken": 28,
+      "candidateNLL": 5.254607689545923,
+      "candidateTopToken": 216,
+      "expectedNextToken": 7462,
+      "forwardKL": 0.005219784748911261,
+      "id": "audit-07",
+      "prefixTokens": [
+        40357,
+        8055,
+        827,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.7688339603862415,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.812471003909032,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4962,
+      "forwardKL": 0.0031011132030177115,
+      "id": "audit-08",
+      "prefixTokens": [
+        28134,
+        18253,
+        1296,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.0713453449852217,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.182038587158292,
+      "candidateTopToken": 216,
+      "expectedNextToken": 827,
+      "forwardKL": 0.0019532576051134397,
+      "id": "audit-09",
+      "prefixTokens": [
+        30263,
+        18253,
+        1876,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.4493238481133157,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.5212153887368034,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4475,
+      "forwardKL": 0.0019287244185344555,
+      "id": "audit-10",
+      "prefixTokens": [
+        16705,
+        8055,
+        2531,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 4.0836544840817535,
+      "baselineTopToken": 216,
+      "candidateNLL": 4.123775747648544,
+      "candidateTopToken": 216,
+      "expectedNextToken": 1296,
+      "forwardKL": 0.0018407896936249199,
+      "id": "audit-11",
+      "prefixTokens": [
+        62,
+        462,
+        18253,
+        2976,
+        16473
+      ]
+    }
+  ],
+  "runtimeValidation": [
+    {
+      "baselineNLL": 0.6976936261416118,
+      "baselineTopToken": 28030,
+      "candidateNLL": 0.7362263952542234,
+      "candidateTopToken": 28030,
+      "expectedNextToken": 28030,
+      "forwardKL": 0.0015886139742145712,
+      "id": "validation-00",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        7476,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 1.8631765094512445,
+      "baselineTopToken": 260,
+      "candidateNLL": 1.9311866646330489,
+      "candidateTopToken": 260,
+      "expectedNextToken": 42944,
+      "forwardKL": 0.0014529291840090384,
+      "id": "validation-01",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        17580,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.965655325245947,
+      "baselineTopToken": 23289,
+      "candidateNLL": 0.9818440143262721,
+      "candidateTopToken": 23289,
+      "expectedNextToken": 23289,
+      "forwardKL": 0.0007686092822442272,
+      "id": "validation-02",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        12256,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.5243848586744052,
+      "baselineTopToken": 18793,
+      "candidateNLL": 0.5008363384611868,
+      "candidateTopToken": 18793,
+      "expectedNextToken": 18793,
+      "forwardKL": 0.0009242989805712125,
+      "id": "validation-03",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        10040,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 2.1503806234797636,
+      "baselineTopToken": 260,
+      "candidateNLL": 2.006584286174143,
+      "candidateTopToken": 260,
+      "expectedNextToken": 28918,
+      "forwardKL": 0.004606235485200638,
+      "id": "validation-04",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        12452,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.5864709839030926,
+      "baselineTopToken": 18252,
+      "candidateNLL": 0.5742805396947184,
+      "candidateTopToken": 18252,
+      "expectedNextToken": 18252,
+      "forwardKL": 0.0010328676039968873,
+      "id": "validation-05",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        14171,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 3.6658062253596606,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.635877807954502,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4962,
+      "forwardKL": 0.0027636005599300747,
+      "id": "validation-06",
+      "prefixTokens": [
+        30263,
+        8055,
+        582,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.026234716997056,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.0346216096190703,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4962,
+      "forwardKL": 0.0011216787135318442,
+      "id": "validation-07",
+      "prefixTokens": [
+        19622,
+        8055,
+        1296,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.50685263902742,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.4803954741956535,
+      "candidateTopToken": 216,
+      "expectedNextToken": 3772,
+      "forwardKL": 0.0020318080731889484,
+      "id": "validation-08",
+      "prefixTokens": [
+        26423,
+        8055,
+        2531,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.3119937619703332,
+      "baselineTopToken": 7462,
+      "candidateNLL": 3.314347632479205,
+      "candidateTopToken": 7462,
+      "expectedNextToken": 4475,
+      "forwardKL": 0.0013998956555559996,
+      "id": "validation-09",
+      "prefixTokens": [
+        62,
+        462,
+        18253,
+        582,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 4.322641751004792,
+      "baselineTopToken": 216,
+      "candidateNLL": 4.1548245213885755,
+      "candidateTopToken": 216,
+      "expectedNextToken": 2976,
+      "forwardKL": 0.01626006886234955,
+      "id": "validation-10",
+      "prefixTokens": [
+        40477,
+        18253,
+        827,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.263744408484426,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.2955008385622464,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4475,
+      "forwardKL": 0.0020607932099311658,
+      "id": "validation-11",
+      "prefixTokens": [
+        10345,
+        8055,
+        2976,
+        16473
+      ]
+    }
+  ],
+  "sampler": {
+    "algorithmVersion": "koda-scalar-tpe-1",
+    "candidates": 24,
+    "domain": {
+      "continuous": {
+        "lower": 0,
+        "upper": 1.5
+      }
+    },
+    "goodFraction": 0.2,
+    "random": {
+      "state": 1245605250561591601
+    },
+    "startup": 8,
+    "trials": [
+      {
+        "id": 0,
+        "objective": 4.235503019338312,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 1.112347318157735
+          }
+        }
+      },
+      {
+        "id": 1,
+        "objective": 2.447774797288815,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.23986558931538016
+          }
+        }
+      },
+      {
+        "id": 2,
+        "objective": 2.635656074997022,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.417901695382708
+          }
+        }
+      },
+      {
+        "id": 3,
+        "objective": 2.7568299426253424,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.5162860747854563
+          }
+        }
+      },
+      {
+        "id": 4,
+        "objective": 2.366523868272754,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.05704525281036932
+          }
+        }
+      },
+      {
+        "id": 5,
+        "objective": 4.448606515508831,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 1.3023421148197984
+          }
+        }
+      },
+      {
+        "id": 6,
+        "objective": 2.4913152198278956,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.32760779056827655
+          }
+        }
+      },
+      {
+        "id": 7,
+        "objective": 4.323750936453313,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 1.200947815070255
+          }
+        }
+      },
+      {
+        "id": 8,
+        "objective": 2.3273996392566247,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.007669963701351701
+          }
+        }
+      },
+      {
+        "id": 9,
+        "objective": 2.3254403146891502,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.04655611110496211
+          }
+        }
+      },
+      {
+        "id": 10,
+        "objective": 2.3352600615149504,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.04051359321525233
+          }
+        }
+      },
+      {
+        "id": 11,
+        "objective": 2.3388453878706534,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.01255719322417367
+          }
+        }
+      },
+      {
+        "id": 12,
+        "objective": 2.3150238787595336,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.007992342966232621
+          }
+        }
+      },
+      {
+        "id": 13,
+        "objective": 2.3107310558037173,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.013728050407719423
+          }
+        }
+      },
+      {
+        "id": 14,
+        "objective": 3.805756396870272,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.9090644034009333
+          }
+        }
+      },
+      {
+        "id": 15,
+        "objective": 2.404472170884762,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.1903939210615854
+          }
+        }
+      },
+      {
+        "id": 16,
+        "objective": 2.3465231706792067,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.009400167753467812
+          }
+        }
+      },
+      {
+        "id": 17,
+        "objective": 2.3637989387569855,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.14749720347957307
+          }
+        }
+      },
+      {
+        "id": 18,
+        "objective": 2.323998320438938,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.024128053036619142
+          }
+        }
+      },
+      {
+        "id": 19,
+        "objective": 2.742531192628786,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.48056383869191155
+          }
+        }
+      },
+      {
+        "id": 20,
+        "objective": 2.394173510295377,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.1974372139564235
+          }
+        }
+      },
+      {
+        "id": 21,
+        "objective": 2.3237664523440684,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.0011588235091740673
+          }
+        }
+      },
+      {
+        "id": 22,
+        "objective": 2.326275020194004,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.023136904253955287
+          }
+        }
+      },
+      {
+        "id": 23,
+        "objective": 2.3532359360403983,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.13232893290789488
+          }
+        }
+      },
+      {
+        "id": 24,
+        "objective": 2.503541965443027,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.30368712893151617
+          }
+        }
+      },
+      {
+        "id": 25,
+        "objective": 4.702977818434997,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 1.4936596921781435
+          }
+        }
+      },
+      {
+        "id": 26,
+        "objective": 2.3254678229787675,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.004370580488652663
+          }
+        }
+      },
+      {
+        "id": 27,
+        "objective": 2.333702905638292,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.00010756451666021384
+          }
+        }
+      },
+      {
+        "id": 28,
+        "objective": 2.3378450053179907,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.1135495780018899
+          }
+        }
+      },
+      {
+        "id": 29,
+        "objective": 2.348346597843234,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.11859740432505606
+          }
+        }
+      },
+      {
+        "id": 30,
+        "objective": 2.345629590011758,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.0040647012923402046
+          }
+        }
+      },
+      {
+        "id": 31,
+        "objective": 2.320449583545478,
+        "status": "complete",
+        "value": {
+          "number": {
+            "_0": 0.004972112574283136
+          }
+        }
+      }
+    ]
+  },
+  "schemaVersion": 3,
+  "searchExecution": "bakedWeights",
+  "seed": 42,
+  "selectedExportMetricError": 0,
+  "selectedObjective": 2.3107310558037173,
+  "strength": 0.013728050407719423,
+  "tokenizerRevision": "bd29696aa427a913812c7ef5cb03874633b04bfa",
+  "unmodifiedWrapperMaxLogitError": 0,
+  "validation": [
+    {
+      "baselineNLL": 0.6976936261416118,
+      "baselineTopToken": 28030,
+      "candidateNLL": 0.690029594974924,
+      "candidateTopToken": 28030,
+      "expectedNextToken": 28030,
+      "forwardKL": 0.0003355655058031482,
+      "id": "validation-00",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        7476,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 1.8631765094512445,
+      "baselineTopToken": 260,
+      "candidateNLL": 1.8361679216129807,
+      "candidateTopToken": 260,
+      "expectedNextToken": 42944,
+      "forwardKL": 0.001371798163463247,
+      "id": "validation-01",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        17580,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.965655325245947,
+      "baselineTopToken": 23289,
+      "candidateNLL": 0.9427826251440474,
+      "candidateTopToken": 23289,
+      "expectedNextToken": 23289,
+      "forwardKL": 0.0009075475493983372,
+      "id": "validation-02",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        12256,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.5243848586744052,
+      "baselineTopToken": 18793,
+      "candidateNLL": 0.46881640769157124,
+      "candidateTopToken": 18793,
+      "expectedNextToken": 18793,
+      "forwardKL": 0.0029430880040575637,
+      "id": "validation-03",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        10040,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 2.1503806234797636,
+      "baselineTopToken": 260,
+      "candidateNLL": 2.098323482740414,
+      "candidateTopToken": 260,
+      "expectedNextToken": 28918,
+      "forwardKL": 0.006379865430757382,
+      "id": "validation-04",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        12452,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 0.5864709839030926,
+      "baselineTopToken": 18252,
+      "candidateNLL": 0.5432249917730861,
+      "candidateTopToken": 18252,
+      "expectedNextToken": 18252,
+      "forwardKL": 0.0022981563970117494,
+      "id": "validation-05",
+      "prefixTokens": [
+        504,
+        3575,
+        282,
+        14171,
+        314
+      ]
+    },
+    {
+      "baselineNLL": 3.6658062253596606,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.5928407808279728,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4962,
+      "forwardKL": 0.0019423302310816759,
+      "id": "validation-06",
+      "prefixTokens": [
+        30263,
+        8055,
+        582,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.026234716997056,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.0759362959156156,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4962,
+      "forwardKL": 0.0023544425111158363,
+      "id": "validation-07",
+      "prefixTokens": [
+        19622,
+        8055,
+        1296,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.50685263902742,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.5446255547972463,
+      "candidateTopToken": 216,
+      "expectedNextToken": 3772,
+      "forwardKL": 0.0122937372417188,
+      "id": "validation-08",
+      "prefixTokens": [
+        26423,
+        8055,
+        2531,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.3119937619703332,
+      "baselineTopToken": 7462,
+      "candidateNLL": 3.347174062762678,
+      "candidateTopToken": 7462,
+      "expectedNextToken": 4475,
+      "forwardKL": 0.002363093876816352,
+      "id": "validation-09",
+      "prefixTokens": [
+        62,
+        462,
+        18253,
+        582,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 4.322641751004792,
+      "baselineTopToken": 216,
+      "candidateNLL": 4.279498029931091,
+      "candidateTopToken": 216,
+      "expectedNextToken": 2976,
+      "forwardKL": 0.00465167191692331,
+      "id": "validation-10",
+      "prefixTokens": [
+        40477,
+        18253,
+        827,
+        16473
+      ]
+    },
+    {
+      "baselineNLL": 3.263744408484426,
+      "baselineTopToken": 216,
+      "candidateNLL": 3.2896789714412034,
+      "candidateTopToken": 216,
+      "expectedNextToken": 4475,
+      "forwardKL": 0.0015066032354035135,
+      "id": "validation-11",
+      "prefixTokens": [
+        10345,
+        8055,
+        2976,
+        16473
+      ]
+    }
+  ],
+  "validationSamples": [
+    {
+      "continuation": " Madrid",
+      "id": "validation-00",
+      "prefix": "The capital of Spain is"
+    },
+    {
+      "continuation": " Lisbon",
+      "id": "validation-01",
+      "prefix": "The capital of Portugal is"
+    },
+    {
+      "continuation": " Amsterdam",
+      "id": "validation-02",
+      "prefix": "The capital of Netherlands is"
+    },
+    {
+      "continuation": " Athens",
+      "id": "validation-03",
+      "prefix": "The capital of Greece is"
+    },
+    {
+      "continuation": " Warsaw",
+      "id": "validation-04",
+      "prefix": "The capital of Poland is"
+    },
+    {
+      "continuation": " Vienna",
+      "id": "validation-05",
+      "prefix": "The capital of Austria is"
+    },
+    {
+      "continuation": " seven",
+      "id": "validation-06",
+      "prefix": "Six plus one equals"
+    },
+    {
+      "continuation": " seven",
+      "id": "validation-07",
+      "prefix": "Four plus three equals"
+    },
+    {
+      "continuation": " ten",
+      "id": "validation-08",
+      "prefix": "Five plus five equals"
+    },
+    {
+      "continuation": " eight",
+      "id": "validation-09",
+      "prefix": "Nine minus one equals"
+    },
+    {
+      "continuation": " six",
+      "id": "validation-10",
+      "prefix": "Eight minus two equals"
+    },
+    {
+      "continuation": " eight",
+      "id": "validation-11",
+      "prefix": "Two plus six equals"
+    }
+  ]
+}

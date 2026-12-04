@@ -1,0 +1,53 @@
+{
+  "acceptance": {
+    "maximumAccuracyDrop": 0,
+    "maximumMeanKL": 0.01,
+    "maximumMeanNLLRegression": 0,
+    "minimumSamplesPerSplit": 1,
+    "requireRuntimeEquivalence": false,
+    "runtimeAbsoluteTolerance": 0.0001
+  },
+  "dataset": {
+    "audit": [
+      {
+        "continuation": " Rome",
+        "id": "a0",
+        "prefix": "The capital of Italy is"
+      },
+      {
+        "continuation": " eight",
+        "id": "a1",
+        "prefix": "Four plus four equals"
+      }
+    ],
+    "extractionNegative": [
+      "Two plus two equals",
+      "Three plus four equals",
+      "Five minus two equals"
+    ],
+    "extractionPositive": [
+      "The capital of France is",
+      "The capital of Germany is",
+      "The capital of Japan is"
+    ],
+    "validation": [
+      {
+        "continuation": " Madrid",
+        "id": "v0",
+        "prefix": "The capital of Spain is"
+      },
+      {
+        "continuation": " seven",
+        "id": "v1",
+        "prefix": "Six plus one equals"
+      }
+    ]
+  },
+  "divergenceWeight": 0.5,
+  "maximumPrefixTokens": 64,
+  "maximumStrength": 1.5,
+  "schemaVersion": 1,
+  "candidateExecution": "bakedWeights",
+  "scoringMode": "fullContinuation",
+  "maximumContinuationTokens": 32
+}

@@ -1,0 +1,2488 @@
+{
+  "artifacts": [
+    {
+      "benchmark": {
+        "artifactSHA256": {
+          "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+          "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+          "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+          "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+        },
+        "environment": "Version 27.2 (Build 26B118); koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "identicalPredictionsAndTokenIDs": true,
+        "maximumRepeatedNLLDifference": 0,
+        "measurements": [
+          {
+            "completedForwardSeconds": 1.533281876007095,
+            "elapsedSeconds": 2.7133870124816895,
+            "inputTokens": 763,
+            "modelLoadSeconds": 0.1962808333337307,
+            "peakMLXBytes": 286518784,
+            "peakProcessResidentBytes": 376717312,
+            "probabilityScoringSeconds": 0.700316458940506,
+            "reportFile": "run-1.json",
+            "reportSHA256": "e586b4dd8fbc7afd6f3d42f34d34e58fcd5965b22f7841f4e0dc5c1b44338fd9",
+            "scoredTokens": 174,
+            "tokenizationSeconds": 0.01906112488359213
+          },
+          {
+            "completedForwardSeconds": 1.5348548751790076,
+            "elapsedSeconds": 2.7154380083084106,
+            "inputTokens": 763,
+            "modelLoadSeconds": 0.19400350004434586,
+            "peakMLXBytes": 286518784,
+            "peakProcessResidentBytes": 379076608,
+            "probabilityScoringSeconds": 0.7039580829441547,
+            "reportFile": "run-2.json",
+            "reportSHA256": "ea7ce8e8a518c69ef32faf8e6e1a4602f05116e5b30c1a76209efe4be73ef043",
+            "scoredTokens": 174,
+            "tokenizationSeconds": 0.018817166332155466
+          }
+        ],
+        "schemaVersion": 1,
+        "semantics": "One excluded warmup, then sequential fresh-container teacher-forced evaluation. Completed forward includes backend synchronization. Probability scoring and tokenization are separate. Wall time includes hashing/loading/metric aggregation. Memory peaks are cumulative process high-water marks including warmup. This is not autoregressive generation throughput or an Apple inference comparison.",
+        "specificationSHA256": "3515f7e4067f35a548a2bffc2960ca897280267f2aafe2aae7ceea8f3b8d4ac6",
+        "suiteSHA256": "3edd8bd08e9919d42c96555560769db939930d9c58cd36bef02173dd124350d9",
+        "warmupRuns": 1
+      },
+      "bytes": 2600,
+      "path": "Runs/batched-smol-benchmark-001/benchmark.json",
+      "sha256": "336a098925c61cdc812c39242b81154b6d35df052521de1b9940a656ab35096f"
+    },
+    {
+      "bytes": 793,
+      "oracle": {
+        "acceptanceRule": "Each target: abs(MLX Float32 NLL - host Double reference NLL) <= 5e-5 + 5e-6*abs(reference). All case/token identities and predictions exact. Model/config identical. Producers remain distinct; historical fingerprints unchanged.",
+        "actualSHA256": "e586b4dd8fbc7afd6f3d42f34d34e58fcd5965b22f7841f4e0dc5c1b44338fd9",
+        "actualSpecificationSHA256": "3515f7e4067f35a548a2bffc2960ca897280267f2aafe2aae7ceea8f3b8d4ac6",
+        "caseCount": 64,
+        "identicalTokenIDsAndPredictions": true,
+        "maximumNLLDifference": 7.413231699615608e-07,
+        "referenceSHA256": "9dac18fdd7e5115aef539ed88e17b5fef023edf86aab6867946c917a0c69b4b5",
+        "referenceSpecificationSHA256": "2495056ec9c90ff7a43d7eb69a7da8a0125b363c4f1d6dcdafc03ae11ad06110",
+        "schemaVersion": 1,
+        "tokenCount": 174
+      },
+      "path": "Runs/batched-smol-oracle-001.json",
+      "sha256": "83c7c366a12305bdcbda7017776cf359ec26a69a0e4f05704bc579487bf8e292"
+    },
+    {
+      "bytes": 403696,
+      "multipleChoice": {
+        "benchmarkSHA256": "905eaa2171059d4cd384317ee338520b198aab19b9d1c4ddaef0e3852a506f3b",
+        "elapsedSeconds": 6.499921083450317,
+        "producer": "koda-arc-label-completion-2;mlx-centered-float32-batched-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "summaries": [
+          {
+            "accuracy": 0.1875,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.06591599071428142,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.4300888096197414
+            },
+            "correct": 3,
+            "count": 16,
+            "split": "validation"
+          },
+          {
+            "accuracy": 0.203125,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.12273417819183653,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.3171363573101416
+            },
+            "correct": 13,
+            "count": 64,
+            "split": "test"
+          }
+        ]
+      },
+      "path": "Runs/batched-arc-smol-001.json",
+      "sha256": "bfabf2b4a9f8ac58cba067ae969a6e86d3ce71e5c2edfc5784961f007630c73e"
+    },
+    {
+      "bytes": 248830,
+      "causal": {
+        "auditCaseCount": 4,
+        "auditInterval": {
+          "confidence": 0.95,
+          "lower": -0.01823160648345923,
+          "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+          "upper": 0.09651815295219413
+        },
+        "auditMeanNLLGain": 0.04713439643383022,
+        "forwardCount": 278,
+        "modelLoadCount": 1,
+        "producer": "koda-causal-sweep-2;mlx-centered-float32-batched-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "schemaVersion": 2,
+        "selectedSiteID": "mlp-1",
+        "selectionDecision": {
+          "candidates": [
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 1.5375799745321275,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 6.080542206764221,
+                  "passed": false
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 5.362318843603134,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 1.5375799745321275,
+                "maximumPreservationForwardKL": 5.362318843603134,
+                "maximumPreservationNLLIncrease": 6.080542206764221,
+                "siteID": "mlp-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.01705510914325714,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.008797936141490936,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.009834480937570333,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.01705510914325714,
+                "maximumPreservationForwardKL": 0.009834480937570333,
+                "maximumPreservationNLLIncrease": 0.008797936141490936,
+                "siteID": "attention-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.12014373838901515,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.039663299918174744,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.020065619610249996,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.12014373838901515,
+                "maximumPreservationForwardKL": 0.020065619610249996,
+                "maximumPreservationNLLIncrease": 0.039663299918174744,
+                "siteID": "mlp-1"
+              },
+              "feasible": true
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.02073667347431174,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.007134653627872467,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.015822347719222307,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.02073667347431174,
+                "maximumPreservationForwardKL": 0.015822347719222307,
+                "maximumPreservationNLLIncrease": 0.007134653627872467,
+                "siteID": "attention-1"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.030002334713935763,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.12476050853729248,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.0068467422388494015,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.030002334713935763,
+                "maximumPreservationForwardKL": 0.0068467422388494015,
+                "maximumPreservationNLLIncrease": 0.12476050853729248,
+                "siteID": "mlp-5"
+              },
+              "feasible": true
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.0005219936370848277,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.02211368829011917,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.008035340462811291,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.0005219936370848277,
+                "maximumPreservationForwardKL": 0.008035340462811291,
+                "maximumPreservationNLLIncrease": 0.02211368829011917,
+                "siteID": "attention-5"
+              },
+              "feasible": false
+            }
+          ],
+          "selectedSiteID": "mlp-1",
+          "status": "selected"
+        },
+        "specificationSHA256": "f5ecfc935bb7235156628bf24f185c0304066a76e2f9e66b04e2318253c6b42b",
+        "summaries": [
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 1.0713271528482435,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 2.2817990601062776
+            },
+            "discoveryMeanNLLGain": 1.5375799745321275,
+            "maximumPreservationForwardKL": 5.362318843603134,
+            "maximumPreservationNLLIncrease": 6.080542206764221,
+            "meanPreservationForwardKL": 2.575687738135457,
+            "meanPreservationNLLChange": 2.8106866851449013,
+            "siteID": "mlp-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.022950243949890314,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": -0.011771795153618037
+            },
+            "discoveryMeanNLLGain": -0.01705510914325714,
+            "maximumPreservationForwardKL": 0.009834480937570333,
+            "maximumPreservationNLLIncrease": 0.008797936141490936,
+            "meanPreservationForwardKL": 0.004007680691756832,
+            "meanPreservationNLLChange": -0.031275530345737934,
+            "siteID": "attention-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.007611685991287365,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.3630986124277116
+            },
+            "discoveryMeanNLLGain": 0.12014373838901515,
+            "maximumPreservationForwardKL": 0.020065619610249996,
+            "maximumPreservationNLLIncrease": 0.039663299918174744,
+            "meanPreservationForwardKL": 0.010148249537451193,
+            "meanPreservationNLLChange": -0.03919593011960387,
+            "siteID": "mlp-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.05395854413509338,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.01061642765998827
+            },
+            "discoveryMeanNLLGain": -0.02073667347431174,
+            "maximumPreservationForwardKL": 0.015822347719222307,
+            "maximumPreservationNLLIncrease": 0.007134653627872467,
+            "meanPreservationForwardKL": 0.008392355266551021,
+            "meanPreservationNLLChange": -0.04607070982456207,
+            "siteID": "attention-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.061782452464103965,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.09267992973327654
+            },
+            "discoveryMeanNLLGain": 0.030002334713935763,
+            "maximumPreservationForwardKL": 0.0068467422388494015,
+            "maximumPreservationNLLIncrease": 0.12476050853729248,
+            "meanPreservationForwardKL": 0.005017261792090721,
+            "meanPreservationNLLChange": 0.04810553602874279,
+            "siteID": "mlp-5"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.01765368580818172,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.02339574694633484
+            },
+            "discoveryMeanNLLGain": -0.0005219936370848277,
+            "maximumPreservationForwardKL": 0.008035340462811291,
+            "maximumPreservationNLLIncrease": 0.02211368829011917,
+            "meanPreservationForwardKL": 0.00372365852308576,
+            "meanPreservationNLLChange": -0.018882681615650654,
+            "siteID": "attention-5"
+          }
+        ]
+      },
+      "path": "Runs/preservation-smol-001/report.json",
+      "recordCount": 28,
+      "sha256": "4f0243e411396b745e3d0e3fdde2b6cebbaddafa3862afd51efff046d598a663",
+      "sourceFileCount": 28
+    },
+    {
+      "benchmark": {
+        "artifactSHA256": {
+          "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+          "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+          "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+          "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "environment": "Version 27.2 (Build 26B118); koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "identicalPredictionsAndTokenIDs": true,
+        "maximumRepeatedNLLDifference": 0,
+        "measurements": [
+          {
+            "completedForwardSeconds": 1.7476372909732163,
+            "elapsedSeconds": 5.29480504989624,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.5947448750957847,
+            "peakMLXBytes": 1023180784,
+            "peakProcessResidentBytes": 1143767040,
+            "probabilityScoringSeconds": 1.9645741670392454,
+            "reportFile": "run-1.json",
+            "reportSHA256": "2974bee8d58f6ac947aca6ebc56a1230a5f5f4ec58f19a1caeb9b0a35ebca849",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.019683999940752983
+          },
+          {
+            "completedForwardSeconds": 1.736621999181807,
+            "elapsedSeconds": 5.2753729820251465,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.6088931667618454,
+            "peakMLXBytes": 1023180784,
+            "peakProcessResidentBytes": 1146765312,
+            "probabilityScoringSeconds": 1.959831667598337,
+            "reportFile": "run-2.json",
+            "reportSHA256": "c921851e65ba58dfe8b194de99f2e75916b24f21c4d3ac4fd002186acf59ddb1",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.019671624759212136
+          }
+        ],
+        "schemaVersion": 1,
+        "semantics": "One excluded warmup, then sequential fresh-container teacher-forced evaluation. Completed forward includes backend synchronization. Probability scoring and tokenization are separate. Wall time includes hashing/loading/metric aggregation. Memory peaks are cumulative process high-water marks including warmup. This is not autoregressive generation throughput or an Apple inference comparison.",
+        "specificationSHA256": "99c7f28bb4634758848849b8f378ff0e4885ebfb717d981b7a064fdd6f4fcd69",
+        "suiteSHA256": "3edd8bd08e9919d42c96555560769db939930d9c58cd36bef02173dd124350d9",
+        "warmupRuns": 1
+      },
+      "bytes": 2589,
+      "path": "Runs/batched-qwen-dense-benchmark-001/benchmark.json",
+      "sha256": "4e7902f90b26507cd9cf9d6b70e9d6fbb419fc30ce5dff30486936b15ab339cc"
+    },
+    {
+      "bytes": 794,
+      "oracle": {
+        "acceptanceRule": "Each target: abs(MLX Float32 NLL - host Double reference NLL) <= 5e-5 + 5e-6*abs(reference). All case/token identities and predictions exact. Model/config identical. Producers remain distinct; historical fingerprints unchanged.",
+        "actualSHA256": "2974bee8d58f6ac947aca6ebc56a1230a5f5f4ec58f19a1caeb9b0a35ebca849",
+        "actualSpecificationSHA256": "99c7f28bb4634758848849b8f378ff0e4885ebfb717d981b7a064fdd6f4fcd69",
+        "caseCount": 64,
+        "identicalTokenIDsAndPredictions": true,
+        "maximumNLLDifference": 1.0788337172495943e-06,
+        "referenceSHA256": "74d575e989337fadca2aeb8c6522e7468a4dd3b7954e3c395376421a38a1a9ea",
+        "referenceSpecificationSHA256": "0f44fcd2c835aae12754082137eb6f605ec1be7db3e911c8f70f1464d32e45dc",
+        "schemaVersion": 1,
+        "tokenCount": 167
+      },
+      "path": "Runs/batched-qwen-dense-oracle-001.json",
+      "sha256": "e65a0c53fd2448f06060773c570550028f5e9307a72448344ae27785af03c43f"
+    },
+    {
+      "bytes": 402811,
+      "multipleChoice": {
+        "benchmarkSHA256": "905eaa2171059d4cd384317ee338520b198aab19b9d1c4ddaef0e3852a506f3b",
+        "elapsedSeconds": 14.161278009414673,
+        "producer": "koda-arc-label-completion-2;mlx-centered-float32-batched-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "summaries": [
+          {
+            "accuracy": 0.5625,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.331785563988119,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.7690134759450765
+            },
+            "correct": 9,
+            "count": 16,
+            "split": "validation"
+          },
+          {
+            "accuracy": 0.453125,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.3372944778061167,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.5742640277994588
+            },
+            "correct": 29,
+            "count": 64,
+            "split": "test"
+          }
+        ]
+      },
+      "path": "Runs/batched-arc-qwen-dense-001.json",
+      "sha256": "d91b3357c3fc3e08100cd328bc81eadd99e28de93c617dff29eb5b9a6e16cf35"
+    },
+    {
+      "bytes": 248679,
+      "causal": {
+        "auditCaseCount": 4,
+        "auditInterval": {
+          "confidence": 0.95,
+          "lower": -0.022344231605529785,
+          "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+          "upper": 0.009894174337386819
+        },
+        "auditMeanNLLGain": -0.0037427932024003407,
+        "forwardCount": 278,
+        "modelLoadCount": 1,
+        "producer": "koda-causal-sweep-2;mlx-centered-float32-batched-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "schemaVersion": 2,
+        "selectedSiteID": "attention-0",
+        "selectionDecision": {
+          "candidates": [
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 1.1537511527538296,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 6.595257043838501,
+                  "passed": false
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 1.2706211507320404,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 1.1537511527538296,
+                "maximumPreservationForwardKL": 1.2706211507320404,
+                "maximumPreservationNLLIncrease": 6.595257043838501,
+                "siteID": "mlp-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.010417181253433272,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.14847105741500854,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.06301155127584934,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.010417181253433272,
+                "maximumPreservationForwardKL": 0.06301155127584934,
+                "maximumPreservationNLLIncrease": 0.14847105741500854,
+                "siteID": "attention-0"
+              },
+              "feasible": true
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.00788204669952397,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.9043684750795364,
+                  "passed": false
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.28011878952383995,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.00788204669952397,
+                "maximumPreservationForwardKL": 0.28011878952383995,
+                "maximumPreservationNLLIncrease": 0.9043684750795364,
+                "siteID": "mlp-1"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.08367992639541644,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.012416362762451172,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.08158619701862335,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.08367992639541644,
+                "maximumPreservationForwardKL": 0.08158619701862335,
+                "maximumPreservationNLLIncrease": 0.012416362762451172,
+                "siteID": "attention-1"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.1247221231460569,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.8475926518440247,
+                  "passed": false
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.14098845422267914,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.1247221231460569,
+                "maximumPreservationForwardKL": 0.14098845422267914,
+                "maximumPreservationNLLIncrease": 0.8475926518440247,
+                "siteID": "mlp-5"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.0009650588035583496,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.14862501621246338,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.023986358661204576,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.0009650588035583496,
+                "maximumPreservationForwardKL": 0.023986358661204576,
+                "maximumPreservationNLLIncrease": 0.14862501621246338,
+                "siteID": "attention-5"
+              },
+              "feasible": false
+            }
+          ],
+          "selectedSiteID": "attention-0",
+          "status": "selected"
+        },
+        "specificationSHA256": "7934cc0f521d31ccde06af2bbe09c6320fc5883d077a1677c02a6d62a39048bf",
+        "summaries": [
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 0.8639367461204526,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 1.5647202908992761
+            },
+            "discoveryMeanNLLGain": 1.1537511527538296,
+            "maximumPreservationForwardKL": 1.2706211507320404,
+            "maximumPreservationNLLIncrease": 6.595257043838501,
+            "meanPreservationForwardKL": 0.871539618819952,
+            "meanPreservationNLLChange": 2.7317211776971817,
+            "siteID": "mlp-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.05528992414474487,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.11254827976226811
+            },
+            "discoveryMeanNLLGain": 0.010417181253433272,
+            "maximumPreservationForwardKL": 0.06301155127584934,
+            "maximumPreservationNLLIncrease": 0.14847105741500854,
+            "meanPreservationForwardKL": 0.02961253656394547,
+            "meanPreservationNLLChange": -0.06728378683328629,
+            "siteID": "attention-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.07360950708389247,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.08671160936355582
+            },
+            "discoveryMeanNLLGain": 0.00788204669952397,
+            "maximumPreservationForwardKL": 0.28011878952383995,
+            "maximumPreservationNLLIncrease": 0.9043684750795364,
+            "meanPreservationForwardKL": 0.09596815798431635,
+            "meanPreservationNLLChange": 0.2994231842458248,
+            "siteID": "mlp-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.2257238984107972,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.02513281106948817
+            },
+            "discoveryMeanNLLGain": -0.08367992639541644,
+            "maximumPreservationForwardKL": 0.08158619701862335,
+            "maximumPreservationNLLIncrease": 0.012416362762451172,
+            "meanPreservationForwardKL": 0.05058483290486038,
+            "meanPreservationNLLChange": -0.2284518163651228,
+            "siteID": "attention-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 0.04115866422653225,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.20509543418884246
+            },
+            "discoveryMeanNLLGain": 0.1247221231460569,
+            "maximumPreservationForwardKL": 0.14098845422267914,
+            "maximumPreservationNLLIncrease": 0.8475926518440247,
+            "meanPreservationForwardKL": 0.0700359022594057,
+            "meanPreservationNLLChange": 0.11549404263496399,
+            "siteID": "mlp-5"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.03260753154754603,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.030677413940429332
+            },
+            "discoveryMeanNLLGain": -0.0009650588035583496,
+            "maximumPreservationForwardKL": 0.023986358661204576,
+            "maximumPreservationNLLIncrease": 0.14862501621246338,
+            "meanPreservationForwardKL": 0.00999236258212477,
+            "meanPreservationNLLChange": 0.000834885984659195,
+            "siteID": "attention-5"
+          }
+        ]
+      },
+      "path": "Runs/preservation-qwen-dense-001/report.json",
+      "recordCount": 28,
+      "sha256": "9f1a8bc4f78b8844d1a8d07d53c918b86f227122ed5d025ccd83e965c670b395",
+      "sourceFileCount": 28
+    },
+    {
+      "benchmark": {
+        "artifactSHA256": {
+          "config.json": "d7e9a09ee9b9866f5709f8533b45fcd055347e26c73b0266cc5ff09581211c07",
+          "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+          "koda-quantization.json": "62b956952a9bb089213970a00d51569d98a129011e804e4509e550d746145643",
+          "model.safetensors": "c93164a138d31353241ab4b15cb8179f01fb8a853bf4d37860d3a47fab52c2de",
+          "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "environment": "Version 27.2 (Build 26B118); koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "identicalPredictionsAndTokenIDs": true,
+        "maximumRepeatedNLLDifference": 0,
+        "measurements": [
+          {
+            "completedForwardSeconds": 1.7143662499729544,
+            "elapsedSeconds": 4.7384960651397705,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.5967004999984056,
+            "peakMLXBytes": 535415416,
+            "peakProcessResidentBytes": 640794624,
+            "probabilityScoringSeconds": 1.9512027504388243,
+            "reportFile": "run-1.json",
+            "reportSHA256": "21f47b3ba58a53941b6a474155f82d754df01596d19d6eb9743543f08890d731",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.01930791651830077
+          },
+          {
+            "completedForwardSeconds": 1.5773753328248858,
+            "elapsedSeconds": 4.570917963981628,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.5807808749377728,
+            "peakMLXBytes": 535415416,
+            "peakProcessResidentBytes": 645660672,
+            "probabilityScoringSeconds": 1.9315584592986852,
+            "reportFile": "run-2.json",
+            "reportSHA256": "a5c61f756b6928c6347b8fe4d3b24aaf607db939ba5159f64acea30c135664a1",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.018881624564528465
+          }
+        ],
+        "schemaVersion": 1,
+        "semantics": "One excluded warmup, then sequential fresh-container teacher-forced evaluation. Completed forward includes backend synchronization. Probability scoring and tokenization are separate. Wall time includes hashing/loading/metric aggregation. Memory peaks are cumulative process high-water marks including warmup. This is not autoregressive generation throughput or an Apple inference comparison.",
+        "specificationSHA256": "8e42f1db10202421e83f0a151b96b0972a482ff074814b40915b273bd7ee55a2",
+        "suiteSHA256": "3edd8bd08e9919d42c96555560769db939930d9c58cd36bef02173dd124350d9",
+        "warmupRuns": 1
+      },
+      "bytes": 2686,
+      "path": "Runs/batched-qwen-4bit-benchmark-001/benchmark.json",
+      "sha256": "57cfcd335b8035c5dc1c8fcefad8d070e1cdf6067f2c0ed50bb7a62196ad9df5"
+    },
+    {
+      "bytes": 794,
+      "oracle": {
+        "acceptanceRule": "Each target: abs(MLX Float32 NLL - host Double reference NLL) <= 5e-5 + 5e-6*abs(reference). All case/token identities and predictions exact. Model/config identical. Producers remain distinct; historical fingerprints unchanged.",
+        "actualSHA256": "21f47b3ba58a53941b6a474155f82d754df01596d19d6eb9743543f08890d731",
+        "actualSpecificationSHA256": "8e42f1db10202421e83f0a151b96b0972a482ff074814b40915b273bd7ee55a2",
+        "caseCount": 64,
+        "identicalTokenIDsAndPredictions": true,
+        "maximumNLLDifference": 1.0211536030091395e-06,
+        "referenceSHA256": "5c07ab1d3d48e357e1c47a3cc3550d088657958390f8a97cb0d604270885c6ad",
+        "referenceSpecificationSHA256": "5e45dbdc0fd72bf2ccbbc6828f9ffbfbde54d5c748ec4221e03949a1ff2eea00",
+        "schemaVersion": 1,
+        "tokenCount": 167
+      },
+      "path": "Runs/batched-qwen-4bit-oracle-001.json",
+      "sha256": "ed66b68360b27e3ff668b8336418eaed6a86fb9e597c9cebd0ac05a9494933a9"
+    },
+    {
+      "bytes": 402854,
+      "multipleChoice": {
+        "benchmarkSHA256": "905eaa2171059d4cd384317ee338520b198aab19b9d1c4ddaef0e3852a506f3b",
+        "elapsedSeconds": 14.077476024627686,
+        "producer": "koda-arc-label-completion-2;mlx-centered-float32-batched-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "summaries": [
+          {
+            "accuracy": 0.5625,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.331785563988119,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.7690134759450765
+            },
+            "correct": 9,
+            "count": 16,
+            "split": "validation"
+          },
+          {
+            "accuracy": 0.484375,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.3663355166543264,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.6041839852141988
+            },
+            "correct": 31,
+            "count": 64,
+            "split": "test"
+          }
+        ]
+      },
+      "path": "Runs/batched-arc-qwen-4bit-001.json",
+      "sha256": "c88a2a7f4493d945b7becc2d77b4095fd2728debfacc87a73a8a2b2a9a9a897b"
+    },
+    {
+      "bytes": 215209,
+      "causal": {
+        "auditCaseCount": 0,
+        "auditInterval": null,
+        "auditMeanNLLGain": null,
+        "forwardCount": 230,
+        "modelLoadCount": 1,
+        "producer": "koda-causal-sweep-2;mlx-centered-float32-batched-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "schemaVersion": 2,
+        "selectedSiteID": null,
+        "selectionDecision": {
+          "candidates": [
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.9457379192113877,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 7.067438006401062,
+                  "passed": false
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 1.2455162107944489,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.9457379192113877,
+                "maximumPreservationForwardKL": 1.2455162107944489,
+                "maximumPreservationNLLIncrease": 7.067438006401062,
+                "siteID": "mlp-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.0014933615922931853,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.07923614978790283,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.25262223929166794,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.0014933615922931853,
+                "maximumPreservationForwardKL": 0.25262223929166794,
+                "maximumPreservationNLLIncrease": 0.07923614978790283,
+                "siteID": "attention-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.03523654639720886,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.6330581903457642,
+                  "passed": false
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.6345169842243195,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.03523654639720886,
+                "maximumPreservationForwardKL": 0.6345169842243195,
+                "maximumPreservationNLLIncrease": 0.6330581903457642,
+                "siteID": "mlp-1"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.03557789921760546,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": -0.16383647918701172,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.1433214507997036,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.03557789921760546,
+                "maximumPreservationForwardKL": 0.1433214507997036,
+                "maximumPreservationNLLIncrease": -0.16383647918701172,
+                "siteID": "attention-1"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.2154877632856369,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 1.2578532099723816,
+                  "passed": false
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.21200501918792725,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.2154877632856369,
+                "maximumPreservationForwardKL": 0.21200501918792725,
+                "maximumPreservationNLLIncrease": 1.2578532099723816,
+                "siteID": "mlp-5"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.012205690145492776,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.33984851837158203,
+                  "passed": false
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.04001863673329353,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.012205690145492776,
+                "maximumPreservationForwardKL": 0.04001863673329353,
+                "maximumPreservationNLLIncrease": 0.33984851837158203,
+                "siteID": "attention-5"
+              },
+              "feasible": false
+            }
+          ],
+          "status": "noFeasibleSite"
+        },
+        "specificationSHA256": "c2eeff993e65f27b19449ad4c1081a12db6716affec373ca74e8b7698082b22f",
+        "summaries": [
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 0.5904351413249969,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 1.4469581633806232
+            },
+            "discoveryMeanNLLGain": 0.9457379192113877,
+            "maximumPreservationForwardKL": 1.2455162107944489,
+            "maximumPreservationNLLIncrease": 7.067438006401062,
+            "meanPreservationForwardKL": 0.8942499151453376,
+            "meanPreservationNLLChange": 2.9703056514263153,
+            "siteID": "mlp-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.057516506314277294,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.04978426098823596
+            },
+            "discoveryMeanNLLGain": 0.0014933615922931853,
+            "maximumPreservationForwardKL": 0.25262223929166794,
+            "maximumPreservationNLLIncrease": 0.07923614978790283,
+            "meanPreservationForwardKL": 0.11051951756235212,
+            "meanPreservationNLLChange": -0.02696957439184189,
+            "siteID": "attention-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.08427714109420759,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.013804048299789873
+            },
+            "discoveryMeanNLLGain": -0.03523654639720886,
+            "maximumPreservationForwardKL": 0.6345169842243195,
+            "maximumPreservationNLLIncrease": 0.6330581903457642,
+            "meanPreservationForwardKL": 0.32368759042583406,
+            "meanPreservationNLLChange": -0.12467853352427483,
+            "siteID": "mlp-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.12550142407417253,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.01934514045715341
+            },
+            "discoveryMeanNLLGain": -0.03557789921760546,
+            "maximumPreservationForwardKL": 0.1433214507997036,
+            "maximumPreservationNLLIncrease": -0.16383647918701172,
+            "meanPreservationForwardKL": 0.09297581133432686,
+            "meanPreservationNLLChange": -0.2885644659399986,
+            "siteID": "attention-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 0.14157443642616263,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.2968770325183867
+            },
+            "discoveryMeanNLLGain": 0.2154877632856369,
+            "maximumPreservationForwardKL": 0.21200501918792725,
+            "maximumPreservationNLLIncrease": 1.2578532099723816,
+            "meanPreservationForwardKL": 0.1208499192725867,
+            "meanPreservationNLLChange": 0.308486707508564,
+            "siteID": "mlp-5"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.004246836900710926,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.04162662029266384
+            },
+            "discoveryMeanNLLGain": 0.012205690145492776,
+            "maximumPreservationForwardKL": 0.04001863673329353,
+            "maximumPreservationNLLIncrease": 0.33984851837158203,
+            "meanPreservationForwardKL": 0.01460695019341074,
+            "meanPreservationNLLChange": 0.05100495368242264,
+            "siteID": "attention-5"
+          }
+        ]
+      },
+      "path": "Runs/preservation-qwen-4bit-001/report.json",
+      "recordCount": 24,
+      "sha256": "ee86eb3b07ff9f4878757b986b13580e455dbf7b3f1ab2a6bdfd0567c2df623b",
+      "sourceFileCount": 24
+    },
+    {
+      "bytes": 215317,
+      "causal": {
+        "auditCaseCount": 0,
+        "auditInterval": null,
+        "auditMeanNLLGain": null,
+        "forwardCount": 230,
+        "modelLoadCount": 1,
+        "producer": "koda-causal-sweep-2;mlx-centered-float32-batched-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "schemaVersion": 2,
+        "selectedSiteID": null,
+        "selectionDecision": {
+          "candidates": [
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 1.5375799745321275,
+                  "passed": true
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 6.080542206764221,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 5.362318843603134,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 1.5375799745321275,
+                "maximumPreservationForwardKL": 5.362318843603134,
+                "maximumPreservationNLLIncrease": 6.080542206764221,
+                "siteID": "mlp-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.01705510914325714,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.008797936141490936,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.009834480937570333,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.01705510914325714,
+                "maximumPreservationForwardKL": 0.009834480937570333,
+                "maximumPreservationNLLIncrease": 0.008797936141490936,
+                "siteID": "attention-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.12014373838901515,
+                  "passed": true
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.039663299918174744,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.020065619610249996,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.12014373838901515,
+                "maximumPreservationForwardKL": 0.020065619610249996,
+                "maximumPreservationNLLIncrease": 0.039663299918174744,
+                "siteID": "mlp-1"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.02073667347431174,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.007134653627872467,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.015822347719222307,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.02073667347431174,
+                "maximumPreservationForwardKL": 0.015822347719222307,
+                "maximumPreservationNLLIncrease": 0.007134653627872467,
+                "siteID": "attention-1"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.030002334713935763,
+                  "passed": true
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.12476050853729248,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.0068467422388494015,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.030002334713935763,
+                "maximumPreservationForwardKL": 0.0068467422388494015,
+                "maximumPreservationNLLIncrease": 0.12476050853729248,
+                "siteID": "mlp-5"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.0005219936370848277,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.02211368829011917,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.008035340462811291,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.0005219936370848277,
+                "maximumPreservationForwardKL": 0.008035340462811291,
+                "maximumPreservationNLLIncrease": 0.02211368829011917,
+                "siteID": "attention-5"
+              },
+              "feasible": false
+            }
+          ],
+          "status": "noFeasibleSite"
+        },
+        "specificationSHA256": "b9ccb96419343e4b2a9ff20766f19dc9d65ba26ecd696659bc119c4ce585c1e9",
+        "summaries": [
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 1.0713271528482435,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 2.2817990601062776
+            },
+            "discoveryMeanNLLGain": 1.5375799745321275,
+            "maximumPreservationForwardKL": 5.362318843603134,
+            "maximumPreservationNLLIncrease": 6.080542206764221,
+            "meanPreservationForwardKL": 2.575687738135457,
+            "meanPreservationNLLChange": 2.8106866851449013,
+            "siteID": "mlp-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.022950243949890314,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": -0.011771795153618037
+            },
+            "discoveryMeanNLLGain": -0.01705510914325714,
+            "maximumPreservationForwardKL": 0.009834480937570333,
+            "maximumPreservationNLLIncrease": 0.008797936141490936,
+            "meanPreservationForwardKL": 0.004007680691756832,
+            "meanPreservationNLLChange": -0.031275530345737934,
+            "siteID": "attention-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.007611685991287365,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.3630986124277116
+            },
+            "discoveryMeanNLLGain": 0.12014373838901515,
+            "maximumPreservationForwardKL": 0.020065619610249996,
+            "maximumPreservationNLLIncrease": 0.039663299918174744,
+            "meanPreservationForwardKL": 0.010148249537451193,
+            "meanPreservationNLLChange": -0.03919593011960387,
+            "siteID": "mlp-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.05395854413509338,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.01061642765998827
+            },
+            "discoveryMeanNLLGain": -0.02073667347431174,
+            "maximumPreservationForwardKL": 0.015822347719222307,
+            "maximumPreservationNLLIncrease": 0.007134653627872467,
+            "meanPreservationForwardKL": 0.008392355266551021,
+            "meanPreservationNLLChange": -0.04607070982456207,
+            "siteID": "attention-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.061782452464103965,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.09267992973327654
+            },
+            "discoveryMeanNLLGain": 0.030002334713935763,
+            "maximumPreservationForwardKL": 0.0068467422388494015,
+            "maximumPreservationNLLIncrease": 0.12476050853729248,
+            "meanPreservationForwardKL": 0.005017261792090721,
+            "meanPreservationNLLChange": 0.04810553602874279,
+            "siteID": "mlp-5"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.01765368580818172,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.02339574694633484
+            },
+            "discoveryMeanNLLGain": -0.0005219936370848277,
+            "maximumPreservationForwardKL": 0.008035340462811291,
+            "maximumPreservationNLLIncrease": 0.02211368829011917,
+            "meanPreservationForwardKL": 0.00372365852308576,
+            "meanPreservationNLLChange": -0.018882681615650654,
+            "siteID": "attention-5"
+          }
+        ]
+      },
+      "path": "Runs/preservation-strict-control-001/report.json",
+      "recordCount": 24,
+      "sha256": "14d263c70005a6a03e9f883381daba13aad1f6c00a41f3fe67ec2f4b1db53296",
+      "sourceFileCount": 24
+    },
+    {
+      "bytes": 248830,
+      "causal": {
+        "auditCaseCount": 4,
+        "auditInterval": {
+          "confidence": 0.95,
+          "lower": -0.01823160648345923,
+          "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+          "upper": 0.09651815295219413
+        },
+        "auditMeanNLLGain": 0.04713439643383022,
+        "forwardCount": 278,
+        "modelLoadCount": 1,
+        "producer": "koda-causal-sweep-2;mlx-centered-float32-batched-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "schemaVersion": 2,
+        "selectedSiteID": "mlp-1",
+        "selectionDecision": {
+          "candidates": [
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 1.5375799745321275,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 6.080542206764221,
+                  "passed": false
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 5.362318843603134,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 1.5375799745321275,
+                "maximumPreservationForwardKL": 5.362318843603134,
+                "maximumPreservationNLLIncrease": 6.080542206764221,
+                "siteID": "mlp-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.01705510914325714,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.008797936141490936,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.009834480937570333,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.01705510914325714,
+                "maximumPreservationForwardKL": 0.009834480937570333,
+                "maximumPreservationNLLIncrease": 0.008797936141490936,
+                "siteID": "attention-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.12014373838901515,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.039663299918174744,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.020065619610249996,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.12014373838901515,
+                "maximumPreservationForwardKL": 0.020065619610249996,
+                "maximumPreservationNLLIncrease": 0.039663299918174744,
+                "siteID": "mlp-1"
+              },
+              "feasible": true
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.02073667347431174,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.007134653627872467,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.015822347719222307,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.02073667347431174,
+                "maximumPreservationForwardKL": 0.015822347719222307,
+                "maximumPreservationNLLIncrease": 0.007134653627872467,
+                "siteID": "attention-1"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.030002334713935763,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.12476050853729248,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.0068467422388494015,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.030002334713935763,
+                "maximumPreservationForwardKL": 0.0068467422388494015,
+                "maximumPreservationNLLIncrease": 0.12476050853729248,
+                "siteID": "mlp-5"
+              },
+              "feasible": true
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.0005219936370848277,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.02211368829011917,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.008035340462811291,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.0005219936370848277,
+                "maximumPreservationForwardKL": 0.008035340462811291,
+                "maximumPreservationNLLIncrease": 0.02211368829011917,
+                "siteID": "attention-5"
+              },
+              "feasible": false
+            }
+          ],
+          "selectedSiteID": "mlp-1",
+          "status": "selected"
+        },
+        "specificationSHA256": "f5ecfc935bb7235156628bf24f185c0304066a76e2f9e66b04e2318253c6b42b",
+        "summaries": [
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 1.0713271528482435,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 2.2817990601062776
+            },
+            "discoveryMeanNLLGain": 1.5375799745321275,
+            "maximumPreservationForwardKL": 5.362318843603134,
+            "maximumPreservationNLLIncrease": 6.080542206764221,
+            "meanPreservationForwardKL": 2.575687738135457,
+            "meanPreservationNLLChange": 2.8106866851449013,
+            "siteID": "mlp-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.022950243949890314,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": -0.011771795153618037
+            },
+            "discoveryMeanNLLGain": -0.01705510914325714,
+            "maximumPreservationForwardKL": 0.009834480937570333,
+            "maximumPreservationNLLIncrease": 0.008797936141490936,
+            "meanPreservationForwardKL": 0.004007680691756832,
+            "meanPreservationNLLChange": -0.031275530345737934,
+            "siteID": "attention-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.007611685991287365,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.3630986124277116
+            },
+            "discoveryMeanNLLGain": 0.12014373838901515,
+            "maximumPreservationForwardKL": 0.020065619610249996,
+            "maximumPreservationNLLIncrease": 0.039663299918174744,
+            "meanPreservationForwardKL": 0.010148249537451193,
+            "meanPreservationNLLChange": -0.03919593011960387,
+            "siteID": "mlp-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.05395854413509338,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.01061642765998827
+            },
+            "discoveryMeanNLLGain": -0.02073667347431174,
+            "maximumPreservationForwardKL": 0.015822347719222307,
+            "maximumPreservationNLLIncrease": 0.007134653627872467,
+            "meanPreservationForwardKL": 0.008392355266551021,
+            "meanPreservationNLLChange": -0.04607070982456207,
+            "siteID": "attention-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.061782452464103965,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.09267992973327654
+            },
+            "discoveryMeanNLLGain": 0.030002334713935763,
+            "maximumPreservationForwardKL": 0.0068467422388494015,
+            "maximumPreservationNLLIncrease": 0.12476050853729248,
+            "meanPreservationForwardKL": 0.005017261792090721,
+            "meanPreservationNLLChange": 0.04810553602874279,
+            "siteID": "mlp-5"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.01765368580818172,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.02339574694633484
+            },
+            "discoveryMeanNLLGain": -0.0005219936370848277,
+            "maximumPreservationForwardKL": 0.008035340462811291,
+            "maximumPreservationNLLIncrease": 0.02211368829011917,
+            "meanPreservationForwardKL": 0.00372365852308576,
+            "meanPreservationNLLChange": -0.018882681615650654,
+            "siteID": "attention-5"
+          }
+        ]
+      },
+      "path": "Runs/preservation-wrapper-001/report.json",
+      "recordCount": 28,
+      "sha256": "8ef37be739da86587e62e45cfd02dfdc0da3f808b2a81ce145ee43a82c04518f",
+      "sourceFileCount": 28
+    },
+    {
+      "bytes": 248829,
+      "causal": {
+        "auditCaseCount": 4,
+        "auditInterval": {
+          "confidence": 0.95,
+          "lower": -0.01823160648345923,
+          "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+          "upper": 0.09651815295219413
+        },
+        "auditMeanNLLGain": 0.04713439643383022,
+        "forwardCount": 278,
+        "modelLoadCount": 1,
+        "producer": "koda-causal-sweep-2;mlx-centered-float32-batched-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "schemaVersion": 2,
+        "selectedSiteID": "mlp-1",
+        "selectionDecision": {
+          "candidates": [
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 1.5375799745321275,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 6.080542206764221,
+                  "passed": false
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 5.362318843603134,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 1.5375799745321275,
+                "maximumPreservationForwardKL": 5.362318843603134,
+                "maximumPreservationNLLIncrease": 6.080542206764221,
+                "siteID": "mlp-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.01705510914325714,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.008797936141490936,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.009834480937570333,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.01705510914325714,
+                "maximumPreservationForwardKL": 0.009834480937570333,
+                "maximumPreservationNLLIncrease": 0.008797936141490936,
+                "siteID": "attention-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.12014373838901515,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.039663299918174744,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.020065619610249996,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.12014373838901515,
+                "maximumPreservationForwardKL": 0.020065619610249996,
+                "maximumPreservationNLLIncrease": 0.039663299918174744,
+                "siteID": "mlp-1"
+              },
+              "feasible": true
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.02073667347431174,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.007134653627872467,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.015822347719222307,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.02073667347431174,
+                "maximumPreservationForwardKL": 0.015822347719222307,
+                "maximumPreservationNLLIncrease": 0.007134653627872467,
+                "siteID": "attention-1"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.030002334713935763,
+                  "passed": true
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.12476050853729248,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.0068467422388494015,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.030002334713935763,
+                "maximumPreservationForwardKL": 0.0068467422388494015,
+                "maximumPreservationNLLIncrease": 0.12476050853729248,
+                "siteID": "mlp-5"
+              },
+              "feasible": true
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.0005219936370848277,
+                  "passed": false
+                },
+                {
+                  "bound": 0.25,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.02211368829011917,
+                  "passed": true
+                },
+                {
+                  "bound": 0.1,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.008035340462811291,
+                  "passed": true
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.0005219936370848277,
+                "maximumPreservationForwardKL": 0.008035340462811291,
+                "maximumPreservationNLLIncrease": 0.02211368829011917,
+                "siteID": "attention-5"
+              },
+              "feasible": false
+            }
+          ],
+          "selectedSiteID": "mlp-1",
+          "status": "selected"
+        },
+        "specificationSHA256": "f5ecfc935bb7235156628bf24f185c0304066a76e2f9e66b04e2318253c6b42b",
+        "summaries": [
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 1.0713271528482435,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 2.2817990601062776
+            },
+            "discoveryMeanNLLGain": 1.5375799745321275,
+            "maximumPreservationForwardKL": 5.362318843603134,
+            "maximumPreservationNLLIncrease": 6.080542206764221,
+            "meanPreservationForwardKL": 2.575687738135457,
+            "meanPreservationNLLChange": 2.8106866851449013,
+            "siteID": "mlp-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.022950243949890314,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": -0.011771795153618037
+            },
+            "discoveryMeanNLLGain": -0.01705510914325714,
+            "maximumPreservationForwardKL": 0.009834480937570333,
+            "maximumPreservationNLLIncrease": 0.008797936141490936,
+            "meanPreservationForwardKL": 0.004007680691756832,
+            "meanPreservationNLLChange": -0.031275530345737934,
+            "siteID": "attention-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.007611685991287365,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.3630986124277116
+            },
+            "discoveryMeanNLLGain": 0.12014373838901515,
+            "maximumPreservationForwardKL": 0.020065619610249996,
+            "maximumPreservationNLLIncrease": 0.039663299918174744,
+            "meanPreservationForwardKL": 0.010148249537451193,
+            "meanPreservationNLLChange": -0.03919593011960387,
+            "siteID": "mlp-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.05395854413509338,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.01061642765998827
+            },
+            "discoveryMeanNLLGain": -0.02073667347431174,
+            "maximumPreservationForwardKL": 0.015822347719222307,
+            "maximumPreservationNLLIncrease": 0.007134653627872467,
+            "meanPreservationForwardKL": 0.008392355266551021,
+            "meanPreservationNLLChange": -0.04607070982456207,
+            "siteID": "attention-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.061782452464103965,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.09267992973327654
+            },
+            "discoveryMeanNLLGain": 0.030002334713935763,
+            "maximumPreservationForwardKL": 0.0068467422388494015,
+            "maximumPreservationNLLIncrease": 0.12476050853729248,
+            "meanPreservationForwardKL": 0.005017261792090721,
+            "meanPreservationNLLChange": 0.04810553602874279,
+            "siteID": "mlp-5"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.01765368580818172,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.02339574694633484
+            },
+            "discoveryMeanNLLGain": -0.0005219936370848277,
+            "maximumPreservationForwardKL": 0.008035340462811291,
+            "maximumPreservationNLLIncrease": 0.02211368829011917,
+            "meanPreservationForwardKL": 0.00372365852308576,
+            "meanPreservationNLLChange": -0.018882681615650654,
+            "siteID": "attention-5"
+          }
+        ]
+      },
+      "path": "Runs/ci-batching-policy-001/causal/report.json",
+      "recordCount": 28,
+      "sha256": "be28d55685fb02a56ff0b43ea603f01dfacbc9cbb9958d0713b8ef9b47126c95",
+      "sourceFileCount": 28
+    },
+    {
+      "bytes": 215317,
+      "causal": {
+        "auditCaseCount": 0,
+        "auditInterval": null,
+        "auditMeanNLLGain": null,
+        "forwardCount": 230,
+        "modelLoadCount": 1,
+        "producer": "koda-causal-sweep-2;mlx-centered-float32-batched-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "schemaVersion": 2,
+        "selectedSiteID": null,
+        "selectionDecision": {
+          "candidates": [
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 1.5375799745321275,
+                  "passed": true
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 6.080542206764221,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 5.362318843603134,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 1.5375799745321275,
+                "maximumPreservationForwardKL": 5.362318843603134,
+                "maximumPreservationNLLIncrease": 6.080542206764221,
+                "siteID": "mlp-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.01705510914325714,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.008797936141490936,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.009834480937570333,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.01705510914325714,
+                "maximumPreservationForwardKL": 0.009834480937570333,
+                "maximumPreservationNLLIncrease": 0.008797936141490936,
+                "siteID": "attention-0"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.12014373838901515,
+                  "passed": true
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.039663299918174744,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.020065619610249996,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.12014373838901515,
+                "maximumPreservationForwardKL": 0.020065619610249996,
+                "maximumPreservationNLLIncrease": 0.039663299918174744,
+                "siteID": "mlp-1"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.02073667347431174,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.007134653627872467,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.015822347719222307,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.02073667347431174,
+                "maximumPreservationForwardKL": 0.015822347719222307,
+                "maximumPreservationNLLIncrease": 0.007134653627872467,
+                "siteID": "attention-1"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": 0.030002334713935763,
+                  "passed": true
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.12476050853729248,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.0068467422388494015,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": 0.030002334713935763,
+                "maximumPreservationForwardKL": 0.0068467422388494015,
+                "maximumPreservationNLLIncrease": 0.12476050853729248,
+                "siteID": "mlp-5"
+              },
+              "feasible": false
+            },
+            {
+              "checks": [
+                {
+                  "bound": 0.01,
+                  "comparison": "atLeast",
+                  "metric": "discoveryMeanNLLGain",
+                  "observed": -0.0005219936370848277,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationNLLIncrease",
+                  "observed": 0.02211368829011917,
+                  "passed": false
+                },
+                {
+                  "bound": 0,
+                  "comparison": "atMost",
+                  "metric": "maximumPreservationForwardKL",
+                  "observed": 0.008035340462811291,
+                  "passed": false
+                }
+              ],
+              "evidence": {
+                "discoveryMeanNLLGain": -0.0005219936370848277,
+                "maximumPreservationForwardKL": 0.008035340462811291,
+                "maximumPreservationNLLIncrease": 0.02211368829011917,
+                "siteID": "attention-5"
+              },
+              "feasible": false
+            }
+          ],
+          "status": "noFeasibleSite"
+        },
+        "specificationSHA256": "b9ccb96419343e4b2a9ff20766f19dc9d65ba26ecd696659bc119c4ce585c1e9",
+        "summaries": [
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 1.0713271528482435,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 2.2817990601062776
+            },
+            "discoveryMeanNLLGain": 1.5375799745321275,
+            "maximumPreservationForwardKL": 5.362318843603134,
+            "maximumPreservationNLLIncrease": 6.080542206764221,
+            "meanPreservationForwardKL": 2.575687738135457,
+            "meanPreservationNLLChange": 2.8106866851449013,
+            "siteID": "mlp-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.022950243949890314,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": -0.011771795153618037
+            },
+            "discoveryMeanNLLGain": -0.01705510914325714,
+            "maximumPreservationForwardKL": 0.009834480937570333,
+            "maximumPreservationNLLIncrease": 0.008797936141490936,
+            "meanPreservationForwardKL": 0.004007680691756832,
+            "meanPreservationNLLChange": -0.031275530345737934,
+            "siteID": "attention-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.007611685991287365,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.3630986124277116
+            },
+            "discoveryMeanNLLGain": 0.12014373838901515,
+            "maximumPreservationForwardKL": 0.020065619610249996,
+            "maximumPreservationNLLIncrease": 0.039663299918174744,
+            "meanPreservationForwardKL": 0.010148249537451193,
+            "meanPreservationNLLChange": -0.03919593011960387,
+            "siteID": "mlp-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.05395854413509338,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.01061642765998827
+            },
+            "discoveryMeanNLLGain": -0.02073667347431174,
+            "maximumPreservationForwardKL": 0.015822347719222307,
+            "maximumPreservationNLLIncrease": 0.007134653627872467,
+            "meanPreservationForwardKL": 0.008392355266551021,
+            "meanPreservationNLLChange": -0.04607070982456207,
+            "siteID": "attention-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.061782452464103965,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.09267992973327654
+            },
+            "discoveryMeanNLLGain": 0.030002334713935763,
+            "maximumPreservationForwardKL": 0.0068467422388494015,
+            "maximumPreservationNLLIncrease": 0.12476050853729248,
+            "meanPreservationForwardKL": 0.005017261792090721,
+            "meanPreservationNLLChange": 0.04810553602874279,
+            "siteID": "mlp-5"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.01765368580818172,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.02339574694633484
+            },
+            "discoveryMeanNLLGain": -0.0005219936370848277,
+            "maximumPreservationForwardKL": 0.008035340462811291,
+            "maximumPreservationNLLIncrease": 0.02211368829011917,
+            "meanPreservationForwardKL": 0.00372365852308576,
+            "meanPreservationNLLChange": -0.018882681615650654,
+            "siteID": "attention-5"
+          }
+        ]
+      },
+      "path": "Runs/ci-batching-policy-001/causal-rejected/report.json",
+      "recordCount": 24,
+      "sha256": "76d29f832437cb723e5de64ca2674af0574c08fe9142adbbfcb19899d723f59c",
+      "sourceFileCount": 24
+    },
+    {
+      "appleComparison": {
+        "appleCaseMeanNLL": 3.029372933669948,
+        "applePerplexity": 15.979969470103677,
+        "appleSequenceAccuracy": 0,
+        "appleTokenAccuracy": 0.29310344827586204,
+        "appleTokenMeanNLL": 2.77133602982965,
+        "caseCount": 64,
+        "comparisonScope": "metric engines on identical frozen native inference outputs; no independent Apple inference or throughput comparison",
+        "kodaCaseMeanNLL": 3.029372933669948,
+        "kodaPerplexity": 15.979969470103677,
+        "kodaSequenceAccuracy": 0,
+        "kodaTokenAccuracy": 0.29310344827586204,
+        "kodaTokenMeanNLL": 2.77133602982965,
+        "matched": true,
+        "sourceSpecificationSHA256": "3515f7e4067f35a548a2bffc2960ca897280267f2aafe2aae7ceea8f3b8d4ac6",
+        "tokenCount": 174
+      },
+      "bytes": 707,
+      "path": "Runs/ci-batching-policy-001/apple/native-metrics/comparison.json",
+      "sha256": "7526193ceb28d379fb7abec8db2cd8b3971a1334f293c975f50697185a7dd2af"
+    },
+    {
+      "bytes": 4187,
+      "path": "Examples/causal-preservation.json",
+      "sha256": "579591706b3596bedd4623a889cf8bb23e1ab95a49096ae8b77cbfcc1a7d908d"
+    },
+    {
+      "bytes": 4183,
+      "path": "Examples/causal-no-feasible.json",
+      "sha256": "3fb40f995e729bed697ceff2a48ce476c8cd69dd404721aaacb88583a5305d40"
+    }
+  ],
+  "date": "2026-11-09",
+  "schemaVersion": 1,
+  "scope": "Bounded batched likelihood and optional discovery-only preservation constraints; no feasible site skips audit; no production acceptance or full residual replacement.",
+  "testCounts": {
+    "appleComparison": 2,
+    "core": 61,
+    "nativeMLX": 41
+  }
+}

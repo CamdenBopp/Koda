@@ -1,0 +1,859 @@
+{
+  "artifacts": [
+    {
+      "bytes": 241716,
+      "causal": {
+        "auditInterval": {
+          "confidence": 0.95,
+          "lower": 0.374120044708252,
+          "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+          "upper": 2.2119638144969938
+        },
+        "auditMeanNLLGain": 1.2659438550472257,
+        "elapsedSeconds": 30.631587982177734,
+        "forwardCount": 278,
+        "modelLoadCount": 1,
+        "peakMLXBytes": 288161192,
+        "producer": "koda-causal-sweep-1;mlx-centered-float32-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "selectedSiteID": "mlp-0",
+        "specificationSHA256": "fb146439705d82df264ec9c9f65dd2a9caf8993eaf93b34ef7b107f4d9de4580",
+        "summaries": [
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 1.0713271528482435,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 2.2817990601062776
+            },
+            "discoveryMeanNLLGain": 1.5375799745321275,
+            "meanPreservationForwardKL": 2.5756876189261675,
+            "meanPreservationNLLChange": 2.8106866851449013,
+            "siteID": "mlp-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.022950243949890314,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": -0.011771795153618037
+            },
+            "discoveryMeanNLLGain": -0.01705510914325714,
+            "meanPreservationForwardKL": 0.004007682415249292,
+            "meanPreservationNLLChange": -0.031275530345737934,
+            "siteID": "attention-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.007611685991287365,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.3630986124277116
+            },
+            "discoveryMeanNLLGain": 0.12014373838901515,
+            "meanPreservationForwardKL": 0.010148244378797244,
+            "meanPreservationNLLChange": -0.03919593011960387,
+            "siteID": "mlp-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.05395854413509338,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.01061642765998827
+            },
+            "discoveryMeanNLLGain": -0.02073667347431174,
+            "meanPreservationForwardKL": 0.00839235960302176,
+            "meanPreservationNLLChange": -0.04607070982456207,
+            "siteID": "attention-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.061782452464103965,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.09267992973327654
+            },
+            "discoveryMeanNLLGain": 0.030002334713935763,
+            "meanPreservationForwardKL": 0.00501725996582536,
+            "meanPreservationNLLChange": 0.04810553602874279,
+            "siteID": "mlp-5"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.01765368580818172,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.02339574694633484
+            },
+            "discoveryMeanNLLGain": -0.0005219936370848277,
+            "meanPreservationForwardKL": 0.0037236602620396297,
+            "meanPreservationNLLChange": -0.018882681615650654,
+            "siteID": "attention-5"
+          }
+        ]
+      },
+      "path": "Runs/causal-smol-001/report.json",
+      "recordCount": 28,
+      "sha256": "b0fe75ad31c69f940a3b0e75fea41858d121c6a0a916ad39998ab4325f68074a",
+      "sourceArtifactCount": 28
+    },
+    {
+      "benchmark": {
+        "artifactSHA256": {
+          "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+          "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+          "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+          "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df"
+        },
+        "environment": "Version 27.2 (Build 26B118); koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "identicalPredictionsAndTokenIDs": true,
+        "maximumRepeatedNLLDifference": 0,
+        "measurements": [
+          {
+            "completedForwardSeconds": 1.5931839167606086,
+            "elapsedSeconds": 4.185660004615784,
+            "inputTokens": 763,
+            "modelLoadSeconds": 0.2106508333235979,
+            "peakMLXBytes": 287323432,
+            "peakProcessResidentBytes": 367034368,
+            "probabilityScoringSeconds": 2.070755416760221,
+            "reportFile": "run-1.json",
+            "reportSHA256": "3db6237be2a7d6192452233e1080c842d96e4aa2878b2d86a2f1eee4c8ac0ad3",
+            "scoredTokens": 174,
+            "tokenizationSeconds": 0.020825666841119528
+          },
+          {
+            "completedForwardSeconds": 1.562810082687065,
+            "elapsedSeconds": 4.138677000999451,
+            "inputTokens": 763,
+            "modelLoadSeconds": 0.1946010000538081,
+            "peakMLXBytes": 288390144,
+            "peakProcessResidentBytes": 367788032,
+            "probabilityScoringSeconds": 2.062279875855893,
+            "reportFile": "run-2.json",
+            "reportSHA256": "960d58c5403bc092c365ff166e9460b194b7202233ea92a560479e55c153e52e",
+            "scoredTokens": 174,
+            "tokenizationSeconds": 0.02058495837263763
+          }
+        ],
+        "schemaVersion": 1,
+        "semantics": "One excluded warmup, then sequential fresh-container teacher-forced evaluation. Completed forward includes backend synchronization. Probability scoring and tokenization are separate. Wall time includes hashing/loading/metric aggregation. Memory peaks are cumulative process high-water marks including warmup. This is not autoregressive generation throughput or an Apple inference comparison.",
+        "specificationSHA256": "6beab109a5d9cf12c67fcd5eb5cb3f3dcb5f087ed0f22fe7283c4f728b6a429d",
+        "suiteSHA256": "3edd8bd08e9919d42c96555560769db939930d9c58cd36bef02173dd124350d9",
+        "warmupRuns": 1
+      },
+      "bytes": 2596,
+      "path": "Runs/reduced-smol-benchmark-001/benchmark.json",
+      "sha256": "2c1e94d0e3f07259c7e6bfbb3b3a8bdd2e6c7d668f9084d8527bd87838bddec2"
+    },
+    {
+      "bytes": 403688,
+      "multipleChoice": {
+        "benchmarkSHA256": "905eaa2171059d4cd384317ee338520b198aab19b9d1c4ddaef0e3852a506f3b",
+        "elapsedSeconds": 7.627890944480896,
+        "maximumPrefixTokens": 512,
+        "producer": "koda-arc-label-completion-1;mlx-centered-float32-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "semantics": "Raw zero-shot Question/Options/Answer prompt, supplied labels preserved. Choose lowest TOTAL continuation NLL among supplied labels; declared choice order breaks ties. Full label teacher forcing, no length normalization, calibration or truncation. Single-token label choices share the same prompt logits; multi-token labels execute their complete own plan. Float32 MLX likelihood reduction. Wilson 95% intervals over questions. Validation/test scored separately with frozen prompt/selection; no tuning in this command. Fixed subset, not full ARC accuracy; training contamination unassessed.",
+        "summaries": [
+          {
+            "accuracy": 0.1875,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.06591599071428142,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.4300888096197414
+            },
+            "correct": 3,
+            "count": 16,
+            "split": "validation"
+          },
+          {
+            "accuracy": 0.203125,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.12273417819183653,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.3171363573101416
+            },
+            "correct": 13,
+            "count": 64,
+            "split": "test"
+          }
+        ]
+      },
+      "path": "Runs/arc-smol-001.json",
+      "sha256": "159a1285066d24bd47ef8fd7143a121b72b9b094382b54bd33538f4e3d01d42c"
+    },
+    {
+      "bytes": 793,
+      "oracle": {
+        "acceptanceRule": "Each target: abs(MLX Float32 NLL - host Double reference NLL) <= 5e-5 + 5e-6*abs(reference). All case/token identities and predictions exact. Model/config identical. Producers remain distinct; historical fingerprints unchanged.",
+        "actualSHA256": "3db6237be2a7d6192452233e1080c842d96e4aa2878b2d86a2f1eee4c8ac0ad3",
+        "actualSpecificationSHA256": "6beab109a5d9cf12c67fcd5eb5cb3f3dcb5f087ed0f22fe7283c4f728b6a429d",
+        "caseCount": 64,
+        "identicalTokenIDsAndPredictions": true,
+        "maximumNLLDifference": 7.413231699615608e-07,
+        "referenceSHA256": "9dac18fdd7e5115aef539ed88e17b5fef023edf86aab6867946c917a0c69b4b5",
+        "referenceSpecificationSHA256": "2495056ec9c90ff7a43d7eb69a7da8a0125b363c4f1d6dcdafc03ae11ad06110",
+        "schemaVersion": 1,
+        "tokenCount": 174
+      },
+      "path": "Runs/reduction-smol-001.json",
+      "sha256": "9667199939aed7faf28817418045750c098458c10fc8f19e1b94745c549e56d5"
+    },
+    {
+      "bytes": 241543,
+      "causal": {
+        "auditInterval": {
+          "confidence": 0.95,
+          "lower": 0.8880799949169157,
+          "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+          "upper": 1.842775690555572
+        },
+        "auditMeanNLLGain": 1.365605056285858,
+        "elapsedSeconds": 65.36169493198395,
+        "forwardCount": 278,
+        "modelLoadCount": 1,
+        "peakMLXBytes": 1026623632,
+        "producer": "koda-causal-sweep-1;mlx-centered-float32-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "selectedSiteID": "mlp-0",
+        "specificationSHA256": "57ed430abac8577fa9f39c9859c6b1bde444dada798d644d30db48a07d639695",
+        "summaries": [
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 0.8639367461204526,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 1.5647202908992761
+            },
+            "discoveryMeanNLLGain": 1.1537511527538296,
+            "meanPreservationForwardKL": 0.8715395275503397,
+            "meanPreservationNLLChange": 2.7317211776971817,
+            "siteID": "mlp-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.05528992414474487,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.11254827976226811
+            },
+            "discoveryMeanNLLGain": 0.010417181253433272,
+            "meanPreservationForwardKL": 0.02961251417582389,
+            "meanPreservationNLLChange": -0.06728378683328629,
+            "siteID": "attention-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.07360950708389247,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.08671160936355582
+            },
+            "discoveryMeanNLLGain": 0.00788204669952397,
+            "meanPreservationForwardKL": 0.09596808056812733,
+            "meanPreservationNLLChange": 0.2994231842458248,
+            "siteID": "mlp-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.2257238984107972,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.02513281106948817
+            },
+            "discoveryMeanNLLGain": -0.08367992639541644,
+            "meanPreservationForwardKL": 0.050584772834554315,
+            "meanPreservationNLLChange": -0.2284518163651228,
+            "siteID": "attention-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 0.04115866422653225,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.20509543418884246
+            },
+            "discoveryMeanNLLGain": 0.1247221231460569,
+            "meanPreservationForwardKL": 0.07003582696779631,
+            "meanPreservationNLLChange": 0.11549404263496399,
+            "siteID": "mlp-5"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.03260753154754603,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.030677413940429332
+            },
+            "discoveryMeanNLLGain": -0.0009650588035583496,
+            "meanPreservationForwardKL": 0.009992353690904565,
+            "meanPreservationNLLChange": 0.000834885984659195,
+            "siteID": "attention-5"
+          }
+        ]
+      },
+      "path": "Runs/causal-qwen-dense-001/report.json",
+      "recordCount": 28,
+      "sha256": "200d50701e503c3ebb9acbc3d78f28533d53849f6c01286d2990a91d7e0af92f",
+      "sourceArtifactCount": 28
+    },
+    {
+      "benchmark": {
+        "artifactSHA256": {
+          "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+          "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+          "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+          "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "environment": "Version 27.2 (Build 26B118); koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "identicalPredictionsAndTokenIDs": true,
+        "maximumRepeatedNLLDifference": 0,
+        "measurements": [
+          {
+            "completedForwardSeconds": 1.9676950832363218,
+            "elapsedSeconds": 8.919082045555115,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.6262768332380801,
+            "peakMLXBytes": 1023180784,
+            "peakProcessResidentBytes": 1092747264,
+            "probabilityScoringSeconds": 5.253509833943099,
+            "reportFile": "run-1.json",
+            "reportSHA256": "065e1e6c7b3da2232d4c4d433398d9f4c68e29a2958d3a0e3906e609eae6bd73",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.02228783257305622
+          },
+          {
+            "completedForwardSeconds": 1.8974579579662532,
+            "elapsedSeconds": 8.874531030654907,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.6112271249294281,
+            "peakMLXBytes": 1023180784,
+            "peakProcessResidentBytes": 1100529664,
+            "probabilityScoringSeconds": 5.293223041575402,
+            "reportFile": "run-2.json",
+            "reportSHA256": "4f5d30d92e6ae7955767feb16c9e48c73bd93518d4fe8f68db9720ee206a3a46",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.022835500771179795
+          }
+        ],
+        "schemaVersion": 1,
+        "semantics": "One excluded warmup, then sequential fresh-container teacher-forced evaluation. Completed forward includes backend synchronization. Probability scoring and tokenization are separate. Wall time includes hashing/loading/metric aggregation. Memory peaks are cumulative process high-water marks including warmup. This is not autoregressive generation throughput or an Apple inference comparison.",
+        "specificationSHA256": "44aff2a96534f43a0e4d9a16f39788cda19ec527e67efa2d90ee5118054f3810",
+        "suiteSHA256": "3edd8bd08e9919d42c96555560769db939930d9c58cd36bef02173dd124350d9",
+        "warmupRuns": 1
+      },
+      "bytes": 2588,
+      "path": "Runs/reduced-qwen-dense-benchmark-001/benchmark.json",
+      "sha256": "0b46724f5da48b093b7c8bfc3758e2b9b9011d3a20efd943771be29d23154631"
+    },
+    {
+      "bytes": 402803,
+      "multipleChoice": {
+        "benchmarkSHA256": "905eaa2171059d4cd384317ee338520b198aab19b9d1c4ddaef0e3852a506f3b",
+        "elapsedSeconds": 19.083660006523132,
+        "maximumPrefixTokens": 512,
+        "producer": "koda-arc-label-completion-1;mlx-centered-float32-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "semantics": "Raw zero-shot Question/Options/Answer prompt, supplied labels preserved. Choose lowest TOTAL continuation NLL among supplied labels; declared choice order breaks ties. Full label teacher forcing, no length normalization, calibration or truncation. Single-token label choices share the same prompt logits; multi-token labels execute their complete own plan. Float32 MLX likelihood reduction. Wilson 95% intervals over questions. Validation/test scored separately with frozen prompt/selection; no tuning in this command. Fixed subset, not full ARC accuracy; training contamination unassessed.",
+        "summaries": [
+          {
+            "accuracy": 0.5625,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.331785563988119,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.7690134759450765
+            },
+            "correct": 9,
+            "count": 16,
+            "split": "validation"
+          },
+          {
+            "accuracy": 0.453125,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.3372944778061167,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.5742640277994588
+            },
+            "correct": 29,
+            "count": 64,
+            "split": "test"
+          }
+        ]
+      },
+      "path": "Runs/arc-qwen-dense-001.json",
+      "sha256": "1e1bc00daac65f93a45b21db84dbcfb2d385a4654415a955566b3e2be4a5d765"
+    },
+    {
+      "bytes": 794,
+      "oracle": {
+        "acceptanceRule": "Each target: abs(MLX Float32 NLL - host Double reference NLL) <= 5e-5 + 5e-6*abs(reference). All case/token identities and predictions exact. Model/config identical. Producers remain distinct; historical fingerprints unchanged.",
+        "actualSHA256": "065e1e6c7b3da2232d4c4d433398d9f4c68e29a2958d3a0e3906e609eae6bd73",
+        "actualSpecificationSHA256": "44aff2a96534f43a0e4d9a16f39788cda19ec527e67efa2d90ee5118054f3810",
+        "caseCount": 64,
+        "identicalTokenIDsAndPredictions": true,
+        "maximumNLLDifference": 1.0788337172495943e-06,
+        "referenceSHA256": "74d575e989337fadca2aeb8c6522e7468a4dd3b7954e3c395376421a38a1a9ea",
+        "referenceSpecificationSHA256": "0f44fcd2c835aae12754082137eb6f605ec1be7db3e911c8f70f1464d32e45dc",
+        "schemaVersion": 1,
+        "tokenCount": 167
+      },
+      "path": "Runs/reduction-qwen-dense-001.json",
+      "sha256": "b4d4452cd2767eac1760bab27614e7117d878fe7f389c66c31953308d8ecc31f"
+    },
+    {
+      "bytes": 241608,
+      "causal": {
+        "auditInterval": {
+          "confidence": 0.95,
+          "lower": 0.5617062151432037,
+          "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+          "upper": 1.433761990070343
+        },
+        "auditMeanNLLGain": 0.9977341026067734,
+        "elapsedSeconds": 63.25241696834564,
+        "forwardCount": 278,
+        "modelLoadCount": 1,
+        "peakMLXBytes": 518575584,
+        "producer": "koda-causal-sweep-1;mlx-centered-float32-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "selectedSiteID": "mlp-0",
+        "specificationSHA256": "b584fef478107771bc58dec6c9d1d9fc22e3c4aeb596caaab57f516cc2269559",
+        "summaries": [
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 0.5904351413249969,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 1.4469581633806232
+            },
+            "discoveryMeanNLLGain": 0.9457379192113877,
+            "meanPreservationForwardKL": 0.8942498471587896,
+            "meanPreservationNLLChange": 2.9703056514263153,
+            "siteID": "mlp-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.057516506314277294,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.04978426098823596
+            },
+            "discoveryMeanNLLGain": 0.0014933615922931853,
+            "meanPreservationForwardKL": 0.11051960398617666,
+            "meanPreservationNLLChange": -0.02696957439184189,
+            "siteID": "attention-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.08427714109420759,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.013804048299789873
+            },
+            "discoveryMeanNLLGain": -0.03523654639720886,
+            "meanPreservationForwardKL": 0.3236876670271158,
+            "meanPreservationNLLChange": -0.12467853352427483,
+            "siteID": "mlp-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.12550142407417253,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.01934514045715341
+            },
+            "discoveryMeanNLLGain": -0.03557789921760546,
+            "meanPreservationForwardKL": 0.09297576040262356,
+            "meanPreservationNLLChange": -0.2885644659399986,
+            "siteID": "attention-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 0.14157443642616263,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.2968770325183867
+            },
+            "discoveryMeanNLLGain": 0.2154877632856369,
+            "meanPreservationForwardKL": 0.12084986106492579,
+            "meanPreservationNLLChange": 0.308486707508564,
+            "siteID": "mlp-5"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.004246836900710926,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.04162662029266384
+            },
+            "discoveryMeanNLLGain": 0.012205690145492776,
+            "meanPreservationForwardKL": 0.01460693808621727,
+            "meanPreservationNLLChange": 0.05100495368242264,
+            "siteID": "attention-5"
+          }
+        ]
+      },
+      "path": "Runs/causal-qwen-4bit-001/report.json",
+      "recordCount": 28,
+      "sha256": "1ee385e38e7988397a760aec2d71d4a9aba7a386a1e21682f05455b78e756ae0",
+      "sourceArtifactCount": 28
+    },
+    {
+      "benchmark": {
+        "artifactSHA256": {
+          "config.json": "d7e9a09ee9b9866f5709f8533b45fcd055347e26c73b0266cc5ff09581211c07",
+          "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+          "koda-quantization.json": "62b956952a9bb089213970a00d51569d98a129011e804e4509e550d746145643",
+          "model.safetensors": "c93164a138d31353241ab4b15cb8179f01fb8a853bf4d37860d3a47fab52c2de",
+          "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "environment": "Version 27.2 (Build 26B118); koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "identicalPredictionsAndTokenIDs": true,
+        "maximumRepeatedNLLDifference": 0,
+        "measurements": [
+          {
+            "completedForwardSeconds": 1.672708832891658,
+            "elapsedSeconds": 8.078503012657166,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.6144762500189245,
+            "peakMLXBytes": 561574040,
+            "peakProcessResidentBytes": 643383296,
+            "probabilityScoringSeconds": 5.3023469594772905,
+            "reportFile": "run-1.json",
+            "reportSHA256": "baf5ead7d4abc095df1fc90bb442f0b898b8930b24ea36cf94c43c9362ddaecf",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.02061566594056785
+          },
+          {
+            "completedForwardSeconds": 1.66213450091891,
+            "elapsedSeconds": 8.045910954475403,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.590276833390817,
+            "peakMLXBytes": 561574040,
+            "peakProcessResidentBytes": 648036352,
+            "probabilityScoringSeconds": 5.307529873680323,
+            "reportFile": "run-2.json",
+            "reportSHA256": "1951adc23862f37117985e07dc6066c224253467d178cbf933fb6b0979240a52",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.020859583746641874
+          }
+        ],
+        "schemaVersion": 1,
+        "semantics": "One excluded warmup, then sequential fresh-container teacher-forced evaluation. Completed forward includes backend synchronization. Probability scoring and tokenization are separate. Wall time includes hashing/loading/metric aggregation. Memory peaks are cumulative process high-water marks including warmup. This is not autoregressive generation throughput or an Apple inference comparison.",
+        "specificationSHA256": "1b768ca1af3c685852940b086bcd4206c7fc24eeeea121a22dc3f0d314ad415a",
+        "suiteSHA256": "3edd8bd08e9919d42c96555560769db939930d9c58cd36bef02173dd124350d9",
+        "warmupRuns": 1
+      },
+      "bytes": 2680,
+      "path": "Runs/reduced-qwen-4bit-benchmark-001/benchmark.json",
+      "sha256": "557b2b7581902d1e1eeff51eabcf9a50cca49be6d557d545875c4549ebf93996"
+    },
+    {
+      "bytes": 402846,
+      "multipleChoice": {
+        "benchmarkSHA256": "905eaa2171059d4cd384317ee338520b198aab19b9d1c4ddaef0e3852a506f3b",
+        "elapsedSeconds": 16.861167907714844,
+        "maximumPrefixTokens": 512,
+        "producer": "koda-arc-label-completion-1;mlx-centered-float32-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "semantics": "Raw zero-shot Question/Options/Answer prompt, supplied labels preserved. Choose lowest TOTAL continuation NLL among supplied labels; declared choice order breaks ties. Full label teacher forcing, no length normalization, calibration or truncation. Single-token label choices share the same prompt logits; multi-token labels execute their complete own plan. Float32 MLX likelihood reduction. Wilson 95% intervals over questions. Validation/test scored separately with frozen prompt/selection; no tuning in this command. Fixed subset, not full ARC accuracy; training contamination unassessed.",
+        "summaries": [
+          {
+            "accuracy": 0.5625,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.331785563988119,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.7690134759450765
+            },
+            "correct": 9,
+            "count": 16,
+            "split": "validation"
+          },
+          {
+            "accuracy": 0.484375,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.3663355166543264,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.6041839852141988
+            },
+            "correct": 31,
+            "count": 64,
+            "split": "test"
+          }
+        ]
+      },
+      "path": "Runs/arc-qwen-4bit-001.json",
+      "sha256": "d2b8687a160d2d7019cb5c7a3957ebc2689bcdb9d62bb4f11556f7be7b8fdfaf"
+    },
+    {
+      "bytes": 794,
+      "oracle": {
+        "acceptanceRule": "Each target: abs(MLX Float32 NLL - host Double reference NLL) <= 5e-5 + 5e-6*abs(reference). All case/token identities and predictions exact. Model/config identical. Producers remain distinct; historical fingerprints unchanged.",
+        "actualSHA256": "baf5ead7d4abc095df1fc90bb442f0b898b8930b24ea36cf94c43c9362ddaecf",
+        "actualSpecificationSHA256": "1b768ca1af3c685852940b086bcd4206c7fc24eeeea121a22dc3f0d314ad415a",
+        "caseCount": 64,
+        "identicalTokenIDsAndPredictions": true,
+        "maximumNLLDifference": 1.0211536030091395e-06,
+        "referenceSHA256": "3a93870b80eaa834a70432954172e6d314356a9323d30cbf442787d682d99b0a",
+        "referenceSpecificationSHA256": "5e45dbdc0fd72bf2ccbbc6828f9ffbfbde54d5c748ec4221e03949a1ff2eea00",
+        "schemaVersion": 1,
+        "tokenCount": 167
+      },
+      "path": "Runs/reduction-qwen-4bit-001.json",
+      "sha256": "aa39ece65aa23004f5ab370e51800c6b398c3333271da4a988983a0b4b4ccf7e"
+    },
+    {
+      "benchmark": {
+        "artifactSHA256": {
+          "config.json": "d7e9a09ee9b9866f5709f8533b45fcd055347e26c73b0266cc5ff09581211c07",
+          "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+          "koda-quantization.json": "62b956952a9bb089213970a00d51569d98a129011e804e4509e550d746145643",
+          "model.safetensors": "c93164a138d31353241ab4b15cb8179f01fb8a853bf4d37860d3a47fab52c2de",
+          "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "environment": "Version 27.2 (Build 26B118); koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "identicalPredictionsAndTokenIDs": true,
+        "maximumRepeatedNLLDifference": 0,
+        "measurements": [
+          {
+            "completedForwardSeconds": 1.904896541731432,
+            "elapsedSeconds": 19.296620965003967,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.5852817085105926,
+            "peakMLXBytes": 561423256,
+            "peakProcessResidentBytes": 642957312,
+            "probabilityScoringSeconds": 16.31603195820935,
+            "reportFile": "run-1.json",
+            "reportSHA256": "5c07ab1d3d48e357e1c47a3cc3550d088657958390f8a97cb0d604270885c6ad",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.01940099964849651
+          },
+          {
+            "completedForwardSeconds": 1.9241433767601848,
+            "elapsedSeconds": 19.273126006126404,
+            "inputTokens": 740,
+            "modelLoadSeconds": 0.5831430417019874,
+            "peakMLXBytes": 561423256,
+            "peakProcessResidentBytes": 647659520,
+            "probabilityScoringSeconds": 16.270405124872923,
+            "reportFile": "run-2.json",
+            "reportSHA256": "bf4da4706da97e104de0e060d5e624c85a19a53b3aaa327d16fd3fa7f66b7edb",
+            "scoredTokens": 167,
+            "tokenizationSeconds": 0.019722208380699158
+          }
+        ],
+        "schemaVersion": 1,
+        "semantics": "One excluded warmup, then sequential fresh-container teacher-forced evaluation. Completed forward includes backend synchronization. Probability scoring and tokenization are separate. Wall time includes hashing/loading/metric aggregation. Memory peaks are cumulative process high-water marks including warmup. This is not autoregressive generation throughput or an Apple inference comparison.",
+        "specificationSHA256": "5e45dbdc0fd72bf2ccbbc6828f9ffbfbde54d5c748ec4221e03949a1ff2eea00",
+        "suiteSHA256": "3edd8bd08e9919d42c96555560769db939930d9c58cd36bef02173dd124350d9",
+        "warmupRuns": 1
+      },
+      "bytes": 2685,
+      "path": "Runs/reference-qwen-4bit-benchmark-002/benchmark.json",
+      "sha256": "c328d911ccd871a24432956606e770a893bc90be79cb7ad5a8225612bd21daf4"
+    },
+    {
+      "bytes": 241715,
+      "causal": {
+        "auditInterval": {
+          "confidence": 0.95,
+          "lower": 0.374120044708252,
+          "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+          "upper": 2.2119638144969938
+        },
+        "auditMeanNLLGain": 1.2659438550472257,
+        "elapsedSeconds": 41.53932595252991,
+        "forwardCount": 278,
+        "modelLoadCount": 1,
+        "peakMLXBytes": 286797178,
+        "producer": "koda-causal-sweep-1;mlx-centered-float32-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "selectedSiteID": "mlp-0",
+        "specificationSHA256": "fb146439705d82df264ec9c9f65dd2a9caf8993eaf93b34ef7b107f4d9de4580",
+        "summaries": [
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": 1.0713271528482435,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 2.2817990601062776
+            },
+            "discoveryMeanNLLGain": 1.5375799745321275,
+            "meanPreservationForwardKL": 2.5756876189261675,
+            "meanPreservationNLLChange": 2.8106866851449013,
+            "siteID": "mlp-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.022950243949890314,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": -0.011771795153618037
+            },
+            "discoveryMeanNLLGain": -0.01705510914325714,
+            "meanPreservationForwardKL": 0.004007682415249292,
+            "meanPreservationNLLChange": -0.031275530345737934,
+            "siteID": "attention-0"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.007611685991287365,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.3630986124277116
+            },
+            "discoveryMeanNLLGain": 0.12014373838901515,
+            "meanPreservationForwardKL": 0.010148244378797244,
+            "meanPreservationNLLChange": -0.03919593011960387,
+            "siteID": "mlp-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.05395854413509338,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.01061642765998827
+            },
+            "discoveryMeanNLLGain": -0.02073667347431174,
+            "meanPreservationForwardKL": 0.00839235960302176,
+            "meanPreservationNLLChange": -0.04607070982456207,
+            "siteID": "attention-1"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.061782452464103965,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.09267992973327654
+            },
+            "discoveryMeanNLLGain": 0.030002334713935763,
+            "meanPreservationForwardKL": 0.00501725996582536,
+            "meanPreservationNLLChange": 0.04810553602874279,
+            "siteID": "mlp-5"
+          },
+          {
+            "discoveryInterval": {
+              "confidence": 0.95,
+              "lower": -0.01765368580818172,
+              "method": "paired-case percentile bootstrap; SplitMix64; seed=42; repetitions=2000; floor quantiles; exploratory after selection",
+              "upper": 0.02339574694633484
+            },
+            "discoveryMeanNLLGain": -0.0005219936370848277,
+            "meanPreservationForwardKL": 0.0037236602620396297,
+            "meanPreservationNLLChange": -0.018882681615650654,
+            "siteID": "attention-5"
+          }
+        ]
+      },
+      "path": "Runs/ci-local-causal-001/causal/report.json",
+      "recordCount": 28,
+      "sha256": "b3dc3b6be3cef9ac0bd38979508676055abb1469d843f80d0577910beb7d7414",
+      "sourceArtifactCount": 28
+    },
+    {
+      "appleComparison": {
+        "appleCaseMeanNLL": 3.029372933669948,
+        "applePerplexity": 15.979969470103677,
+        "appleSequenceAccuracy": 0,
+        "appleTokenAccuracy": 0.29310344827586204,
+        "appleTokenMeanNLL": 2.77133602982965,
+        "caseCount": 64,
+        "comparisonScope": "metric engines on identical frozen native inference outputs; no independent Apple inference or throughput comparison",
+        "kodaCaseMeanNLL": 3.029372933669948,
+        "kodaPerplexity": 15.979969470103677,
+        "kodaSequenceAccuracy": 0,
+        "kodaTokenAccuracy": 0.29310344827586204,
+        "kodaTokenMeanNLL": 2.77133602982965,
+        "matched": true,
+        "sourceSpecificationSHA256": "6beab109a5d9cf12c67fcd5eb5cb3f3dcb5f087ed0f22fe7283c4f728b6a429d",
+        "tokenCount": 174
+      },
+      "bytes": 707,
+      "path": "Runs/ci-local-causal-001/apple/native-metrics/comparison.json",
+      "sha256": "9d8c7e00cd63999f84de5bc66bd1098c20f9875daf4a97943cc98ade5f728c06"
+    },
+    {
+      "bytes": 403687,
+      "multipleChoice": {
+        "benchmarkSHA256": "905eaa2171059d4cd384317ee338520b198aab19b9d1c4ddaef0e3852a506f3b",
+        "elapsedSeconds": 11.2289559841156,
+        "maximumPrefixTokens": 512,
+        "producer": "koda-arc-label-completion-1;mlx-centered-float32-1;koda-activation-1;mlx=7ede4fd6d05f63305c1c0ebf4f8c1909a637c574;lm=4ab267996c83a1ae60789850cddfe646043cc36d;tokenizer=bd29696aa427a913812c7ef5cb03874633b04bfa",
+        "semantics": "Raw zero-shot Question/Options/Answer prompt, supplied labels preserved. Choose lowest TOTAL continuation NLL among supplied labels; declared choice order breaks ties. Full label teacher forcing, no length normalization, calibration or truncation. Single-token label choices share the same prompt logits; multi-token labels execute their complete own plan. Float32 MLX likelihood reduction. Wilson 95% intervals over questions. Validation/test scored separately with frozen prompt/selection; no tuning in this command. Fixed subset, not full ARC accuracy; training contamination unassessed.",
+        "summaries": [
+          {
+            "accuracy": 0.1875,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.06591599071428142,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.4300888096197414
+            },
+            "correct": 3,
+            "count": 16,
+            "split": "validation"
+          },
+          {
+            "accuracy": 0.203125,
+            "accuracyInterval": {
+              "confidence": 0.95,
+              "lower": 0.12273417819183653,
+              "method": "Wilson score; independent cases; z=1.959963984540054",
+              "upper": 0.3171363573101416
+            },
+            "correct": 13,
+            "count": 64,
+            "split": "test"
+          }
+        ]
+      },
+      "path": "Runs/ci-local-causal-001/arc.json",
+      "sha256": "b8d796f3dfa9df9d0613d29062d3158996b1f0432d046d7f12eb8ce3b63a0a30"
+    },
+    {
+      "bytes": 4006,
+      "path": "Examples/causal-geography.json",
+      "sha256": "dda649b3ab1759ff547bb1697fb5b30a04a879bf5f754c60aed1a5f44dfd32cc"
+    },
+    {
+      "bytes": 54271,
+      "path": "Examples/Data/ARCChallenge/benchmark.json",
+      "sha256": "da5c518f59f314c36250e098ecdeaa45ca107f0ab141f2d59cb291db6afbf6c3"
+    },
+    {
+      "bytes": 10182,
+      "path": "Examples/Data/ARCChallenge/provenance.json",
+      "sha256": "4a03ae451ef8b5bce4d702faf54b21eb07f2740b36ce999ee2ea8eacb225aac4"
+    },
+    {
+      "bytes": 20138,
+      "path": "Examples/Data/ARCChallenge/LICENSE.txt",
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    },
+    {
+      "bytes": 241715,
+      "path": "Runs/causal-wrapper-001/report.json",
+      "sha256": "aa339f4eb75745a3ea07e1ea05ff38e153834d3e8024dfd8c1da0ec30e0a7152",
+      "specificationSHA256": "fb146439705d82df264ec9c9f65dd2a9caf8993eaf93b34ef7b107f4d9de4580"
+    }
+  ],
+  "date": "2026-11-09",
+  "historicalReferenceFingerprintAndAllOutputsUnchanged": true,
+  "oneCommandWrapperReproducedAllTargetAndPreservationScores": true,
+  "schemaVersion": 1,
+  "scope": "Single-model-container causal sweeps and attention-context replacement, Float32 reductions with Double oracle, fixed ARC-Challenge subset; no full residual replacement or general quality claim.",
+  "testCounts": {
+    "appleComparison": 2,
+    "core": 59,
+    "nativeMLX": 37
+  }
+}

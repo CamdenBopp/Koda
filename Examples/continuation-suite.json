@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "koda-continuation-phrases",
+  "version": "1",
+  "scoring": {
+    "mode": "fullContinuation",
+    "maximumPrefixTokens": 64,
+    "maximumContinuationTokens": 32
+  },
+  "cases": [
+    {
+      "id": "validation-00",
+      "prefix": "A week has",
+      "continuation": " seven days."
+    },
+    {
+      "id": "validation-01",
+      "prefix": "Water freezes at",
+      "continuation": " zero degrees Celsius."
+    },
+    {
+      "id": "validation-02",
+      "prefix": "The Earth revolves around",
+      "continuation": " the Sun."
+    },
+    {
+      "id": "validation-03",
+      "prefix": "The opposite of hot is",
+      "continuation": " cold."
+    },
+    {
+      "id": "validation-04",
+      "prefix": "There are twelve months in",
+      "continuation": " a year."
+    },
+    {
+      "id": "validation-05",
+      "prefix": "A triangle has",
+      "continuation": " three sides."
+    },
+    {
+      "id": "audit-00",
+      "prefix": "The capital of the United States is",
+      "continuation": " Washington, D.C."
+    },
+    {
+      "id": "audit-01",
+      "prefix": "A standard chessboard has",
+      "continuation": " sixty-four squares."
+    },
+    {
+      "id": "audit-02",
+      "prefix": "The chemical formula for water is",
+      "continuation": " H2O."
+    },
+    {
+      "id": "audit-03",
+      "prefix": "A full day has",
+      "continuation": " twenty-four hours."
+    },
+    {
+      "id": "audit-04",
+      "prefix": "The capital of South Korea is",
+      "continuation": " Seoul."
+    },
+    {
+      "id": "audit-05",
+      "prefix": "The first three positive integers are",
+      "continuation": " one, two, three."
+    }
+  ]
+}

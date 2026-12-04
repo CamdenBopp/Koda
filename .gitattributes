@@ -1,0 +1,5 @@
+# Preserve mechanically captured legal texts byte-for-byte, including original whitespace.
+ThirdPartyNotices/** -text -whitespace
+Examples/Data/ARCChallenge/LICENSE.txt -text -whitespace
+# Behavioral reports use Markdown's intentional two-space hard line breaks.
+Research/Specs/*.md whitespace=-blank-at-eol
