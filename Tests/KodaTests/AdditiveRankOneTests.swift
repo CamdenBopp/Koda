@@ -10,7 +10,10 @@ import Koda
     #expect(try edit.deltaOutput(for:[3,4,0]) == [5,0])
     let input = [Double(1),-2,3], base = try weight.applied(to:input), actual = try candidate.applied(to:input), delta = try edit.deltaOutput(for:input)
     #expect(zip(zip(actual,base),delta).allSatisfy { abs($0.0.0-$0.0.1-$0.1)<1e-12 })
-    #expect(zip(actual,bias).map(+) == zip(zip(base,delta).map(+),bias).map(+))
+    let actualWithBias: [Double] = zip(actual,bias).map { $0+$1 }
+    let expectedWithoutBias: [Double] = zip(base,delta).map { $0+$1 }
+    let expectedWithBias: [Double] = zip(expectedWithoutBias,bias).map { $0+$1 }
+    #expect(actualWithBias == expectedWithBias)
     let norm = try VectorNorm.l2(zip(candidate.values,weight.values).map(-))
     #expect(abs(norm-edit.expectedFrobeniusNorm)<1e-12 && norm == 1)
     #expect(try edit.deltaOutput(for:[0,0,2]) == [0,0])
